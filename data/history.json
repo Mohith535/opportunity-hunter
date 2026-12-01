@@ -209645,6 +209645,86 @@
           "key": "e15e154c7634"
         }
       ]
+    },
+    {
+      "date": "2026-12-01",
+      "items": [
+        {
+          "title": "Meta — Research Scientist Intern - Multimodal Agentic Post-Training",
+          "url": "https://www.metacareers.com/jobs/4748097332169551",
+          "source": "internships",
+          "description": "internship | Meta | Menlo Park, CA, NYC | N/A | Other",
+          "deadline": null,
+          "tags": [
+            "internship",
+            "focus:internship",
+            "eligibility:verify"
+          ],
+          "native_id": "764cf40b-f340-4e08-b750-522b43d29670",
+          "score": 8,
+          "ai_score": 8,
+          "ai_summary": "Top-tier research at Meta aligns with his AI agent focus and resume goals",
+          "action_plan": [
+            "Week 1: Update CV with TaskFlow/Nova, highlight AI agent projects",
+            "Week 2: Draft a concise cover letter linking his work to multimodal agents",
+            "Week 3: Submit application via Meta portal",
+            "Week 4-6: Prepare for technical interview – practice ML system design"
+          ],
+          "dimensions": {
+            "career": 9,
+            "interest": 9,
+            "prestige": 10,
+            "deadline": 2,
+            "skill": 9,
+            "time": 5,
+            "regret": true,
+            "eligible": "yes"
+          },
+          "pitch": "🏢 Meta\n📍 Menlo Park, Ca; Nyc",
+          "facts": {
+            "company": "Meta",
+            "location": "Menlo Park, CA; NYC"
+          },
+          "key": "c2c265ae3b73"
+        },
+        {
+          "title": "Snorkel AI — Research Internship - Human AI Systems",
+          "url": "https://job-boards.greenhouse.io/snorkelai/jobs/6275141004",
+          "source": "internships",
+          "description": "internship | Snorkel AI | SF, NYC | N/A | Other",
+          "deadline": null,
+          "tags": [
+            "internship",
+            "focus:internship",
+            "eligibility:verify"
+          ],
+          "native_id": "1c0d6e08-4a37-45bd-8dc9-440e30f2e8a2",
+          "score": 8,
+          "ai_score": 7,
+          "ai_summary": "Snorkel's focus on Human‑AI systems matches his generative‑AI interests",
+          "action_plan": [
+            "Day 1: Highlight Snorkel‑related coursework in resume",
+            "Day 2: Write cover letter linking TaskFlow to weak‑supervision ideas",
+            "Day 3: Submit application",
+            "Week 2: Prepare for research‑oriented interview questions"
+          ],
+          "dimensions": {
+            "career": 7,
+            "interest": 8,
+            "prestige": 7,
+            "deadline": 2,
+            "skill": 8,
+            "time": 5,
+            "eligible": "yes"
+          },
+          "pitch": "📍 Sf; Nyc",
+          "facts": {
+            "company": "Snorkel AI",
+            "location": "SF; NYC"
+          },
+          "key": "c2553b752a5a"
+        }
+      ]
     }
   ]
 }
