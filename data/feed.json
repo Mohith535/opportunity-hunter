@@ -1,52 +1,7 @@
 {
-  "updated_at": "2026-11-30T05:50:54Z",
+  "updated_at": "2026-12-01T01:50:48Z",
   "hunted_at": "2026-11-30T02:32:25Z",
   "items": [
-    {
-      "key": "152667e0111e",
-      "title": "Game On Night: Imagine The Impossible",
-      "company": "Babu Banarasi Das National Institute of Technology and Management (BBDNITM), Lucknow",
-      "url": "https://unstop.com/workshops-webinars/game-on-night-imagine-the-impossible-babu-banarasi-das-national-institute-of-technology-and-managemen-1817395",
-      "source": "unstop",
-      "score": 10,
-      "deadline": "2026-11-20",
-      "tags": [
-        "workshop",
-        "focus:off-topic"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "1b7bc707ed3b",
-      "title": "Policy Brief Competition | Aahwaan 2026",
-      "company": "TERI School of Advanced Studies (TERI SAS), Delhi",
-      "url": "https://unstop.com/competitions/policy-brief-competition-aahwaan-2026-teri-school-of-advanced-studies-teri-sas-delhi-1815266",
-      "source": "unstop",
-      "score": 10,
-      "deadline": "2026-11-21",
-      "tags": [
-        "competition",
-        "focus:off-topic"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "d593febe5ec5",
-      "title": "Free Live Webinar on Azure Data Engineer",
-      "company": "Quality Thought Info Systems",
-      "url": "https://unstop.com/workshops-webinars/free-live-webinar-on-azure-data-engineer-quality-thought-info-systems-1815894",
-      "source": "unstop",
-      "score": 10,
-      "deadline": "2026-11-19",
-      "tags": [
-        "workshop",
-        "focus:off-topic"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
     {
       "key": "22a2a61211bb",
       "title": "Dataverse",
@@ -57,6 +12,21 @@
       "deadline": "2026-11-30",
       "tags": [
         "competition",
+        "focus:off-topic"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "152667e0111e",
+      "title": "Game On Night: Imagine The Impossible",
+      "company": "Babu Banarasi Das National Institute of Technology and Management (BBDNITM), Lucknow",
+      "url": "https://unstop.com/workshops-webinars/game-on-night-imagine-the-impossible-babu-banarasi-das-national-institute-of-technology-and-managemen-1817395",
+      "source": "unstop",
+      "score": 10,
+      "deadline": "2026-11-20",
+      "tags": [
+        "workshop",
         "focus:off-topic"
       ],
       "ai_summary": "",
@@ -1002,120 +972,6 @@
       ]
     },
     {
-      "key": "74e6e65bce62",
-      "title": "Microsoft — Research Intern - Self-Improving & Secure AI Agents",
-      "company": "Microsoft",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557075136",
-      "source": "internships",
-      "score": 8,
-      "deadline": null,
-      "tags": [
-        "internship",
-        "focus:internship",
-        "eligibility:verify"
-      ],
-      "ai_summary": "Microsoft AI agents research aligns perfectly with his goals and prestige.",
-      "action_plan": [
-        "Gather research papers on AI agents (2h)",
-        "Tailor CV to research focus (1h)",
-        "Submit application (1h)"
-      ]
-    },
-    {
-      "key": "1a685fe9295b",
-      "title": "Corporate Development Internship",
-      "company": "Stellaraa EduTech",
-      "url": "https://unstop.com/internships/corporate-development-internship-stellaraa-edutech-1817449",
-      "source": "unstop",
-      "score": 8,
-      "deadline": "2026-12-02",
-      "tags": [
-        "internship",
-        "focus:internship",
-        "eligibility:verify"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "d3f3709594b1",
-      "title": "Bespoke Operations Internship",
-      "company": "Hulp",
-      "url": "https://unstop.com/internships/bespoke-operations-internship-hulp-1817494",
-      "source": "unstop",
-      "score": 8,
-      "deadline": "2026-12-02",
-      "tags": [
-        "internship",
-        "focus:internship"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "367512b0ae7b",
-      "title": "Growth Ambassador Internship",
-      "company": "BharatLiquid",
-      "url": "https://unstop.com/internships/growth-ambassador-internship-bharatliquid-1817821",
-      "source": "unstop",
-      "score": 8,
-      "deadline": "2026-12-02",
-      "tags": [
-        "internship",
-        "focus:internship"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "40927e7efa52",
-      "title": "Cirrus Logic — Software Engineer AI/ML Intern",
-      "company": "Cirrus Logic",
-      "url": "https://jobs.eu.lever.co/cirrus/c5c67b95-e487-470b-97db-4c84e78e7f61/apply",
-      "source": "internships",
-      "score": 8,
-      "deadline": null,
-      "tags": [
-        "internship",
-        "focus:internship",
-        "eligibility:verify"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "334fc4effa07",
-      "title": "Samsung — LLM Inference Acceleration Architecture Intern - Distributed Memory-Centric Accelerators",
-      "company": "Samsung",
-      "url": "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8208641003",
-      "source": "internships",
-      "score": 8,
-      "deadline": null,
-      "tags": [
-        "internship",
-        "focus:internship",
-        "eligibility:verify"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "aa0b404263d9",
-      "title": "Truveta — Software Engineer Intern",
-      "company": "Truveta",
-      "url": "https://job-boards.greenhouse.io/truveta/jobs/6249810004",
-      "source": "internships",
-      "score": 8,
-      "deadline": null,
-      "tags": [
-        "internship",
-        "focus:internship",
-        "eligibility:verify"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
       "key": "04e935d9106b",
       "title": "Microsoft — Research Intern - Deep Learning Group",
       "company": "Microsoft",
@@ -1617,6 +1473,158 @@
       ],
       "ai_summary": "",
       "action_plan": []
+    },
+    {
+      "key": "f5b8d5e4d985",
+      "title": "Ralliant — Software Design Engineer Intern",
+      "company": "Ralliant",
+      "url": "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11154",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "c55293fa1a31",
+      "title": "Jewelers Mutual Group — Data Science Intern",
+      "company": "Jewelers Mutual Group",
+      "url": "https://recruiting.ultipro.com/JEW1003JEWEL/JobBoard/1ddbeeda-8206-7c8c-a849-dd0e865383de/OpportunityDetail?opportunityId=31935864-401f-416a-9671-92af3d294895",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "4968437cb1f4",
+      "title": "Depth Pro 2: Sharp and Temporally Consistent Metric Monocular Depth",
+      "company": "",
+      "url": "https://arxiv.org/abs/2611.26603v1",
+      "source": "arxiv",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "research",
+        "focus:off-topic"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "ffcb1af61055",
+      "title": "SoK: Assessing the Evolution of LLM Capability in Software Vulnerability Research",
+      "company": "",
+      "url": "https://arxiv.org/abs/2611.26601v1",
+      "source": "arxiv",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "research",
+        "focus:off-topic"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "b3703583293f",
+      "title": "Microsoft — Research Intern - AI System Architecture Modeling and Performance",
+      "company": "Microsoft",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557077583",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "Top-tier AI research role aligns with his AI engineer & entrepreneur goals.",
+      "action_plan": [
+        "Week1: Update resume with AI projects (2h).",
+        "Week2: Draft cover letter highlighting TaskFlow, Nova (3h).",
+        "Week3: Submit application via Microsoft portal (1h)."
+      ]
+    },
+    {
+      "key": "ba2c03b55195",
+      "title": "IIT Bombay Physical AI Hackathon",
+      "company": "Indian Institute of Technology (IIT), Bombay",
+      "url": "https://unstop.com/hackathons/iit-bombay-physical-ai-hackathon-iit-bombay-1822209",
+      "source": "unstop",
+      "score": 8,
+      "deadline": "2026-11-26",
+      "tags": [
+        "hackathon",
+        "focus:off-topic"
+      ],
+      "ai_summary": "AI‑focused hackathon at IIT Bombay, high prestige, strong portfolio impact, limited deadline.",
+      "action_plan": [
+        "Form 2‑person team (1d)",
+        "Define AI‑robotic problem aligned with interests (1d)",
+        "Develop simulation prototype (5d)",
+        "Test on hardware (3d)",
+        "Prepare final demo (2d)"
+      ]
+    },
+    {
+      "key": "24a2f54cfec9",
+      "title": "Zoho Administrator Internship",
+      "company": "RBP Finivis Private Limited",
+      "url": "https://unstop.com/internships/zoho-administrator-internship-rbp-finivis-private-limited-1823423",
+      "source": "unstop",
+      "score": 8,
+      "deadline": "2026-12-06",
+      "tags": [
+        "internship",
+        "focus:internship"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "c2b9c6dc1b32",
+      "title": "AI & Forward Deployed Engineer Internship",
+      "company": "RBP Finivis Private Limited",
+      "url": "https://unstop.com/internships/ai-forward-deployed-engineer-internship-rbp-finivis-private-limited-1823388",
+      "source": "unstop",
+      "score": 8,
+      "deadline": "2026-12-06",
+      "tags": [
+        "internship",
+        "focus:internship"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "8f7aae2ef210",
+      "title": "Software Engineering Intern — Electronic Arts",
+      "company": "Electronic Arts",
+      "url": "https://jobs.ea.com/en_US/careers/JobDetail/Software-Engineering-Intern/216554",
+      "source": "ats",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship"
+      ],
+      "ai_summary": "Software engineering internship at EA offers elite industry experience and strong resume signal",
+      "action_plan": [
+        "Update CV with TaskFlow/Nova (2 h)",
+        "Apply via portal (1 h)",
+        "Prepare interview (2 weeks)"
+      ]
     }
   ]
 }
