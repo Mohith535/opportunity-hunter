@@ -209809,6 +209809,87 @@
           "key": "70b984714023"
         }
       ]
+    },
+    {
+      "date": "2026-12-01",
+      "items": [
+        {
+          "title": "ASML — Software Engineer Intern",
+          "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship---Software-Engineer_J-00359214",
+          "source": "internships",
+          "description": "internship | ASML | San Diego, CA | N/A | Other",
+          "deadline": null,
+          "tags": [
+            "internship",
+            "focus:internship",
+            "eligibility:verify"
+          ],
+          "native_id": "bf6dce82-938f-4cf9-a139-4fa75655059d",
+          "score": 8,
+          "ai_score": 7,
+          "ai_summary": "Top-tier company, strong resume signal, aligns with AI engineering goal",
+          "action_plan": [
+            "Update resume with AI projects (1 day)",
+            "Apply via company portal (2 hrs)",
+            "Prepare interview basics (1 week)"
+          ],
+          "dimensions": {
+            "career": 8,
+            "interest": 6,
+            "prestige": 9,
+            "deadline": 2,
+            "skill": 7,
+            "time": 5,
+            "eligible": "yes"
+          },
+          "pitch": "📍 San Diego, Ca",
+          "facts": {
+            "company": "ASML",
+            "location": "San Diego, CA"
+          },
+          "key": "56f03dba8b95"
+        },
+        {
+          "title": "Software Engineering Internship (AI & Open Source)",
+          "url": "https://unstop.com/internships/software-engineering-internship-ai-open-source-raytrace-1839106",
+          "source": "unstop",
+          "description": "internship | online | Pay: Rs 7,000/month | Remote/WFH | Eligibility: open to: students, fresher | Team size: 1-1 | By Raytrace | Raytrace is hiring for Software Engineering Intern (AI & Open Source) About Raytrace is an early-stage AI infrastructure and developer tools startup building an independent verification layer for AI coding agents. Work directly with the founders to ship improvements to open-source tools that developers use. Three paid openings for a three-month internship. Work remotely from anywhere with flexible hours. The stipend is ₹7,000 per month. Applying and participating are free. What you’ll do Identify and reproduce bugs, develop features, improve reliability, suggest technical and product improvements, and write tests and documentation for Raytrace’s open-source projects. Requirements College stu",
+          "deadline": "2026-12-15",
+          "tags": [
+            "internship",
+            "focus:internship"
+          ],
+          "native_id": "1839106",
+          "score": 8,
+          "ai_score": 8,
+          "ai_summary": "AI‑focused startup, remote, tight deadline, high skill/interest payoff",
+          "action_plan": [
+            "Polish GitHub portfolio (2 days)",
+            "Write tailored cover letter (1 day)",
+            "Apply before 2026‑12‑15 (30 mins)"
+          ],
+          "dimensions": {
+            "career": 7,
+            "interest": 9,
+            "prestige": 7,
+            "deadline": 8,
+            "skill": 8,
+            "time": 6,
+            "regret": true,
+            "eligible": "yes"
+          },
+          "pitch": "💰 ₹7,000/month\n🏠 remote",
+          "facts": {
+            "pay_min": 7000,
+            "pay_max": 7000,
+            "remote": true,
+            "company": "Raytrace",
+            "category": "internships",
+            "region": "online"
+          },
+          "key": "82cb201df82b"
+        }
+      ]
     }
   ]
 }
