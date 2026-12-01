@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-01T01:50:48Z",
-  "hunted_at": "2026-11-30T02:32:25Z",
+  "updated_at": "2026-12-01T02:32:37Z",
+  "hunted_at": "2026-12-01T02:32:37Z",
   "items": [
     {
       "key": "22a2a61211bb",
@@ -860,22 +860,6 @@
       "action_plan": []
     },
     {
-      "key": "c7ee0def0775",
-      "title": "Kotlin Heroes: Practice 15 (codeforces.com)",
-      "company": "",
-      "url": "https://codeforces.com/contests/2286",
-      "source": "clist",
-      "score": 9,
-      "deadline": "2026-12-01",
-      "tags": [
-        "contest",
-        "competitive programming",
-        "focus:off-topic"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
       "key": "80087ff5cbb6",
       "title": "Campus Lead Internship",
       "company": "rush crowd",
@@ -1624,6 +1608,25 @@
         "Update CV with TaskFlow/Nova (2 h)",
         "Apply via portal (1 h)",
         "Prepare interview (2 weeks)"
+      ]
+    },
+    {
+      "key": "13c4a3581c47",
+      "title": "MemOnce: A Scalable Memory Architecture for Large Language Models",
+      "company": "",
+      "url": "https://arxiv.org/abs/2611.27973v1",
+      "source": "arxiv",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "research",
+        "focus:off-topic"
+      ],
+      "ai_summary": "Cutting‑edge LLM memory research aligns perfectly with interests; reading deepens expertise",
+      "action_plan": [
+        "Download paper (5 min)",
+        "Read & annotate (2 h)",
+        "Implement core idea in a notebook (1 week)"
       ]
     }
   ]
