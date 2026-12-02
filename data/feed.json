@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-02T01:50:47Z",
-  "hunted_at": "2026-12-01T02:32:37Z",
+  "updated_at": "2026-12-02T02:32:12Z",
+  "hunted_at": "2026-12-02T02:32:12Z",
   "items": [
     {
       "key": "b6ed098a2e67",
@@ -207,21 +207,6 @@
       "deadline": "2026-11-29",
       "tags": [
         "workshop",
-        "focus:off-topic"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "99da0b7aad76",
-      "title": "ActTrident AI Hackathon 2026",
-      "company": "ActTrident",
-      "url": "https://unstop.com/hackathons/acttrident-ai-hackathon-2026-trident-shield-2026-acttrident-1830923",
-      "source": "unstop",
-      "score": 10,
-      "deadline": "2026-12-05",
-      "tags": [
-        "hackathon",
         "focus:off-topic"
       ],
       "ai_summary": "",
@@ -1601,6 +1586,22 @@
       "tags": [
         "internship",
         "focus:internship"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "e1b241aa33af",
+      "title": "Total Quality Logistics — Data Science & Analytics Intern",
+      "company": "Total Quality Logistics",
+      "url": "https://tql.avature.net/en_US/TQLexternalcareers/JobDetail/19764",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
       ],
       "ai_summary": "",
       "action_plan": []
