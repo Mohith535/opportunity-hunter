@@ -1,22 +1,7 @@
 {
-  "updated_at": "2026-12-02T08:50:50Z",
-  "hunted_at": "2026-12-02T02:32:12Z",
+  "updated_at": "2026-12-03T00:53:54Z",
+  "hunted_at": "2026-12-03T00:53:54Z",
   "items": [
-    {
-      "key": "b6ed098a2e67",
-      "title": "CodeWarriors India 2026 - National Hackathon",
-      "company": "BuildX",
-      "url": "https://unstop.com/hackathons/codewarriors-india-2026-national-hackathon-buildx-1817737",
-      "source": "unstop",
-      "score": 10,
-      "deadline": "2026-12-03",
-      "tags": [
-        "hackathon",
-        "focus:off-topic"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
     {
       "key": "331ca88e2162",
       "title": "From College to Software Industry: Skills Every Engineer Should Build",
@@ -103,6 +88,21 @@
       "tags": [
         "internship",
         "focus:internship"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "a4c6cb4855c4",
+      "title": "Build with Google Gemini",
+      "company": "",
+      "url": "https://hack2skill.com/event/buildwithgemini",
+      "source": "hack2skill",
+      "score": 10,
+      "deadline": "2026-12-03",
+      "tags": [
+        "hackathon",
+        "focus:off-topic"
       ],
       "ai_summary": "",
       "action_plan": []
@@ -213,10 +213,70 @@
       "action_plan": []
     },
     {
+      "key": "99da0b7aad76",
+      "title": "ActTrident AI Hackathon 2026",
+      "company": "ActTrident",
+      "url": "https://unstop.com/hackathons/acttrident-ai-hackathon-2026-trident-shield-2026-acttrident-1830923",
+      "source": "unstop",
+      "score": 10,
+      "deadline": "2026-12-05",
+      "tags": [
+        "hackathon",
+        "focus:off-topic"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
       "key": "a170b6db0465",
       "title": "Hack for Good: Open Innovation Hackathon",
       "company": "ICFAI Business School (IBS), Hyderabad",
       "url": "https://unstop.com/hackathons/hack-for-good-open-innovation-hackathon-ibs-hyderabad-1828382",
+      "source": "unstop",
+      "score": 10,
+      "deadline": "2026-12-05",
+      "tags": [
+        "hackathon",
+        "focus:off-topic"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "ed59af5f9e3f",
+      "title": "TWS AgentForge Build Day: Hands-On Agentic AI Workshop",
+      "company": "Delhi institute of technology and management",
+      "url": "https://unstop.com/workshops-webinars/agentforge-build-day-hands-on-agentic-ai-workshop-delhi-institute-of-technology-and-management-1821383",
+      "source": "unstop",
+      "score": 10,
+      "deadline": "2026-12-04",
+      "tags": [
+        "workshop",
+        "focus:off-topic"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "21a6adf09252",
+      "title": "AI Won't Replace You. But Someone Using AI Will",
+      "company": "NoobSync Innovations",
+      "url": "https://unstop.com/workshops-webinars/ai-wont-replace-you-but-someone-using-ai-will-noobsync-innovations-1834807",
+      "source": "unstop",
+      "score": 10,
+      "deadline": "2026-12-05",
+      "tags": [
+        "workshop",
+        "focus:off-topic"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "9260de0fe415",
+      "title": "Infriqa Design. Build. Operate. Challenge",
+      "company": "Infriqa",
+      "url": "https://unstop.com/hackathons/infriqa-design-build-operate-challenge-infriqa-1829467",
       "source": "unstop",
       "score": 10,
       "deadline": "2026-12-05",
@@ -273,62 +333,105 @@
       "action_plan": []
     },
     {
-      "key": "0e6e5b574543",
-      "title": "Cyber Security Internship",
-      "company": "Seemons Technologies",
-      "url": "https://unstop.com/internships/cyber-security-internship-seemons-technologies-1820709",
-      "source": "unstop",
-      "score": 9,
-      "deadline": "2026-12-20",
-      "tags": [
-        "internship",
-        "focus:internship"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "8a0632afa4c2",
-      "title": "Data Science and ML Internship",
-      "company": "Seemons Technologies",
-      "url": "https://unstop.com/internships/data-science-and-ml-internship-seemons-technologies-1820705",
-      "source": "unstop",
-      "score": 9,
-      "deadline": "2026-12-20",
-      "tags": [
-        "internship",
-        "focus:internship"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "039dc4f58503",
-      "title": "AtCoder Beginner Contest 485 (atcoder.jp)",
+      "key": "4eb87f926f1a",
+      "title": "Kiroween 2026",
       "company": "",
-      "url": "https://atcoder.jp/contests/abc485",
-      "source": "clist",
-      "score": 9,
-      "deadline": "2026-11-21",
+      "url": "https://kiroween.devpost.com/",
+      "source": "devpost",
+      "score": 10,
+      "deadline": "2026-12-04",
       "tags": [
-        "contest",
-        "competitive programming",
+        "hackathon",
         "focus:off-topic"
       ],
       "ai_summary": "",
       "action_plan": []
     },
     {
-      "key": "da62f9bb440c",
-      "title": "Biweekly Contest 196 (leetcode.com)",
-      "company": "",
-      "url": "https://leetcode.com/contest/biweekly-contest-196",
-      "source": "clist",
-      "score": 9,
-      "deadline": "2026-11-21",
+      "key": "274c6952922a",
+      "title": "Build and Deploy RAG with AWS",
+      "company": "AWS Student Builder Group at GGSESTC",
+      "url": "https://unstop.com/workshops-webinars/build-and-deploy-rag-with-aws-aws-student-builder-group-at-ggsestc-1838375",
+      "source": "unstop",
+      "score": 10,
+      "deadline": "2026-12-05",
       "tags": [
-        "contest",
-        "competitive programming",
+        "workshop",
+        "focus:off-topic"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "72fd30a99f5c",
+      "title": "Campus Ambassador",
+      "company": "NoobSync Innovations",
+      "url": "https://unstop.com/internships/campus-ambassador-noobsync-innovations-1840701",
+      "source": "unstop",
+      "score": 10,
+      "deadline": "2026-12-16",
+      "tags": [
+        "internship",
+        "focus:internship"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "fbf8b98cfbd7",
+      "title": "Campus Ambassador Internship",
+      "company": "Vriona",
+      "url": "https://unstop.com/internships/campus-ambassador-internship-vriona-1839993",
+      "source": "unstop",
+      "score": 10,
+      "deadline": "2026-12-16",
+      "tags": [
+        "internship",
+        "focus:internship"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "513a23d4d6f3",
+      "title": "Machine Learning Internship",
+      "company": "Vortizo AI",
+      "url": "https://unstop.com/internships/machine-learning-internship-vortizo-ai-1839856",
+      "source": "unstop",
+      "score": 10,
+      "deadline": "2026-12-16",
+      "tags": [
+        "internship",
+        "focus:internship"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "e1db4493775f",
+      "title": "Software Engineer Internship",
+      "company": "Kareers Pvt. Ltd.",
+      "url": "https://unstop.com/internships/software-engineer-internship-kareers-pvt-ltd-1839862",
+      "source": "unstop",
+      "score": 10,
+      "deadline": "2026-12-16",
+      "tags": [
+        "internship",
+        "focus:internship"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "974abba69df3",
+      "title": "Gen Ai Testing Workshop: Learn to Test Chatbots, Ll Ms & Ai Apps Before They Fail",
+      "company": "RaiseTech",
+      "url": "https://unstop.com/workshops-webinars/gen-ai-testing-workshop-learn-to-test-chatbots-ll-ms-ai-apps-before-they-fail-raisetech-1839540",
+      "source": "unstop",
+      "score": 10,
+      "deadline": "2026-12-05",
+      "tags": [
+        "workshop",
         "focus:off-topic"
       ],
       "ai_summary": "",
@@ -820,6 +923,38 @@
       "action_plan": []
     },
     {
+      "key": "3756f1a33a99",
+      "title": "RL Gym Hackathon (hackerrank.com)",
+      "company": "",
+      "url": "https://hackerrank.com/contests/rl-gym-dec-26",
+      "source": "clist",
+      "score": 9,
+      "deadline": "2026-12-05",
+      "tags": [
+        "contest",
+        "competitive programming",
+        "focus:off-topic"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "1a57c5f2944d",
+      "title": "AtCoder Beginner Contest 487 (atcoder.jp)",
+      "company": "",
+      "url": "https://atcoder.jp/contests/abc487",
+      "source": "clist",
+      "score": 9,
+      "deadline": "2026-12-05",
+      "tags": [
+        "contest",
+        "competitive programming",
+        "focus:off-topic"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
       "key": "c3f7ee3d2d86",
       "title": "IIT Bombay E-Summit’26 Workshop: Generative AI Unleashed | Google Cloud × E-Cell IIT Bombay",
       "company": "Indian Institute of Technology (IIT), Bombay",
@@ -860,13 +995,13 @@
       ]
     },
     {
-      "key": "8ff67cae4163",
-      "title": "Community Growth Internship",
-      "company": "SRs Adyapan Edutech Private Limited (Adyapan School)",
-      "url": "https://unstop.com/internships/community-growth-internship-srs-adyapan-edutech-private-limited-adyapan-school-1821122",
+      "key": "78dc3f9a0643",
+      "title": "Finance Internship",
+      "company": "The Capital School",
+      "url": "https://unstop.com/internships/finance-internship-the-capital-school-1839534",
       "source": "unstop",
-      "score": 8,
-      "deadline": "2026-11-28",
+      "score": 9,
+      "deadline": "2026-12-16",
       "tags": [
         "internship",
         "focus:internship"
@@ -875,235 +1010,12 @@
       "action_plan": []
     },
     {
-      "key": "5349551e1450",
-      "title": "Instagram Content & Reels Creator Internship",
-      "company": "Designoweb Technologies PVT. LTD.",
-      "url": "https://unstop.com/internships/instagram-content-reels-creator-internship-designoweb-technologies-pvt-ltd-1820949",
-      "source": "unstop",
-      "score": 8,
-      "deadline": "2026-12-04",
-      "tags": [
-        "internship",
-        "focus:internship"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "fe5ff1d5a40a",
-      "title": "Project Coordinator Internship",
-      "company": "The Tann Mann Gaadi",
-      "url": "https://unstop.com/internships/project-coordinator-internship-the-tann-mann-gaadi-1820943",
-      "source": "unstop",
-      "score": 8,
-      "deadline": "2026-12-04",
-      "tags": [
-        "internship",
-        "focus:internship",
-        "eligibility:verify"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "51883ad52f61",
-      "title": "Tesla — Software Engineer Intern - SI Hardware Architecture Simulation",
-      "company": "Tesla",
-      "url": "https://www.tesla.com/careers/search/job/290756",
-      "source": "internships",
-      "score": 8,
-      "deadline": null,
-      "tags": [
-        "internship",
-        "focus:internship",
-        "eligibility:verify"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "40c4612c57d1",
-      "title": "Applied Research Associates — Software Engineer Intern",
-      "company": "Applied Research Associates",
-      "url": "https://recruiting.ultipro.com/APP1010ARAI/JobBoard/07442cec-d18e-4589-ab15-8342edc29af7/OpportunityDetail?opportunityId=0e5ea52f-9c4b-45f8-9a60-86678d8e3fd8",
-      "source": "internships",
-      "score": 8,
-      "deadline": null,
-      "tags": [
-        "internship",
-        "focus:internship",
-        "eligibility:verify"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "20fa9ee343e7",
-      "title": "Mesirow — Software Developer Intern - IT",
-      "company": "Mesirow",
-      "url": "https://recruiting2.ultipro.com/mes1003mfac/JobBoard/69451223-cdce-4faf-9407-23a2cd5ac83b/OpportunityDetail?opportunityId=fff73393-2657-4159-86d3-5a04f5767214",
-      "source": "internships",
-      "score": 8,
-      "deadline": null,
-      "tags": [
-        "internship",
-        "focus:internship",
-        "eligibility:verify"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "e6c33bc5fa78",
-      "title": "Calamos Investments — Data Science Intern",
-      "company": "Calamos Investments",
-      "url": "https://recruiting2.ultipro.com/cal1001cala/JobBoard/46b96419-fba6-4dd0-a5fa-715bdfcf845b/OpportunityDetail?opportunityId=eb5cd89f-4e14-4b46-ab4d-f68f12bf61af",
-      "source": "internships",
-      "score": 8,
-      "deadline": null,
-      "tags": [
-        "internship",
-        "focus:internship",
-        "eligibility:verify"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "13dcea7325df",
-      "title": "GCI — Software Developer Intern",
-      "company": "GCI",
-      "url": "https://recruiting.ultipro.com/GCI1000GCI/JobBoard/09636f6c-2fa1-4a76-adb9-57dea469416b/OpportunityDetail?opportunityId=561ce011-a9e5-4635-b991-2c8abd3d88bf",
-      "source": "internships",
-      "score": 8,
-      "deadline": null,
-      "tags": [
-        "internship",
-        "focus:internship",
-        "eligibility:verify"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "af2fa3adfb1c",
-      "title": "MDA Space — Engineering Student Co-op - AI/ML Specialist",
-      "company": "MDA Space",
-      "url": "https://recruiting.ultipro.ca/MAC5000MCDW/JobBoard/664818ff-3594-4bec-9f30-3394e59e19f3/OpportunityDetail?opportunityId=b5aef546-676b-4f7a-8c20-acfa8f25069f",
-      "source": "internships",
-      "score": 8,
-      "deadline": null,
-      "tags": [
-        "internship",
-        "focus:internship",
-        "eligibility:verify"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "cb33cf7245d8",
-      "title": "Southwest Power Pool — Operations Developer Intern",
-      "company": "Southwest Power Pool",
-      "url": "https://recruiting2.ultipro.com/SOU1052SPPI/JobBoard/bc99b5f0-ed6b-436e-b545-2196af0704de/OpportunityDetail?opportunityId=51168e8a-cd42-4169-9c50-0019367a9d83",
-      "source": "internships",
-      "score": 8,
-      "deadline": null,
-      "tags": [
-        "internship",
-        "focus:internship",
-        "eligibility:verify"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "e9cd1bec2dfe",
-      "title": "Meridian Credit Union — Data and Artificial Intelligence Student Intern",
-      "company": "Meridian Credit Union",
-      "url": "https://recruiting.ultipro.ca/MER5001MCUL/JobBoard/6c1f133f-d0ac-48cd-a17d-bc54fe044ce3/OpportunityDetail?opportunityId=ea375757-76a7-4b9e-81d0-478ed7beb2e1",
-      "source": "internships",
-      "score": 8,
-      "deadline": null,
-      "tags": [
-        "internship",
-        "focus:internship",
-        "eligibility:verify"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "2a99bf5e99a4",
-      "title": "Microsoft — Research Intern - AI /Machine Learning Numerics & Efficiency",
-      "company": "Microsoft",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557076215",
-      "source": "internships",
-      "score": 8,
-      "deadline": null,
-      "tags": [
-        "internship",
-        "focus:internship",
-        "eligibility:verify"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "265f32800c28",
-      "title": "Ralliant — Software Engineering Intern - AI Building",
-      "company": "Ralliant",
-      "url": "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11324",
-      "source": "internships",
-      "score": 8,
-      "deadline": null,
-      "tags": [
-        "internship",
-        "focus:internship",
-        "eligibility:verify"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "f5b8d5e4d985",
-      "title": "Ralliant — Software Design Engineer Intern",
-      "company": "Ralliant",
-      "url": "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11154",
-      "source": "internships",
-      "score": 8,
-      "deadline": null,
-      "tags": [
-        "internship",
-        "focus:internship",
-        "eligibility:verify"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "c55293fa1a31",
-      "title": "Jewelers Mutual Group — Data Science Intern",
-      "company": "Jewelers Mutual Group",
-      "url": "https://recruiting.ultipro.com/JEW1003JEWEL/JobBoard/1ddbeeda-8206-7c8c-a849-dd0e865383de/OpportunityDetail?opportunityId=31935864-401f-416a-9671-92af3d294895",
-      "source": "internships",
-      "score": 8,
-      "deadline": null,
-      "tags": [
-        "internship",
-        "focus:internship",
-        "eligibility:verify"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "4968437cb1f4",
-      "title": "Depth Pro 2: Sharp and Temporally Consistent Metric Monocular Depth",
+      "key": "4cf7cba268c7",
+      "title": "Evaluating Open-Ended Decision-Making with LLM-as-Environment",
       "company": "",
-      "url": "https://arxiv.org/abs/2611.26603v1",
+      "url": "https://arxiv.org/abs/2612.02437v1",
       "source": "arxiv",
-      "score": 8,
+      "score": 9,
       "deadline": null,
       "tags": [
         "research",
@@ -1113,38 +1025,23 @@
       "action_plan": []
     },
     {
-      "key": "ffcb1af61055",
-      "title": "SoK: Assessing the Evolution of LLM Capability in Software Vulnerability Research",
-      "company": "",
-      "url": "https://arxiv.org/abs/2611.26601v1",
-      "source": "arxiv",
-      "score": 8,
-      "deadline": null,
-      "tags": [
-        "research",
-        "focus:off-topic"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "b3703583293f",
-      "title": "Microsoft — Research Intern - AI System Architecture Modeling and Performance",
-      "company": "Microsoft",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557077583",
+      "key": "18e2c4fedc29",
+      "title": "Qualcomm — AI/ML Research Intern - Autonomous Agents",
+      "company": "Qualcomm",
+      "url": "https://qualcomm.eightfold.ai/careers/job/446722470696",
       "source": "internships",
-      "score": 8,
+      "score": 9,
       "deadline": null,
       "tags": [
         "internship",
         "focus:internship",
         "eligibility:verify"
       ],
-      "ai_summary": "Top-tier AI research role aligns with his AI engineer & entrepreneur goals.",
+      "ai_summary": "Top‑tier Qualcomm AI research on agents aligns perfectly with his goals. · ⚠ verify eligibility: Requires work‑permit for Canada; student st",
       "action_plan": [
-        "Week1: Update resume with AI projects (2h).",
-        "Week2: Draft cover letter highlighting TaskFlow, Nova (3h).",
-        "Week3: Submit application via Microsoft portal (1h)."
+        "Research visa requirements (2h); prepare CV highlighting AI projects (4h).",
+        "Contact recruiter for eligibility clarification (1h).",
+        "Submit application before deadline."
       ]
     },
     {
@@ -1595,6 +1492,102 @@
       "title": "Total Quality Logistics — Data Science & Analytics Intern",
       "company": "Total Quality Logistics",
       "url": "https://tql.avature.net/en_US/TQLexternalcareers/JobDetail/19764",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "0df5fb77d14a",
+      "title": "Total Quality Logistics — AI Product Intern",
+      "company": "Total Quality Logistics",
+      "url": "https://tql.avature.net/en_US/TQLexternalcareers/JobDetail/19757",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "7dce857d4ad9",
+      "title": "Digital Control — Software Engineer Intern",
+      "company": "Digital Control",
+      "url": "https://apply.workable.com/digital-control/j/AB9A181560/apply",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "58f273594207",
+      "title": "Best Egg — Software Engineer Intern",
+      "company": "Best Egg",
+      "url": "https://jobs.lever.co/BestEgg/c29a9c21-d939-4a5a-82fd-4b1440d71392/apply",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "b6ce69f0367a",
+      "title": "Veeva Systems — Software Engineer Intern",
+      "company": "Veeva Systems",
+      "url": "https://jobs.lever.co/veeva/f277bc52-1dd6-4447-ac3b-a6127e625ec7/apply",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "0d4dea3aa90e",
+      "title": "Veeva Systems — Software Engineer Intern",
+      "company": "Veeva Systems",
+      "url": "https://jobs.lever.co/veeva/4738ae75-9f7b-4082-b129-69fb82f6d7b2/apply",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "d299700942ef",
+      "title": "Tombras — Data Science Intern",
+      "company": "Tombras",
+      "url": "https://ats.rippling.com/tombrascareers/jobs/fe7d5efc-78ca-4e57-8f46-2b9a1c9e8cf9",
       "source": "internships",
       "score": 8,
       "deadline": null,
