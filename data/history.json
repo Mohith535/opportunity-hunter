@@ -213415,6 +213415,1908 @@
           "key": "563c08754416"
         }
       ]
+    },
+    {
+      "date": "2026-12-03",
+      "items": [
+        {
+          "title": "Gen Ai Testing Workshop: Learn to Test Chatbots, Ll Ms & Ai Apps Before They Fail",
+          "url": "https://unstop.com/workshops-webinars/gen-ai-testing-workshop-learn-to-test-chatbots-ll-ms-ai-apps-before-they-fail-raisetech-1839540",
+          "source": "unstop",
+          "description": "workshop | online | Remote/WFH | Eligibility: open to: fresher, corporates, students | Team size: 1-1 | By RaiseTech | AI can generate answers. Can you test them? Chatbots, AI assistants and LLM-powered features are going into real products, and every one of them needs someone who can check that the answers are accurate, safe and fair. That job is quickly becoming one of the most valuable skills in QA. Join this live 2-hour workshop by Quality Thought on 5 Dec, 11:00 AM – 1:00 PM to see how Gen AI applications are tested in real projects, and how you can start. What you'll learn Why testing AI is different: AI gives different answers each time, so normal pass/fail checks don't work. You'll see what replaces them. How LLM apps work: tokens, context windows, temperature, prompts and RAG, explained simply The b",
+          "deadline": "2026-12-05",
+          "tags": [
+            "workshop",
+            "focus:off-topic"
+          ],
+          "native_id": "1839540",
+          "score": 10,
+          "ai_score": 5,
+          "ai_summary": "Short 2‑hr workshop, modest resume boost, aligns with testing AI skill.",
+          "action_plan": [
+            "Allocate 2h on Dec 5 to attend live session",
+            "Add notes to personal repo",
+            "Write a short blog post on testing insights"
+          ],
+          "dimensions": {
+            "career": 4,
+            "interest": 6,
+            "prestige": 3,
+            "deadline": 5,
+            "skill": 5,
+            "time": 4,
+            "eligible": "yes"
+          },
+          "pitch": "⏳ closes in 2 days",
+          "facts": {
+            "remote": true,
+            "company": "RaiseTech",
+            "category": "workshops",
+            "region": "online"
+          },
+          "key": "974abba69df3"
+        },
+        {
+          "title": "Kiroween 2026",
+          "url": "https://kiroween.devpost.com/",
+          "source": "devpost",
+          "description": "hackathon | Online | Oct 30 - Dec 04, 2026 | prize $ 100,000 | themes: Beginner Friendly, Machine Learning/AI, Open Ended",
+          "deadline": "2026-12-04",
+          "tags": [
+            "hackathon",
+            "focus:off-topic"
+          ],
+          "native_id": "31667",
+          "score": 10,
+          "ai_score": 6,
+          "ai_summary": "Large prize, broad AI theme, good for portfolio but generic hackathon.",
+          "action_plan": [
+            "Form a 2‑person team by Dec 1",
+            "Sketch a RAG prototype by Dec 10",
+            "Submit before Dec 4 deadline"
+          ],
+          "dimensions": {
+            "career": 5,
+            "interest": 7,
+            "prestige": 5,
+            "deadline": 7,
+            "skill": 6,
+            "time": 5,
+            "eligible": "yes"
+          },
+          "pitch": "⏳ closes in 1 day",
+          "key": "4eb87f926f1a"
+        },
+        {
+          "title": "Build and Deploy RAG with AWS",
+          "url": "https://unstop.com/workshops-webinars/build-and-deploy-rag-with-aws-aws-student-builder-group-at-ggsestc-1838375",
+          "source": "unstop",
+          "description": "workshop | online | Remote/WFH | Team size: 1-1 | By AWS Student Builder Group at GGSESTC | AWS SBG at GGSESTC – 2nd Event Join us for an exciting technical learning session on Build and Deploy a RAG Application on AWS , featuring Sonal Sarda Ma’am as our speaker. Discover how Retrieval-Augmented Generation (RAG) works and explore how to build and deploy RAG applications using AWS. Event Details Date: 5 December 2026 (Saturday) Time: 6:00 PM – 8:00 PM Mode: Online What to Expect Practical insights into RAG and AWS. Understanding real-world AI and cloud applications. Certificate of participation. Networking with fellow students and tech enthusiasts. An opportunity to explore practical applications of Generative AI. Whether you're a beginner or interested in AI and cloud computing, t",
+          "deadline": "2026-12-05",
+          "tags": [
+            "workshop",
+            "focus:off-topic"
+          ],
+          "native_id": "1838375",
+          "score": 10,
+          "ai_score": 6,
+          "ai_summary": "Hands‑on RAG on AWS builds relevant skills; certificate modest prestige.",
+          "action_plan": [
+            "Watch AWS intro video (1h)",
+            "Build RAG demo (3h)",
+            "Upload to GitHub with README"
+          ],
+          "dimensions": {
+            "career": 5,
+            "interest": 8,
+            "prestige": 4,
+            "deadline": 5,
+            "skill": 7,
+            "time": 5,
+            "eligible": "yes"
+          },
+          "pitch": "🏢 Amazon\n⏳ closes in 2 days",
+          "facts": {
+            "remote": true,
+            "company": "AWS Student Builder Group at GGSESTC",
+            "category": "workshops",
+            "region": "online"
+          },
+          "key": "274c6952922a"
+        },
+        {
+          "title": "Build with Google Gemini",
+          "url": "https://hack2skill.com/event/buildwithgemini",
+          "source": "hack2skill",
+          "description": "hackathon | virtual | Hack2Skill | registration closes 2026-12-03",
+          "deadline": "2026-12-03",
+          "tags": [
+            "hackathon",
+            "focus:off-topic"
+          ],
+          "native_id": "h2s:buildwithgemini",
+          "score": 10,
+          "ai_score": 6,
+          "ai_summary": "Google‑branded hackathon, good signal, aligns with Gemini interest.",
+          "action_plan": [
+            "Register by Dec 3",
+            "Brainstorm Gemini‑centric project (2d)",
+            "Develop MVP (1w)",
+            "Submit before deadline"
+          ],
+          "dimensions": {
+            "career": 6,
+            "interest": 8,
+            "prestige": 6,
+            "deadline": 6,
+            "skill": 6,
+            "time": 5,
+            "regret": true,
+            "eligible": "yes"
+          },
+          "pitch": "🏢 Google\n⏳ closes today",
+          "facts": {
+            "remote": true,
+            "platform": "Hack2Skill"
+          },
+          "key": "a4c6cb4855c4"
+        },
+        {
+          "title": "AI Won't Replace You. But Someone Using AI Will",
+          "url": "https://unstop.com/workshops-webinars/ai-wont-replace-you-but-someone-using-ai-will-noobsync-innovations-1834807",
+          "source": "unstop",
+          "description": "workshop | online | Remote/WFH | Eligibility: open to: students, fresher, corporates | Team size: 1-1 | By NoobSync Innovations | AI Won't Replace You. But Someone Using AI Will. Register Now : hi.noobsync.com/events/ai-wont-replace-you-but-someone-using-ai-will-season-2 Build With AI — Free Live Demo | Explore Your Path to an AI Internship The world of AI is evolving rapidly, creating new opportunities for students, freshers, job seekers, and professionals. But how do you get started? What skills do you need? And how can you prepare yourself for opportunities like AI internships and future AI careers? JOIN WHATSAPP GROUP FOR UPDATES & ANNOUNCEMENTS : https://chat.whatsapp.com/E9tSRFv066kCMAOwhyOa1Whttpshttps:// Join NoobSync HI for Build With AI – Free Live Demo, a session designed to help you explore the AI ecosystem",
+          "deadline": "2026-12-05",
+          "tags": [
+            "workshop",
+            "focus:off-topic"
+          ],
+          "native_id": "1834807",
+          "score": 10,
+          "ai_score": 4,
+          "ai_summary": "General AI career talk, low prestige, limited skill gain.",
+          "action_plan": [
+            "Attend live session (2h)",
+            "Summarize key points in notes",
+            "Share summary with peers"
+          ],
+          "dimensions": {
+            "career": 3,
+            "interest": 5,
+            "prestige": 2,
+            "deadline": 4,
+            "skill": 4,
+            "time": 4,
+            "eligible": "yes"
+          },
+          "pitch": "⏳ closes in 2 days",
+          "facts": {
+            "remote": true,
+            "company": "NoobSync Innovations",
+            "category": "workshops",
+            "region": "online"
+          },
+          "key": "21a6adf09252"
+        },
+        {
+          "title": "ActTrident AI Hackathon 2026",
+          "url": "https://unstop.com/hackathons/acttrident-ai-hackathon-2026-trident-shield-2026-acttrident-1830923",
+          "source": "unstop",
+          "description": "hackathon | online | Remote/WFH | Eligibility: open to: students; passout: 2027, 2028, 2029; courses: btech, mtech, integrated, bca | Team size: 1-3 | Prize: cash 30000 | By ActTrident | Innovate. Build. Secure the Future. ActTrident invites passionate developers, students, AI enthusiasts and technology innovators to participate in the ActTrident AI Hackathon 2026 — an online innovation challenge designed to encourage the development of intelligent, secure and impactful technology solutions. Under the theme Building a Safer and Smarter Digital Future with AI , participants will explore emerging technologies and solve real-world challenges through artificial intelligence, cybersecurity, intelligent automation and digital trust. Innovation Tracks: AI-Powered Cybersecurity Secure Software Development Lifecycle (SDLC) Software Supply Chain Security & Policy Enforcement Governanc",
+          "deadline": "2026-12-05",
+          "tags": [
+            "hackathon",
+            "focus:off-topic"
+          ],
+          "native_id": "1830923",
+          "score": 10,
+          "ai_score": 6,
+          "ai_summary": "AI hackathon with security angle, decent portfolio piece, cash prize modest.",
+          "action_plan": [
+            "Create 2‑person team by Dec 2",
+            "Define security‑focused AI solution (2d)",
+            "Build prototype (1w)",
+            "Submit by Dec 5"
+          ],
+          "dimensions": {
+            "career": 5,
+            "interest": 7,
+            "prestige": 5,
+            "deadline": 6,
+            "skill": 6,
+            "time": 5,
+            "eligible": "yes"
+          },
+          "pitch": "🏆 ₹30,000 in prizes\n⏳ closes in 2 days",
+          "facts": {
+            "remote": true,
+            "company": "ActTrident",
+            "category": "hackathons",
+            "region": "online"
+          },
+          "key": "99da0b7aad76"
+        },
+        {
+          "title": "TWS AgentForge Build Day: Hands-On Agentic AI Workshop",
+          "url": "https://unstop.com/workshops-webinars/agentforge-build-day-hands-on-agentic-ai-workshop-delhi-institute-of-technology-and-management-1821383",
+          "source": "unstop",
+          "description": "workshop | offline | Eligibility: open to: students | Team size: 1-1 | By Delhi institute of technology and management | What You Will Learn & Build: Session 01 (Think): Autonomous AI Agents vs. traditional chatbots, Tool Calling, and the ReAct (Thought -> Action -> Observation) execution loop. Session 02 (Hands-On Build): Setting up free 8-hour AWS Builder Center sandboxes (no credit card required), writing Python @tool callables, connecting Claude 3.5 Sonnet on Amazon Bedrock, and rapid no-code prototyping with Google Opal. Session 03 (Verify & Rewards): Unlocking AWS Student Rewards via SheerID (12 months of AWS Skill Builder Premium, AWS credits, and certification vouchers). Guidelines & Eligibility: Open to all undergraduate/postgraduate students (inter-specialization allowed; individual participation). P",
+          "deadline": "2026-12-04",
+          "tags": [
+            "workshop",
+            "focus:off-topic"
+          ],
+          "native_id": "1821383",
+          "score": 10,
+          "ai_score": 8,
+          "ai_summary": "Agentic AI workshop, hands‑on building with Claude & AWS, strong resume signal.",
+          "action_plan": [
+            "Reserve spot (quick sign‑up)",
+            "Set up AWS sandbox (1h)",
+            "Implement ReAct loop demo (3h)",
+            "Document and push code to GitHub"
+          ],
+          "dimensions": {
+            "career": 8,
+            "interest": 10,
+            "prestige": 7,
+            "deadline": 7,
+            "skill": 9,
+            "time": 6,
+            "regret": true,
+            "eligible": "yes"
+          },
+          "pitch": "⏳ closes in 1 day",
+          "facts": {
+            "company": "Delhi institute of technology and management",
+            "category": "workshops",
+            "region": "offline"
+          },
+          "key": "ed59af5f9e3f"
+        },
+        {
+          "title": "Infriqa Design. Build. Operate. Challenge",
+          "url": "https://unstop.com/hackathons/infriqa-design-build-operate-challenge-infriqa-1829467",
+          "source": "unstop",
+          "description": "hackathon | online | Remote/WFH | Team size: 1-5 | Prize: cash 5000 | By Infriqa | Infriqa: Design. Build. Operate. Challenge Build the Next Generation of AI Applications — From Architecture to Production Most hackathons stop at a prototype. At Infriqa — The Agentic Cloud for AI Applications — we challenge you to experience the complete engineering lifecycle: designing scalable architecture, building functional software, deploying it to the cloud, and operating it in production. Quick Overview Detail Information Challenge Window November 30 – December 20, 2026 Registration Deadline December 5, 2026, 11:59 PM IST Project Submission Deadline December 20, 2026, 11:59 PM IST Mode 100% Online (Virtual via Unstop) Team Size Individual or up to 5 members Eligibility Students, dev",
+          "deadline": "2026-12-05",
+          "tags": [
+            "hackathon",
+            "focus:off-topic"
+          ],
+          "native_id": "1829467",
+          "score": 10,
+          "ai_score": 7,
+          "ai_summary": "End‑to‑end AI app challenge, aligns with building & deployment focus.",
+          "action_plan": [
+            "Form team (max 5) by Dec 2",
+            "Design architecture doc (2d)",
+            "Build & deploy prototype (1w)",
+            "Submit by Dec 20"
+          ],
+          "dimensions": {
+            "career": 6,
+            "interest": 9,
+            "prestige": 6,
+            "deadline": 6,
+            "skill": 7,
+            "time": 5,
+            "eligible": "yes"
+          },
+          "pitch": "🏆 ₹5,000 in prizes\n⏳ closes in 2 days",
+          "facts": {
+            "remote": true,
+            "company": "Infriqa",
+            "category": "hackathons",
+            "region": "online"
+          },
+          "key": "9260de0fe415"
+        },
+        {
+          "title": "13th Interdisciplinary Conference on Health, Humanities, Technology and Management Research (ICHTMR 2026)",
+          "url": "https://unstop.com/conferences/13th-interdisciplinary-conference-on-health-humanities-technology-and-management-research-ichtmr-2026-manipa-1722662",
+          "source": "unstop",
+          "description": "conference | offline | Team size: 1-1 | By Manipal Academy of Higher Education (MAHE), Karnataka | The 13th Interdisciplinary Conference on Health, Humanities, Technology and Management Research (ICHTMR 2026), organized by the MAHE Student Research Forum (MAHE SRF), is a premier interdisciplinary research conference centered on the theme \"Convergence for Science.\" The conference aims to bring together students, researchers, academicians, clinicians, and professionals from diverse disciplines to foster collaboration, innovation, and knowledge exchange. Eligibility: Open to Undergraduate (UG), Postgraduate (PG), PhD scholars, research scholars, faculty, and professionals from all disciplines. Participants from health sciences, humanities, management, social sciences, engineering, technology",
+          "deadline": "2026-12-05",
+          "tags": [
+            "conference",
+            "focus:off-topic"
+          ],
+          "native_id": "1722662",
+          "score": 10,
+          "ai_score": 3,
+          "ai_summary": "Broad interdisciplinary conference, low AI focus, modest resume boost.",
+          "action_plan": [
+            "Read call, draft abstract (2h)",
+            "Prepare short talk (4h)",
+            "Submit before deadline (1h)"
+          ],
+          "dimensions": {
+            "career": 3,
+            "interest": 2,
+            "prestige": 4,
+            "deadline": 5,
+            "skill": 3,
+            "time": 4,
+            "eligible": "yes"
+          },
+          "pitch": "⏳ closes in 2 days",
+          "facts": {
+            "company": "Manipal Academy of Higher Education (MAHE), Karnataka",
+            "category": "conferences",
+            "region": "offline"
+          },
+          "key": "84f826e0d08b"
+        },
+        {
+          "title": "Dry Run: DSA Challenge",
+          "url": "https://unstop.com/hackathons/dry-run-dsa-challenge-ibs-hyderabad-1829921",
+          "source": "unstop",
+          "description": "hackathon | online | Remote/WFH | Team size: 1-1 | By ICFAI Business School (IBS), Hyderabad | Can you predict what a recursive function returns without running it? Spot why one loop is O(n log n)? Pick the right data structure in a second? Dry Run is a fast, focused test of the fundamentals every coding interview leans on. It's no-IDE and no-compiler: just you, the logic and 25 minutes. Rules and guidelines: Individual participation. Open to UG and PG students from any stream. One attempt only, with a continuous 25-minute timer. Start by 9:35 PM IST on 13th December to get the full 25 minutes. The assessment closes at 10:00 PM IST. All questions are objective (four options, one correct). There are no executable coding problems. Code snippets are in simple Python. Pen and paper for ro",
+          "deadline": "2026-12-05",
+          "tags": [
+            "hackathon",
+            "focus:off-topic"
+          ],
+          "native_id": "1829921",
+          "score": 10,
+          "ai_score": 3,
+          "ai_summary": "Quick DSA test, good for interview prep but little long‑term impact.",
+          "action_plan": [
+            "Set alarm for 9:30 PM",
+            "Gather pen & paper (5m)",
+            "Take test (25m)",
+            "Review answers (10m)"
+          ],
+          "dimensions": {
+            "career": 2,
+            "interest": 3,
+            "prestige": 2,
+            "deadline": 7,
+            "skill": 2,
+            "time": 5,
+            "eligible": "yes"
+          },
+          "pitch": "⏳ closes in 2 days",
+          "facts": {
+            "remote": true,
+            "company": "ICFAI Business School (IBS), Hyderabad",
+            "category": "hackathons",
+            "region": "online"
+          },
+          "key": "6a656b3b95e0"
+        },
+        {
+          "title": "NOVATRIX 2026 | Open Innovation Hackathon",
+          "url": "https://unstop.com/hackathons/novatrix-2026-altairx-tech-1829639",
+          "source": "unstop",
+          "description": "hackathon | online | Remote/WFH | Eligibility: open to: students; courses: btech, mtech | Team size: 1-1 | By AltairX Tech | Your Ideas. Your Innovation. Your Future. Welcome to NOVATRIX 2026 , an Open Innovation Hackathon organized by AltairX Tech . NOVATRIX provides a platform for creative thinkers, developers, and aspiring innovators to transform their ideas into impactful solutions. Participants are free to explore any domain, identify real-world challenges, and build innovative solutions using technology and creativity. Event Details: Organizer: AltairX Tech Mode: Online Participation: Individual Type: Open Innovation Hackathon Innovation Domains: Participants can build projects in any domain, including: Artificial Intelligence and Machine Learning Web and Mobile App Development FinTech and Business Solutions",
+          "deadline": "2026-12-03",
+          "tags": [
+            "hackathon",
+            "focus:off-topic"
+          ],
+          "native_id": "1829639",
+          "score": 10,
+          "ai_score": 6,
+          "ai_summary": "Open AI hackathon aligns with building AI projects; decent resume signal.",
+          "action_plan": [
+            "Brainstorm AI project idea (2h)",
+            "Set up repo & skeleton (1h)",
+            "Implement MVP (10h)",
+            "Submit before deadline (1h)"
+          ],
+          "dimensions": {
+            "career": 5,
+            "interest": 8,
+            "prestige": 5,
+            "deadline": 6,
+            "skill": 7,
+            "time": 5,
+            "regret": true,
+            "eligible": "yes"
+          },
+          "pitch": "⏳ closes today",
+          "facts": {
+            "remote": true,
+            "company": "AltairX Tech",
+            "category": "hackathons",
+            "region": "online"
+          },
+          "key": "32b09535dcde"
+        },
+        {
+          "title": "RL Gym Hackathon (hackerrank.com)",
+          "url": "https://hackerrank.com/contests/rl-gym-dec-26",
+          "source": "clist",
+          "description": "competitive programming contest on hackerrank.com; starts 2026-12-05T04:30:00",
+          "deadline": "2026-12-05",
+          "tags": [
+            "contest",
+            "competitive programming",
+            "focus:off-topic"
+          ],
+          "native_id": "72609291",
+          "score": 9,
+          "ai_score": 3,
+          "ai_summary": "RL contest, niche interest, low career leverage.",
+          "action_plan": [
+            "Review RL basics (1h)",
+            "Solve practice problems (2h)",
+            "Participate contest (2h)"
+          ],
+          "dimensions": {
+            "career": 2,
+            "interest": 4,
+            "prestige": 2,
+            "deadline": 6,
+            "skill": 2,
+            "time": 6,
+            "eligible": "yes"
+          },
+          "pitch": "⏳ closes in 2 days",
+          "key": "3756f1a33a99"
+        },
+        {
+          "title": "AtCoder Beginner Contest 487 (atcoder.jp)",
+          "url": "https://atcoder.jp/contests/abc487",
+          "source": "clist",
+          "description": "competitive programming contest on atcoder.jp; starts 2026-12-05T12:00:00",
+          "deadline": "2026-12-05",
+          "tags": [
+            "contest",
+            "competitive programming",
+            "focus:off-topic"
+          ],
+          "native_id": "72173668",
+          "score": 9,
+          "ai_score": 3,
+          "ai_summary": "Beginner CP contest, good practice but minimal impact on AI goals.",
+          "action_plan": [
+            "Warm‑up with past ABC problems (1h)",
+            "Compete in contest (2h)"
+          ],
+          "dimensions": {
+            "career": 2,
+            "interest": 4,
+            "prestige": 2,
+            "deadline": 6,
+            "skill": 2,
+            "time": 6,
+            "eligible": "yes"
+          },
+          "pitch": "⏳ closes in 2 days",
+          "key": "1a57c5f2944d"
+        },
+        {
+          "title": "Biweekly Contest 197 (leetcode.com)",
+          "url": "https://leetcode.com/contest/biweekly-contest-197",
+          "source": "clist",
+          "description": "competitive programming contest on leetcode.com; starts 2026-12-05T14:30:00",
+          "deadline": "2026-12-05",
+          "tags": [
+            "contest",
+            "competitive programming",
+            "focus:off-topic"
+          ],
+          "native_id": "72475054",
+          "score": 9,
+          "ai_score": 3,
+          "ai_summary": "LeetCode contest, interview prep focus, low strategic value.",
+          "action_plan": [
+            "Review recent contest editorial (1h)",
+            "Attempt contest (2h)"
+          ],
+          "dimensions": {
+            "career": 2,
+            "interest": 4,
+            "prestige": 2,
+            "deadline": 6,
+            "skill": 2,
+            "time": 6,
+            "eligible": "yes"
+          },
+          "pitch": "⏳ closes in 2 days",
+          "key": "0ae28ad7398d"
+        },
+        {
+          "title": "Codeforces Round 1139 (Div. 2) (codeforces.com)",
+          "url": "https://codeforces.com/contests/2294",
+          "source": "clist",
+          "description": "competitive programming contest on codeforces.com; starts 2026-12-05T14:35:00",
+          "deadline": "2026-12-05",
+          "tags": [
+            "contest",
+            "competitive programming",
+            "focus:off-topic"
+          ],
+          "native_id": "72857677",
+          "score": 9,
+          "ai_score": 3,
+          "ai_summary": "Codeforces round, routine CP activity, little relevance to AI building.",
+          "action_plan": [
+            "Solve warm‑up problems (30m)",
+            "Enter round (2h)"
+          ],
+          "dimensions": {
+            "career": 2,
+            "interest": 4,
+            "prestige": 2,
+            "deadline": 6,
+            "skill": 2,
+            "time": 6,
+            "eligible": "yes"
+          },
+          "pitch": "⏳ closes in 2 days",
+          "key": "a6de6117059c"
+        },
+        {
+          "title": "Business Operations Internship",
+          "url": "https://unstop.com/internships/business-operations-internship-ayodhaam-spiritvel-private-limted-1839355",
+          "source": "unstop",
+          "description": "internship | online | Pay: Rs 4,000/month | Remote/WFH | Eligibility: open to: fresher, students; courses: mba1, mba2, bba, bSchoolOthers, bcom, mcom (+29 more) | Team size: 1-1 | By Ayodhaam Spiritvel Private Limted | Ayodhaam Spiritvel Private Limited is hiring for the role of Business Operations Intern Location: Remote (Work From Home) Duration: 2 months Employment Type: Internship Business Vertical: ZINGY Cafe – Food & Beverage Department: Business Operations & Strategy About the Company: Ayodhaam Spiritvel Private Limited is building and managing business initiatives with a focus on scalable operations, structured execution and sustainable growth. Through its food and beverage venture, ZINGY Cafe, the company is developing a systematic and data-driven approach to cafe management, financial performance and operational efficiency. We are looking for a proactive and analytical business operations & strat",
+          "deadline": "2026-12-15",
+          "tags": [
+            "internship",
+            "focus:internship"
+          ],
+          "native_id": "1839355",
+          "score": 7,
+          "ai_score": 0,
+          "ai_summary": "⛔ Not eligible — Requires MBA/Business background, not a CS student · Not aligned with his AI/engineering path.",
+          "action_plan": [],
+          "dimensions": {
+            "career": 0,
+            "interest": 0,
+            "prestige": 0,
+            "deadline": 0,
+            "skill": 0,
+            "time": 0,
+            "eligible": "no",
+            "elig_note": "Requires MBA/Business background, not a CS student"
+          },
+          "pitch": "💰 ₹4,000/month\n🏠 remote",
+          "facts": {
+            "pay_min": 4000,
+            "pay_max": 4000,
+            "remote": true,
+            "company": "Ayodhaam Spiritvel Private Limted",
+            "category": "internships",
+            "region": "online"
+          },
+          "key": "e29cc85a1e8c"
+        },
+        {
+          "title": "Law Campus Ambassador Internship",
+          "url": "https://unstop.com/internships/law-campus-ambassador-internship-mycaptain-1840002",
+          "source": "unstop",
+          "description": "internship | online | Pay: Rs 10,000-15,000/month | Remote/WFH | Eligibility: open to: students; courses: llb | Team size: 1-1 | By MyCaptain | MyCaptain is hiring for Law Campus Ambassador Intern Responsibilities: Legal Outreach & Education: Organize and promote legal workshops, seminars, and information sessions on relevant legal topics. Assist in the creation and distribution of educational materials related to legal resources and opportunities. Increase student awareness of the department's programs and legal career opportunities. Public Relations & Legal Advocacy: Act as a liaison between the law department/organization and the student body, fostering positive relationships. Represent the department/organization at campus events and student gatherings. Assist in promoting and supporting legal advocacy initiatives. Marketing & P",
+          "deadline": "2026-12-16",
+          "tags": [
+            "internship",
+            "focus:internship",
+            "eligibility:verify"
+          ],
+          "native_id": "1840002",
+          "score": 7,
+          "ai_score": -1,
+          "ai_summary": "",
+          "action_plan": [],
+          "dimensions": {},
+          "pitch": "💰 ₹15,000/month\n🏠 remote",
+          "facts": {
+            "pay_min": 10000,
+            "pay_max": 15000,
+            "remote": true,
+            "company": "MyCaptain",
+            "category": "internships",
+            "region": "online"
+          },
+          "key": "7d14fa3d3fbd"
+        },
+        {
+          "title": "Campus Ambassador Internship",
+          "url": "https://unstop.com/internships/campus-ambassador-intern-markocaptain-1840320",
+          "source": "unstop",
+          "description": "internship | online | Pay: Rs 1,000-15,000/month | Remote/WFH | Eligibility: open to: students; courses: btech, bba, bsc, ba | Team size: 1-1 | By markocaptain | markocaptain is seeking a Campus Ambassador Intern to support campus outreach and student engagement through a remote internship. This opportunity is designed for college students who are enthusiastic about connecting peers with relevant initiatives and representing the organization within their campus communities. Responsibilities Build awareness of markocaptain’s initiatives among students at your college. Share approved information and updates through campus networks and relevant student communities. Help encourage student participation in activities and opportunities promoted by the organization. Collect feedback and communicate campus interests, questions, and engagement insights to the",
+          "deadline": "2026-12-16",
+          "tags": [
+            "internship",
+            "focus:internship"
+          ],
+          "native_id": "1840320",
+          "score": 7,
+          "ai_score": -1,
+          "ai_summary": "",
+          "action_plan": [],
+          "dimensions": {},
+          "pitch": "💰 ₹15,000/month\n🏠 remote",
+          "facts": {
+            "pay_min": 1000,
+            "pay_max": 15000,
+            "remote": true,
+            "company": "markocaptain",
+            "category": "internships",
+            "region": "online"
+          },
+          "key": "e9e8a40d53dd"
+        },
+        {
+          "title": "ICPC 2026 Online Challenge 2 powered by Huawei (codeforces.com)",
+          "url": "https://codeforces.com/contests/2291",
+          "source": "clist",
+          "description": "competitive programming contest on codeforces.com; starts 2026-12-08T11:00:00",
+          "deadline": "2026-12-08",
+          "tags": [
+            "contest",
+            "competitive programming",
+            "focus:off-topic"
+          ],
+          "native_id": "72543238",
+          "score": 7,
+          "ai_score": -1,
+          "ai_summary": "",
+          "action_plan": [],
+          "dimensions": {},
+          "pitch": "⏳ 5 days left",
+          "key": "6cc9eeb77d16"
+        },
+        {
+          "title": "Full Stack Python with AI: Skills, Tools & Roadmap to Become a Full Stack Developer",
+          "url": "https://unstop.com/workshops-webinars/full-stack-python-with-ai-skills-tools-roadmap-to-become-a-full-stack-developer-raisetech-1840331",
+          "source": "unstop",
+          "description": "workshop | hybrid | Eligibility: open to: fresher, students; courses: allEngineering, btech, mtech, integrated, engOthers, bca (+5 more) | Team size: 1-1 | By RaiseTech | Want to become a full stack developer, but not sure what to learn first? Join this free live webinar by Quality Thought on 7 December, 1:00 – 2:00 PM, led by an industry expert. You'll get a clear picture of what a Full Stack Python developer does, which tools and frameworks companies use, and how Generative AI is now part of the job. What the session covers The full stack Python roadmap: what to learn, in what order, and how the pieces fit together Backend frameworks: Django, Flask and FastAPI, and when to use each APIs and microservices: building REST APIs with Django REST Framework, Flask-RESTful and FastAPI, and testing them with Postman Databases: Django ORM and working with MongoDB in ",
+          "deadline": "2026-12-07",
+          "tags": [
+            "workshop",
+            "focus:off-topic"
+          ],
+          "native_id": "1840331",
+          "score": 7,
+          "ai_score": -1,
+          "ai_summary": "",
+          "action_plan": [],
+          "dimensions": {},
+          "pitch": "⏳ 4 days left",
+          "facts": {
+            "company": "RaiseTech",
+            "category": "workshops",
+            "region": "hybrid"
+          },
+          "key": "5de0738f29ac"
+        },
+        {
+          "title": "Growth Internship",
+          "url": "https://unstop.com/internships/growth-internship-gentikin-1840660",
+          "source": "unstop",
+          "description": "internship | online | Pay: Rs 1,500-2,500/month | Location: Kolkata | Remote/WFH | Eligibility: open to: students, fresher | Team size: 1-1 | By Gentik.in | About Gendemy (by Gentik.in) Gendemy (https://gendemy.in) is an all-in-one Web & Android Academy Management platform built by Gentik.in for sports academies, coaching institutes, and performing arts studios across India. We help academy owners automate QR attendance, fee collection, student performance tracking, and real-time parent updates. Roles: • Role : B2B Sales & Growth Intern (Part-Time, 100% Work From Home / Remote) • Duration: 3 Months (Joining: Early January 2027) • Time Commitment : ~2.5–3 hours/day (flexible around college classes) • Location: Pan-India (Remote) Responsibility: • Discover sports academies, coaching centers, and performing arts studios across India using Google Ma",
+          "deadline": "2026-12-15",
+          "tags": [
+            "internship",
+            "focus:internship"
+          ],
+          "native_id": "1840660",
+          "score": 6,
+          "ai_score": -1,
+          "ai_summary": "",
+          "action_plan": [],
+          "dimensions": {},
+          "pitch": "💰 ₹2,500/month\n🏠 remote",
+          "facts": {
+            "pay_min": 1500,
+            "pay_max": 2500,
+            "remote": true,
+            "cities": [
+              "Kolkata"
+            ],
+            "company": "Gentik.in",
+            "category": "internships",
+            "region": "online"
+          },
+          "key": "1b78cc9f9e35"
+        },
+        {
+          "title": "Growth Internship",
+          "url": "https://unstop.com/internships/growth-internship-hintro-1840605",
+          "source": "unstop",
+          "description": "internship | online | Pay: Rs 5,000/month | Location: Jaipur | Remote/WFH | Eligibility: open to: students, fresher | Team size: 1-1 | By Hintro | Growth Intern – Hintro Ai Remote , 3 months , 30 hours per week Stipend: ₹5,000 per month + 10% of revenue generated from users you bring. About Hintro: Hintro is a real-time AI call assistant that helps people during important conversations. About the role Work closely with the Founder and early team to support user acquisition and revenue growth. This role combines lead research, outreach, sales support and social media content creation. Key responsibilities: ● Identify potential users and reach out to introduce Hintro. ● Understand prospects' needs, explain how Hintro can help and support the conversion of leads into paying customers. ● Test outreach channels, refine messaging and share i",
+          "deadline": "2026-12-16",
+          "tags": [
+            "internship",
+            "focus:internship"
+          ],
+          "native_id": "1840605",
+          "score": 6,
+          "ai_score": -1,
+          "ai_summary": "",
+          "action_plan": [],
+          "dimensions": {},
+          "pitch": "💰 ₹5,000/month\n🏠 remote",
+          "facts": {
+            "pay_min": 5000,
+            "pay_max": 5000,
+            "remote": true,
+            "cities": [
+              "Jaipur"
+            ],
+            "company": "Hintro",
+            "category": "internships",
+            "region": "online"
+          },
+          "key": "05f209d56697"
+        },
+        {
+          "title": "Sequence-Level Score Centering Stabilizes Off-Policy LLM Reinforcement Learning",
+          "url": "https://arxiv.org/abs/2612.02448v1",
+          "source": "arxiv",
+          "description": "Numerical differences between rollout and training engines introduce drift into language model reinforcement learning (RL) policy gradients. Score centering (SC) cancels this drift at the token level, where each step independently subtracts the expected score under the sampler. Sequence-level RL methods instead weight an entire response by one bounded importance ratio, enabling mixture-of-experts (MoE) training without routing replay, yet token-level SC leaves substantial drift because each token also shifts that sequence ratio. We introduce sequence-level score centering (SeqSC), which cancels this drift for sequence-level RL by subtracting each token's expected weighted score. Replacing post-hoc bounds with optional stopping on a mean-one running ratio keeps those expected weights in closed form at every prefix, making centering exact for any policy and sampler. Applied to three sequence-level RL methods (Seq-TIS, GSPO, and TOPR), SeqSC trains Qwen3 models from 4B to 30B with zero collapses under quantized, noisy, and stale samplers. Across fifteen mismatch settings, it improves mean evaluation accuracy over SC by 14.6 points for Seq-TIS, 12.7 points for GSPO, and 6.6 points for TOPR. On Qwen3-30B-A3B without routing replay, SeqSC achieves the highest evaluation accuracy and reduces the training steps needed to match SC by roughly half at no extra per-step cost, enabling fast, stable MoE RL post-training.",
+          "deadline": null,
+          "tags": [
+            "research",
+            "focus:off-topic"
+          ],
+          "native_id": "2612.02448",
+          "score": 6,
+          "ai_score": -1,
+          "ai_summary": "",
+          "action_plan": [],
+          "dimensions": {},
+          "pitch": "",
+          "key": "c293b3d66975"
+        },
+        {
+          "title": "Growth Internship",
+          "url": "https://unstop.com/internships/growth-internship-yapr-1841005",
+          "source": "unstop",
+          "description": "internship | online | Pay: Rs 2,000-5,000/month | Remote/WFH | Eligibility: open to: students, fresher; courses: allEngineering | Team size: 1-1 | By Yapr | Yapr is hiring for Growth Intern About the Company Yapr is a voice-first social networking platform where people share thoughts, stories, opinions, and everyday moments through audio. The team is building a space for authentic conversations and is looking for a Growth Intern to help introduce the app to college communities and encourage early adoption. Responsibilities Build awareness of Yapr across campus communities, student societies, messaging groups, and personal networks. Encourage undergraduate students to sign up, explore features such as Yaps and Echoes, create their first post, and invite peers. Plan and support small campus activities and peer-led promotions, while keeping outreac",
+          "deadline": "2026-12-16",
+          "tags": [
+            "internship",
+            "focus:internship"
+          ],
+          "native_id": "1841005",
+          "score": 5,
+          "ai_score": -1,
+          "ai_summary": "",
+          "action_plan": [],
+          "dimensions": {},
+          "pitch": "💰 ₹5,000/month\n🏠 remote",
+          "facts": {
+            "pay_min": 2000,
+            "pay_max": 5000,
+            "remote": true,
+            "company": "Yapr",
+            "category": "internships",
+            "region": "online"
+          },
+          "key": "f75e19b19198"
+        },
+        {
+          "title": "Python Internship",
+          "url": "https://unstop.com/internships/python-internship-mintoak-innovation-pvt-ltd-1840455",
+          "source": "unstop",
+          "description": "internship | online | Pay: Rs 15,000/month | Location: Noida | Eligibility: open to: students, fresher | Team size: 1-1 | By Mintoak  Innovation Pvt Ltd | Mintoak Innovation Pvt Ltd is hiring for Python Intern About the Company Mintoak Innovation Pvt Ltd works in the technology sector, building digital products and services. The team is seeking a Python Intern to contribute to practical development work, learn from experienced colleagues, and strengthen their software engineering foundations through hands-on assignments. This is a six-month, full-time internship based in the office in Noida Sector 62, with a five-day in-office work week and a monthly stipend of ₹15,000. Responsibilities Assist with developing, testing, and maintaining Python code for internal and product-related tasks. Work with the team to understand requirements, break work ",
+          "deadline": "2026-12-16",
+          "tags": [
+            "internship",
+            "focus:internship"
+          ],
+          "native_id": "1840455",
+          "score": 5,
+          "ai_score": 4,
+          "ai_summary": "Python dev intern gives basic coding practice, low prestige for AI goals",
+          "action_plan": [
+            "Update resume with Python projects (1h)",
+            "Apply via portal (30m)",
+            "Prepare basic coding test (2h)"
+          ],
+          "dimensions": {
+            "career": 3,
+            "interest": 4,
+            "prestige": 3,
+            "deadline": 5,
+            "skill": 4,
+            "time": 5,
+            "eligible": "yes"
+          },
+          "pitch": "💰 ₹15,000/month\n📍 Noida",
+          "facts": {
+            "pay_min": 15000,
+            "pay_max": 15000,
+            "cities": [
+              "Noida"
+            ],
+            "company": "Mintoak  Innovation Pvt Ltd",
+            "category": "internships",
+            "region": "online"
+          },
+          "key": "33e0b0517e4f"
+        },
+        {
+          "title": "UI/UX Designer",
+          "url": "https://unstop.com/internships/uiux-designer-rallyup-solutions-private-limited-1840986",
+          "source": "unstop",
+          "description": "internship | online | Pay: Rs 5,000/month | Remote/WFH | Eligibility: open to: students, fresher | Team size: 1-1 | By RallyUp Solutions Private Limited | RallyUp Solutions Private Limited is hiring for UI/UX Designer as an intern! About the Company: RallyUp Solutions Private Limited is seeking a creative UI/UX Designer Intern to help shape clear, engaging digital experiences. The intern will contribute to a live product already used by thousands of people across India, gaining exposure to design decisions that affect a substantial real-world user base. This remote internship is suited to someone interested in sports and skilled in turning user needs into thoughtful interface designs. Responsibilities: Create and refine user flows, wireframes, and high-fidelity interface designs using Figma. Apply UI/UX design principles to improve usability, ",
+          "deadline": "2026-12-17",
+          "tags": [
+            "internship",
+            "focus:internship"
+          ],
+          "native_id": "1840986",
+          "score": 5,
+          "ai_score": 3,
+          "ai_summary": "UI/UX focus unrelated to AI engineering, minimal career impact",
+          "action_plan": [
+            "Sketch a quick UI mock for a personal app (1h)",
+            "Submit application (15m)"
+          ],
+          "dimensions": {
+            "career": 2,
+            "interest": 2,
+            "prestige": 2,
+            "deadline": 5,
+            "skill": 3,
+            "time": 5,
+            "eligible": "yes"
+          },
+          "pitch": "💰 ₹5,000/month\n🏠 remote",
+          "facts": {
+            "pay_min": 5000,
+            "pay_max": 5000,
+            "remote": true,
+            "company": "RallyUp Solutions Private Limited",
+            "category": "internships",
+            "region": "online"
+          },
+          "key": "7f3746d4d03b"
+        },
+        {
+          "title": "Business Growth Internship",
+          "url": "https://unstop.com/internships/business-growth-internship-collegegyan-1840489",
+          "source": "unstop",
+          "description": "internship | online | Pay: Rs 2,000-5,000/month | Remote/WFH | Eligibility: open to: fresher, corporates, students; experience: 1 year, 2 years, 3 years, 4 years | Team size: 1-1 | By CollegeGyan | CollegeGyan is hiring for Business Development Intern! About the Company CollegeGyan operates in the education technology space, helping learners discover and navigate opportunities for education and career growth. The Business Development Intern will contribute to outreach and partnership initiatives that support the organisation’s growth and strengthen its connections with prospective learners and partners. Responsibilities: Research prospective partners, institutions, and market segments relevant to the organisation’s education technology offerings. Support outreach through email, calls, and other appropriate channels, and maintain clear records of conversations and follow-ups. Assist wit",
+          "deadline": "2026-12-16",
+          "tags": [
+            "internship",
+            "focus:internship",
+            "eligibility:verify"
+          ],
+          "native_id": "1840489",
+          "score": 5,
+          "ai_score": 2,
+          "ai_summary": "Business growth role offers little AI relevance or resume signal",
+          "action_plan": [
+            "Draft a one‑page cover letter highlighting tech background (1h)",
+            "Apply (10m)"
+          ],
+          "dimensions": {
+            "career": 2,
+            "interest": 1,
+            "prestige": 2,
+            "deadline": 5,
+            "skill": 2,
+            "time": 6,
+            "eligible": "yes"
+          },
+          "pitch": "💰 ₹5,000/month\n🏠 remote",
+          "facts": {
+            "pay_min": 2000,
+            "pay_max": 5000,
+            "remote": true,
+            "company": "CollegeGyan",
+            "category": "internships",
+            "region": "online"
+          },
+          "key": "b75aa7fb3f72"
+        },
+        {
+          "title": "Control Tower Internship",
+          "url": "https://unstop.com/internships/control-tower-internship-orange-health-labs-1840276",
+          "source": "unstop",
+          "description": "internship | online | Pay: Rs 15,000/month | Location: Bangalore | Eligibility: open to: students, fresher; courses: allEngineering | Team size: 1-1 | By Orange Health Labs | Orange Health Labs is hiring for Control Tower (Logistics) Intern About the Company Orange Health Labs is a technology-driven diagnostics company working to make healthcare more accessible, convenient, and reliable through diagnostic services and at-home sample collection. The Control Tower – Logistics team supports dependable coordination across field operations and timely execution of customer sample collections. Responsibilities Monitor live logistics activity and track daily sample collection progress. Coordinate with phlebotomists, field executives, and operations teams to support timely pickups. Track delays, cancellations, missed pickups, turnaround times, and escalations; communicate",
+          "deadline": "2026-12-16",
+          "tags": [
+            "internship",
+            "focus:internship"
+          ],
+          "native_id": "1840276",
+          "score": 4,
+          "ai_score": 3,
+          "ai_summary": "Logistics intern modestly builds software exposure, but not AI‑centric",
+          "action_plan": [
+            "Read about logistics APIs (30m)",
+            "Submit application with brief tech summary (20m)"
+          ],
+          "dimensions": {
+            "career": 3,
+            "interest": 2,
+            "prestige": 3,
+            "deadline": 5,
+            "skill": 3,
+            "time": 5,
+            "eligible": "yes"
+          },
+          "pitch": "💰 ₹15,000/month\n📍 Bangalore",
+          "facts": {
+            "pay_min": 15000,
+            "pay_max": 15000,
+            "cities": [
+              "Bangalore"
+            ],
+            "company": "Orange Health Labs",
+            "category": "internships",
+            "region": "online"
+          },
+          "key": "509a939bf2a6"
+        },
+        {
+          "title": "Data Verification & Calling Executive Internship",
+          "url": "https://unstop.com/internships/data-verification-calling-executive-internship-incraftiv-pvt-ltd-1839770",
+          "source": "unstop",
+          "description": "internship | online | Pay: Rs 15,000/month | Location: Noida | Eligibility: open to: fresher, students; courses: mba1, mba2, bba, bSchoolOthers, bcom, mcom (+29 more) | Team size: 1-1 | By Incraftiv Pvt. Ltd. | We are hiring for the role of Data Verification & Calling Executive Intern Job Title: Data Verification & Calling Executive Internship Department: Operations / Business Development Job Type: Full-Time Experience: Fresher Location: Office-Based Job Overview: We are looking for a responsible and detail-oriented data verification & calling executive to manage and verify business listings available on our website. The candidate will be responsible for checking the accuracy and completeness of website data, contacting clients over the phone to verify business information, and collecting or updating missing details to ensure that all listings are accurate and up to date. Key Responsibilities: Veri",
+          "deadline": "2026-12-16",
+          "tags": [
+            "internship",
+            "focus:internship"
+          ],
+          "native_id": "1839770",
+          "score": 4,
+          "ai_score": 2,
+          "ai_summary": "Data verification role unrelated to AI building, low strategic value",
+          "action_plan": [
+            "Prepare a concise resume highlighting programming (30m)",
+            "Apply (10m)"
+          ],
+          "dimensions": {
+            "career": 1,
+            "interest": 1,
+            "prestige": 1,
+            "deadline": 5,
+            "skill": 1,
+            "time": 6,
+            "eligible": "yes"
+          },
+          "pitch": "💰 ₹15,000/month\n📍 Noida",
+          "facts": {
+            "pay_min": 15000,
+            "pay_max": 15000,
+            "cities": [
+              "Noida"
+            ],
+            "company": "Incraftiv Pvt. Ltd.",
+            "category": "internships",
+            "region": "online"
+          },
+          "key": "af0a6dd39408"
+        },
+        {
+          "title": "Support Executive Internship",
+          "url": "https://unstop.com/internships/support-executive-internship-bragright-technologies-1840103",
+          "source": "unstop",
+          "description": "internship | online | Pay: Rs 15,000/month | Location: Bangalore | Eligibility: open to: students, fresher | Team size: 1-1 | By Bragright Technologies | Bragright Technologies is hiring for Support Executive Intern About the Company Bragright Technologies is building a convenient food experience where speed, quality, and taste come together. Its team is focused on dependable app interactions and a welcoming community, helping users discover and use the platform with confidence. The Support Executive Intern will contribute to a thoughtful, reliable customer experience through clear communication and attentive assistance. Responsibilities Respond to user questions through chat, email, and phone with patience and empathy. Help new users complete onboarding and explain platform features, usage guidelines, updates, and announcements in simple lan",
+          "deadline": "2026-12-16",
+          "tags": [
+            "internship",
+            "focus:internship"
+          ],
+          "native_id": "1840103",
+          "score": 4,
+          "ai_score": 2,
+          "ai_summary": "Support role offers customer‑service experience, not AI engineering leverage",
+          "action_plan": [
+            "Write a short cover note linking support to product building (30m)",
+            "Apply (10m)"
+          ],
+          "dimensions": {
+            "career": 2,
+            "interest": 2,
+            "prestige": 2,
+            "deadline": 5,
+            "skill": 2,
+            "time": 5,
+            "eligible": "yes"
+          },
+          "pitch": "💰 ₹15,000/month\n📍 Bangalore",
+          "facts": {
+            "pay_min": 15000,
+            "pay_max": 15000,
+            "cities": [
+              "Bangalore"
+            ],
+            "company": "Bragright Technologies",
+            "category": "internships",
+            "region": "online"
+          },
+          "key": "62d702b07876"
+        },
+        {
+          "title": "E-commerce Marketplace Operations Internship",
+          "url": "https://unstop.com/internships/e-commerce-marketplace-operations-internship-salehub-solution-1840054",
+          "source": "unstop",
+          "description": "internship | online | Pay: Rs 8,000-20,000/month | Location: Noida | Eligibility: open to: students; courses: allEngineering | Team size: 1-1 | By Salehub Solution | Salehub Solution is hiring for E-commerce Marketplace Operations Intern About the Company Salehub Solution works in the e-commerce marketplace space, supporting businesses as they build and grow their online presence. This internship offers a practical opportunity to learn how marketplace operations, product presentation, and day-to-day online retail coordination come together in a business environment. Responsibilities Support the management of product listings across e-commerce marketplaces, including maintaining accurate descriptions, attributes, images, and pricing details. Assist with catalog updates, inventory coordination, order monitoring, and routine marketplace operations. Track li",
+          "deadline": "2026-12-16",
+          "tags": [
+            "internship",
+            "focus:internship"
+          ],
+          "native_id": "1840054",
+          "score": 4,
+          "ai_score": 3,
+          "ai_summary": "E‑commerce ops gives product‑data handling, modest skill gain, low AI relevance",
+          "action_plan": [
+            "Map how marketplace data pipelines work (45m)",
+            "Submit application (15m)"
+          ],
+          "dimensions": {
+            "career": 3,
+            "interest": 3,
+            "prestige": 3,
+            "deadline": 5,
+            "skill": 3,
+            "time": 5,
+            "eligible": "yes"
+          },
+          "pitch": "💰 ₹20,000/month\n📍 Noida",
+          "facts": {
+            "pay_min": 8000,
+            "pay_max": 20000,
+            "cities": [
+              "Noida"
+            ],
+            "company": "Salehub Solution",
+            "category": "internships",
+            "region": "online"
+          },
+          "key": "68806baa7373"
+        },
+        {
+          "title": "Capital Markets Intern (Summer 2027) — Robinhood",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8417892?t=gh_src=&gh_jid=8417892",
+          "source": "ats",
+          "description": "Robinhood | New York, NY | via Greenhouse",
+          "deadline": null,
+          "tags": [
+            "internship",
+            "focus:internship",
+            "eligibility:verify"
+          ],
+          "native_id": "gh:robinhood:8417892",
+          "score": 4,
+          "ai_score": 0,
+          "ai_summary": "⛔ Not eligible — Requires US work authorization / senior undergrad · Mohith cannot work in US without visa, not eligible",
+          "action_plan": [],
+          "dimensions": {
+            "career": 0,
+            "interest": 0,
+            "prestige": 0,
+            "deadline": 0,
+            "skill": 0,
+            "time": 0,
+            "eligible": "no",
+            "elig_note": "Requires US work authorization / senior undergrad"
+          },
+          "pitch": "📍 New York, Ny",
+          "facts": {
+            "company": "Robinhood",
+            "location": "New York, NY",
+            "platform": "Greenhouse"
+          },
+          "key": "9b9f01ed4337"
+        },
+        {
+          "title": "Corporate and Commercial Legal Intern (Summer 2027) — Robinhood",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8415840?t=gh_src=&gh_jid=8415840",
+          "source": "ats",
+          "description": "Robinhood | Washington, DC | via Greenhouse",
+          "deadline": null,
+          "tags": [
+            "internship",
+            "focus:internship",
+            "eligibility:verify"
+          ],
+          "native_id": "gh:robinhood:8415840",
+          "score": 4,
+          "ai_score": 1,
+          "ai_summary": "⛔ Not eligible — Legal focus, not AI/CS · No relevance to AI engineering or entrepreneurship goals",
+          "action_plan": [],
+          "dimensions": {
+            "career": 0,
+            "interest": 0,
+            "prestige": 2,
+            "deadline": 0,
+            "skill": 1,
+            "time": 3,
+            "eligible": "no",
+            "elig_note": "Legal focus, not AI/CS"
+          },
+          "pitch": "📍 Washington, Dc",
+          "facts": {
+            "company": "Robinhood",
+            "location": "Washington, DC",
+            "platform": "Greenhouse"
+          },
+          "key": "32b06d546848"
+        },
+        {
+          "title": "Corporate Systems Intern (Summer 2027) — Robinhood",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8383411?t=gh_src=&gh_jid=8383411",
+          "source": "ats",
+          "description": "Robinhood | Menlo Park, CA | via Greenhouse",
+          "deadline": null,
+          "tags": [
+            "internship",
+            "focus:internship",
+            "eligibility:verify"
+          ],
+          "native_id": "gh:robinhood:8383411",
+          "score": 4,
+          "ai_score": 1,
+          "ai_summary": "⛔ Not eligible — Corporate systems not AI-focused · Doesn't align with AI/ML building ambitions",
+          "action_plan": [],
+          "dimensions": {
+            "career": 1,
+            "interest": 1,
+            "prestige": 3,
+            "deadline": 0,
+            "skill": 2,
+            "time": 4,
+            "eligible": "no",
+            "elig_note": "Corporate systems not AI-focused"
+          },
+          "pitch": "📍 Menlo Park, Ca",
+          "facts": {
+            "company": "Robinhood",
+            "location": "Menlo Park, CA",
+            "platform": "Greenhouse"
+          },
+          "key": "15f5af60131d"
+        },
+        {
+          "title": "Corporate Treasury Operations Intern (Summer 2027) — Robinhood",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8417835?t=gh_src=&gh_jid=8417835",
+          "source": "ats",
+          "description": "Robinhood | New York, NY; Washington, DC | via Greenhouse",
+          "deadline": null,
+          "tags": [
+            "internship",
+            "focus:internship",
+            "eligibility:verify"
+          ],
+          "native_id": "gh:robinhood:8417835",
+          "score": 4,
+          "ai_score": 1,
+          "ai_summary": "⛔ Not eligible — Treasury ops unrelated to AI · Irrelevant to AI research or product building",
+          "action_plan": [],
+          "dimensions": {
+            "career": 0,
+            "interest": 0,
+            "prestige": 2,
+            "deadline": 0,
+            "skill": 1,
+            "time": 3,
+            "eligible": "no",
+            "elig_note": "Treasury ops unrelated to AI"
+          },
+          "pitch": "📍 New York, Ny; Washington, Dc",
+          "facts": {
+            "company": "Robinhood",
+            "location": "New York, NY; Washington, DC",
+            "platform": "Greenhouse"
+          },
+          "key": "61a8f744cce7"
+        },
+        {
+          "title": "Crypto Compliance Intern (Summer 2027) — Robinhood",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8421058?t=gh_src=&gh_jid=8421058",
+          "source": "ats",
+          "description": "Robinhood | New York, NY | via Greenhouse",
+          "deadline": null,
+          "tags": [
+            "internship",
+            "focus:internship",
+            "eligibility:verify"
+          ],
+          "native_id": "gh:robinhood:8421058",
+          "score": 4,
+          "ai_score": 1,
+          "ai_summary": "⛔ Not eligible — Compliance role, not AI · No AI/ML skill development or prestige for his target firms",
+          "action_plan": [],
+          "dimensions": {
+            "career": 0,
+            "interest": 0,
+            "prestige": 2,
+            "deadline": 0,
+            "skill": 1,
+            "time": 3,
+            "eligible": "no",
+            "elig_note": "Compliance role, not AI"
+          },
+          "pitch": "📍 New York, Ny",
+          "facts": {
+            "company": "Robinhood",
+            "location": "New York, NY",
+            "platform": "Greenhouse"
+          },
+          "key": "d8120f82c11b"
+        },
+        {
+          "title": "Crypto Legal Intern (Summer 2027) — Robinhood",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8417792?t=gh_src=&gh_jid=8417792",
+          "source": "ats",
+          "description": "Robinhood | Washington, DC | via Greenhouse",
+          "deadline": null,
+          "tags": [
+            "internship",
+            "focus:internship",
+            "eligibility:verify"
+          ],
+          "native_id": "gh:robinhood:8417792",
+          "score": 4,
+          "ai_score": 1,
+          "ai_summary": "⛔ Not eligible — Legal intern, not AI/CS · Doesn't move him toward AI engineer or entrepreneur path",
+          "action_plan": [],
+          "dimensions": {
+            "career": 0,
+            "interest": 0,
+            "prestige": 2,
+            "deadline": 0,
+            "skill": 1,
+            "time": 3,
+            "eligible": "no",
+            "elig_note": "Legal intern, not AI/CS"
+          },
+          "pitch": "📍 Washington, Dc",
+          "facts": {
+            "company": "Robinhood",
+            "location": "Washington, DC",
+            "platform": "Greenhouse"
+          },
+          "key": "6ac3a7f3a86b"
+        },
+        {
+          "title": "Enterprise Risk Management Intern (Summer 2027) — Robinhood",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8421861?t=gh_src=&gh_jid=8421861",
+          "source": "ats",
+          "description": "Robinhood | Washington, DC | via Greenhouse",
+          "deadline": null,
+          "tags": [
+            "internship",
+            "focus:internship",
+            "eligibility:verify"
+          ],
+          "native_id": "gh:robinhood:8421861",
+          "score": 4,
+          "ai_score": 1,
+          "ai_summary": "⛔ Not eligible — Risk management unrelated to AI · No alignment with AI research or high‑impact building",
+          "action_plan": [],
+          "dimensions": {
+            "career": 0,
+            "interest": 0,
+            "prestige": 2,
+            "deadline": 0,
+            "skill": 1,
+            "time": 3,
+            "eligible": "no",
+            "elig_note": "Risk management unrelated to AI"
+          },
+          "pitch": "📍 Washington, Dc",
+          "facts": {
+            "company": "Robinhood",
+            "location": "Washington, DC",
+            "platform": "Greenhouse"
+          },
+          "key": "b896ff366e5e"
+        },
+        {
+          "title": "External Affairs Intern (Summer 2027) — Robinhood",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8430292?t=gh_src=&gh_jid=8430292",
+          "source": "ats",
+          "description": "Robinhood | New York, NY; Washington, DC | via Greenhouse",
+          "deadline": null,
+          "tags": [
+            "internship",
+            "focus:internship",
+            "eligibility:verify"
+          ],
+          "native_id": "gh:robinhood:8430292",
+          "score": 4,
+          "ai_score": 1,
+          "ai_summary": "⛔ Not eligible — External affairs, not AI/CS · Irrelevant to his AI engineering and startup goals",
+          "action_plan": [],
+          "dimensions": {
+            "career": 0,
+            "interest": 0,
+            "prestige": 2,
+            "deadline": 0,
+            "skill": 1,
+            "time": 3,
+            "eligible": "no",
+            "elig_note": "External affairs, not AI/CS"
+          },
+          "pitch": "📍 New York, Ny; Washington, Dc",
+          "facts": {
+            "company": "Robinhood",
+            "location": "New York, NY; Washington, DC",
+            "platform": "Greenhouse"
+          },
+          "key": "bdce1c768088"
+        },
+        {
+          "title": "Finance and Strategy Intern (Summer 2027) — Robinhood",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8421830?t=gh_src=&gh_jid=8421830",
+          "source": "ats",
+          "description": "Robinhood | Menlo Park, CA; New York, NY | via Greenhouse",
+          "deadline": null,
+          "tags": [
+            "internship",
+            "focus:internship",
+            "eligibility:verify"
+          ],
+          "native_id": "gh:robinhood:8421830",
+          "score": 4,
+          "ai_score": 1,
+          "ai_summary": "⛔ Not eligible — Finance/strategy, not AI · Doesn't provide AI‑centric experience or elite credential",
+          "action_plan": [],
+          "dimensions": {
+            "career": 0,
+            "interest": 0,
+            "prestige": 2,
+            "deadline": 0,
+            "skill": 1,
+            "time": 3,
+            "eligible": "no",
+            "elig_note": "Finance/strategy, not AI"
+          },
+          "pitch": "📍 Menlo Park, Ca; New York, Ny",
+          "facts": {
+            "company": "Robinhood",
+            "location": "Menlo Park, CA; New York, NY",
+            "platform": "Greenhouse"
+          },
+          "key": "30502e755e2b"
+        },
+        {
+          "title": "Financial Analyst Intern (Summer 2027) — Robinhood",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8430220?t=gh_src=&gh_jid=8430220",
+          "source": "ats",
+          "description": "Robinhood | New York, NY | via Greenhouse",
+          "deadline": null,
+          "tags": [
+            "internship",
+            "focus:internship",
+            "eligibility:verify"
+          ],
+          "native_id": "gh:robinhood:8430220",
+          "score": 4,
+          "ai_score": -1,
+          "ai_summary": "",
+          "action_plan": [],
+          "dimensions": {},
+          "pitch": "📍 New York, Ny",
+          "facts": {
+            "company": "Robinhood",
+            "location": "New York, NY",
+            "platform": "Greenhouse"
+          },
+          "key": "db1f17ee21c0"
+        },
+        {
+          "title": "Government Affairs Intern (Summer 2027) — Robinhood",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8415762?t=gh_src=&gh_jid=8415762",
+          "source": "ats",
+          "description": "Robinhood | Washington, DC | via Greenhouse",
+          "deadline": null,
+          "tags": [
+            "internship",
+            "focus:internship",
+            "eligibility:verify"
+          ],
+          "native_id": "gh:robinhood:8415762",
+          "score": 4,
+          "ai_score": -1,
+          "ai_summary": "",
+          "action_plan": [],
+          "dimensions": {},
+          "pitch": "📍 Washington, Dc",
+          "facts": {
+            "company": "Robinhood",
+            "location": "Washington, DC",
+            "platform": "Greenhouse"
+          },
+          "key": "5f223b2f73f0"
+        },
+        {
+          "title": "Internal Audit Intern (Summer 2027) — Robinhood",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8412547?t=gh_src=&gh_jid=8412547",
+          "source": "ats",
+          "description": "Robinhood | Chicago, IL; Menlo Park, CA | via Greenhouse",
+          "deadline": null,
+          "tags": [
+            "internship",
+            "focus:internship",
+            "eligibility:verify"
+          ],
+          "native_id": "gh:robinhood:8412547",
+          "score": 4,
+          "ai_score": -1,
+          "ai_summary": "",
+          "action_plan": [],
+          "dimensions": {},
+          "pitch": "📍 Chicago, Il; Menlo Park, Ca",
+          "facts": {
+            "company": "Robinhood",
+            "location": "Chicago, IL; Menlo Park, CA",
+            "platform": "Greenhouse"
+          },
+          "key": "1c48e573f372"
+        },
+        {
+          "title": "Internal Communications Intern (Summer 2027) — Robinhood",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8412429?t=gh_src=&gh_jid=8412429",
+          "source": "ats",
+          "description": "Robinhood | New York, NY | via Greenhouse",
+          "deadline": null,
+          "tags": [
+            "internship",
+            "focus:internship",
+            "eligibility:verify"
+          ],
+          "native_id": "gh:robinhood:8412429",
+          "score": 4,
+          "ai_score": -1,
+          "ai_summary": "",
+          "action_plan": [],
+          "dimensions": {},
+          "pitch": "📍 New York, Ny",
+          "facts": {
+            "company": "Robinhood",
+            "location": "New York, NY",
+            "platform": "Greenhouse"
+          },
+          "key": "2aed592b7fa4"
+        },
+        {
+          "title": "Investor Relations Intern (Summer 2027) — Robinhood",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8421891?t=gh_src=&gh_jid=8421891",
+          "source": "ats",
+          "description": "Robinhood | New York, NY | via Greenhouse",
+          "deadline": null,
+          "tags": [
+            "internship",
+            "focus:internship",
+            "eligibility:verify"
+          ],
+          "native_id": "gh:robinhood:8421891",
+          "score": 4,
+          "ai_score": -1,
+          "ai_summary": "",
+          "action_plan": [],
+          "dimensions": {},
+          "pitch": "📍 New York, Ny",
+          "facts": {
+            "company": "Robinhood",
+            "location": "New York, NY",
+            "platform": "Greenhouse"
+          },
+          "key": "c6d2ccf19dfd"
+        },
+        {
+          "title": "Product Design Intern (Summer 2027) — Robinhood",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8406644?t=gh_src=&gh_jid=8406644",
+          "source": "ats",
+          "description": "Robinhood | New York, NY | via Greenhouse",
+          "deadline": null,
+          "tags": [
+            "internship",
+            "focus:internship",
+            "eligibility:verify"
+          ],
+          "native_id": "gh:robinhood:8406644",
+          "score": 4,
+          "ai_score": -1,
+          "ai_summary": "",
+          "action_plan": [],
+          "dimensions": {},
+          "pitch": "📍 New York, Ny",
+          "facts": {
+            "company": "Robinhood",
+            "location": "New York, NY",
+            "platform": "Greenhouse"
+          },
+          "key": "a9a4a8c61bd6"
+        },
+        {
+          "title": "Product Regulatory and Privacy Intern (Summer 2027) — Robinhood",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8422091?t=gh_src=&gh_jid=8422091",
+          "source": "ats",
+          "description": "Robinhood | New York, NY; Washington, DC | via Greenhouse",
+          "deadline": null,
+          "tags": [
+            "internship",
+            "focus:internship",
+            "eligibility:verify"
+          ],
+          "native_id": "gh:robinhood:8422091",
+          "score": 4,
+          "ai_score": -1,
+          "ai_summary": "",
+          "action_plan": [],
+          "dimensions": {},
+          "pitch": "📍 New York, Ny; Washington, Dc",
+          "facts": {
+            "company": "Robinhood",
+            "location": "New York, NY; Washington, DC",
+            "platform": "Greenhouse"
+          },
+          "key": "df8f71c63066"
+        },
+        {
+          "title": "Finance Outreach Internship",
+          "url": "https://unstop.com/internships/finance-outreach-internship-acumem-advisory-llc-1840734",
+          "source": "unstop",
+          "description": "internship | online | Location: Cape Town, Johannesburg | Remote/WFH | Eligibility: open to: students | Team size: 1-1 | By Acumem Advisory LLC | We are seeking motivated Finance Outreach Interns to join our team for a 2-month remote internship. This role sits at the intersection of finance and client communication. You will engage with prospective clients, introduce them to financial concepts, explain our offerings, and support outreach activities. A working understanding of finance and markets is important, but prior professional experience in finance, certifications, or deal exposure is not required. Candidates with quantitative backgrounds and a genuine interest in financial markets are encouraged to apply. Strong communication skills and the ability to translate technical financial concepts into clear, accessible language are par",
+          "deadline": "2026-12-16",
+          "tags": [
+            "internship",
+            "focus:internship"
+          ],
+          "native_id": "1840734",
+          "score": 3,
+          "ai_score": -1,
+          "ai_summary": "",
+          "action_plan": [],
+          "dimensions": {},
+          "pitch": "🏠 remote",
+          "facts": {
+            "remote": true,
+            "cities": [
+              "Cape Town",
+              "Johannesburg"
+            ],
+            "company": "Acumem Advisory LLC",
+            "category": "internships",
+            "region": "online"
+          },
+          "key": "d0a7099041ea"
+        },
+        {
+          "title": "Human Resources Internship",
+          "url": "https://unstop.com/internships/human-resources-internship-closekart-private-limited-1836875",
+          "source": "unstop",
+          "description": "internship | online | Location: Solapur | Remote/WFH | Eligibility: open to: fresher, students | Team size: 1-1 | By CloseKart Private Limited | CloseKart Private Limited is hiring for Human Resources Intern About the Company CloseKart Private Limited operates in the online marketplace space, connecting buyers and sellers through a digital platform. The company is seeking a Human Resources Intern to support people operations and contribute to a positive, well-organized experience for its team. This remote internship is unpaid, runs for four months, and is open to candidates without prior experience. Responsibilities Handle end-to-end recruitment activities for different internship and job positions at CloseKart. Identify and source potential candidates through LinkedIn, Unstop, job portals, and other recruitment platforms. Review app",
+          "deadline": "2026-12-14",
+          "tags": [
+            "internship",
+            "focus:internship"
+          ],
+          "native_id": "1836875",
+          "score": 3,
+          "ai_score": -1,
+          "ai_summary": "",
+          "action_plan": [],
+          "dimensions": {},
+          "pitch": "🏠 remote",
+          "facts": {
+            "remote": true,
+            "cities": [
+              "Solapur"
+            ],
+            "company": "CloseKart Private Limited",
+            "category": "internships",
+            "region": "online"
+          },
+          "key": "3290fd854217"
+        },
+        {
+          "title": "Campus Marketing Internship",
+          "url": "https://unstop.com/internships/campus-marketing-internship-maa-software-solutions-1840484",
+          "source": "unstop",
+          "description": "internship | online | Pay: Rs 5,000/month | Remote/WFH | Eligibility: open to: students, fresher | Team size: 1-1 | By Maa Software Solutions | Roles: Growth Intern (Campus Outreach) Community Manager (WhatsApp Groups) Responsibilities: Create and actively manage WhatsApp groups across classes, clubs, societies, and college communities Regularly share Unstop competitions, hackathons, and opportunities in these groups Post timely deadline reminders and updates so students don't miss registrations Bring in new participants and guide them through the registration process Answer student queries and provide support whenever needed Keep groups engaged and moderate spam or irrelevant messages Prepare a weekly report covering new members joined and registrations generated Requirements: Good communication skills in English and Hindi Comforta",
+          "deadline": "2026-12-16",
+          "tags": [
+            "internship",
+            "focus:internship"
+          ],
+          "native_id": "1840484",
+          "score": 0,
+          "ai_score": -1,
+          "ai_summary": "",
+          "action_plan": [],
+          "dimensions": {},
+          "pitch": "💰 ₹5,000/month\n🏠 remote",
+          "facts": {
+            "pay_min": 5000,
+            "pay_max": 5000,
+            "remote": true,
+            "company": "Maa Software Solutions",
+            "category": "internships",
+            "region": "online"
+          },
+          "key": "ec84e8e1596b"
+        },
+        {
+          "title": "Business Development Internship",
+          "url": "https://unstop.com/internships/business-development-internship-vizeld-private-limited-1840467",
+          "source": "unstop",
+          "description": "internship | online | Pay: Rs 7,000-10,000/month | Location: Ahmedabad | Eligibility: open to: students, fresher | Team size: 1-1 | By Vizeld Private Limited | Vizeld Private Limited is hiring for Business Development Intern About Vizeld (registered as Vizeld Private Limited) is a B2B SaaS and IT growth and go-to-market (GTM) marketing agency based in Ahmedabad, Gujarat, India. Founded and incorporated on April 25, 2025, it focuses on helping post-MVP SaaS companies with positioning, demand generation, and funnel execution Responsibilities of the Candidate Identify and reach out to B2B SaaS founders. Handle initial sales conversations and follow-ups. Understand prospect requirements and coordinate meetings. Maintain lead records and sales updates. Requirements Clear written and spoken English. Confidence in communicating with founders. Strong owner",
+          "deadline": "2026-12-16",
+          "tags": [
+            "internship",
+            "focus:internship"
+          ],
+          "native_id": "1840467",
+          "score": 0,
+          "ai_score": -1,
+          "ai_summary": "",
+          "action_plan": [],
+          "dimensions": {},
+          "pitch": "💰 ₹10,000/month\n📍 Ahmedabad",
+          "facts": {
+            "pay_min": 7000,
+            "pay_max": 10000,
+            "cities": [
+              "Ahmedabad"
+            ],
+            "company": "Vizeld Private Limited",
+            "category": "internships",
+            "region": "online"
+          },
+          "key": "27b9d91462bf"
+        },
+        {
+          "title": "HR Internship",
+          "url": "https://unstop.com/internships/hr-internship-dezainahub-1839859",
+          "source": "unstop",
+          "description": "internship | online | Remote/WFH | Eligibility: open to: students, fresher | Team size: 1-1 | By Dezainahub | Dezainahub is hiring for HR Intern Roles As a HR Intern, you'll primarily assist with finding, evaluating, coordinating, and onboarding new talent at Dezainahub. You'll work closely with the team on active hiring requirements and get practical exposure to how recruitment works from start to finish. Responsibility Understanding hiring requirements and preparing candidate requirements Finding and sourcing relevant candidates through different channels Screening applications and shortlisting suitable candidates Communicating with candidates through calls, messages, and emails Scheduling and coordinating interviews Maintaining and updating candidate databases and recruitment trackers Following u",
+          "deadline": "2026-12-16",
+          "tags": [
+            "internship",
+            "focus:internship"
+          ],
+          "native_id": "1839859",
+          "score": 0,
+          "ai_score": -1,
+          "ai_summary": "",
+          "action_plan": [],
+          "dimensions": {},
+          "pitch": "🏠 remote",
+          "facts": {
+            "remote": true,
+            "company": "Dezainahub",
+            "category": "internships",
+            "region": "online"
+          },
+          "key": "a88518cfc794"
+        },
+        {
+          "title": "Digital Marketing & SEO Internship",
+          "url": "https://unstop.com/internships/digital-marketing-seo-internship-incraftiv-pvt-ltd-1839765",
+          "source": "unstop",
+          "description": "internship | online | Location: Noida | Remote/WFH | Eligibility: open to: students, fresher; courses: mba1, mba2, bba, bSchoolOthers, bcom, mcom (+29 more) | Team size: 1-1 | By Incraftiv Pvt. Ltd. | Digital Marketing & SEO Intern Position: Digital Marketing & SEO Intern Department: Digital Marketing Experience: Fresher (0–6 Months) Internship Duration: 3–6 Months Employment Type: Internship Work Mode: Work from Home Location: Noida Sector 2 About the Role: We are looking for enthusiastic, creative, and motivated digital marketing & SEO interns who are interested in building a career in digital marketing and search engine optimization. The selected candidates will work closely with our digital marketing team on live projects, gaining practical experience in SEO, keyword research, website optimization, social media marketing, content marketing, and online brand promotion. Roles & Responsi",
+          "deadline": "2026-12-16",
+          "tags": [
+            "internship",
+            "focus:internship"
+          ],
+          "native_id": "1839765",
+          "score": 0,
+          "ai_score": -1,
+          "ai_summary": "",
+          "action_plan": [],
+          "dimensions": {},
+          "pitch": "🏠 remote",
+          "facts": {
+            "remote": true,
+            "cities": [
+              "Noida"
+            ],
+            "company": "Incraftiv Pvt. Ltd.",
+            "category": "internships",
+            "region": "online"
+          },
+          "key": "afb0702d3389"
+        },
+        {
+          "title": "Business Development Internship",
+          "url": "https://unstop.com/internships/business-development-internship-trinity-people-culture-consulting-pvt-ltd-1839917",
+          "source": "unstop",
+          "description": "internship | online | Pay: Rs 5,000/month | Remote/WFH | Eligibility: open to: students, fresher | Team size: 1-1 | By Trinity People & Culture Consulting Pvt Ltd | About Trinity People & Culture Consulting Trinity People & Culture Consulting Pvt. Ltd. is a growing HR consulting firm providing end-to-end Recruitment, Staffing, Payroll, HR Outsourcing and Strategic HR Solutions to Startups, SMEs, Corporates and MNCs. We work as an extended HR partner for organizations looking to strengthen their people practices, talent acquisition and HR operations. About the Role We are looking for an enthusiastic and proactive Business Development Intern with previous internship experience in B2B sales, business development or client acquisition. The Executive will work closely with the business team to identify potential companies, connect with decision-makers and ge",
+          "deadline": "2026-12-16",
+          "tags": [
+            "internship",
+            "focus:internship"
+          ],
+          "native_id": "1839917",
+          "score": 0,
+          "ai_score": -1,
+          "ai_summary": "",
+          "action_plan": [],
+          "dimensions": {},
+          "pitch": "💰 ₹5,000/month\n🏠 remote",
+          "facts": {
+            "pay_min": 5000,
+            "pay_max": 5000,
+            "remote": true,
+            "company": "Trinity People & Culture Consulting Pvt Ltd",
+            "category": "internships",
+            "region": "online"
+          },
+          "key": "be1abfab0816"
+        },
+        {
+          "title": "Social Media Marketing Internship",
+          "url": "https://unstop.com/internships/social-media-marketing-internship-lomas-ai-1839457",
+          "source": "unstop",
+          "description": "internship | online | Pay: Rs 12,000/month | Location: Delhi | Eligibility: open to: fresher, students; courses: allEngineering, btech, mtech, integrated, engOthers, bca (+40 more) | Team size: 1-1 | By Lomas AI | About the Company: Lomas AI is a consumer internet company building digital products for clients in the US and UK. About the Internship: We're hiring a social media marketing intern to support our US-focused business during night hours. Responsibilities: Engage with our online community across social media platforms Hold friendly, helpful conversations with people interested in our services Coordinate with our team on client follow-ups Maintain simple records of daily work and share a short end-of-shift update Details: Hours : 2:00 AM - 7:00 AM IST, 6 days a week (part time, night shift) Location : In office, Central/West Delhi (Rajinder Nagar / Karol Bagh / Patel Nagar area) Duration : 3 we",
+          "deadline": "2026-12-15",
+          "tags": [
+            "internship",
+            "focus:internship"
+          ],
+          "native_id": "1839457",
+          "score": 0,
+          "ai_score": -1,
+          "ai_summary": "",
+          "action_plan": [],
+          "dimensions": {},
+          "pitch": "💰 ₹12,000/month\n📍 Delhi",
+          "facts": {
+            "pay_min": 12000,
+            "pay_max": 12000,
+            "cities": [
+              "Delhi"
+            ],
+            "company": "Lomas AI",
+            "category": "internships",
+            "region": "online"
+          },
+          "key": "a012bae7f526"
+        },
+        {
+          "title": "Digital Marketing Internship",
+          "url": "https://unstop.com/internships/digital-marketing-internship-bnw-wealthplay-private-limited-1840122",
+          "source": "unstop",
+          "description": "internship | online | Pay: Rs 1,000-3,000/month | Location: Mumbai | Eligibility: open to: students, fresher | Team size: 1-1 | By BNW Wealthplay Private Limited | Bnm Wealthplay Private Limited is hiring for Digital Marketing Intern! About the Company: Bnm Wealthplay Private Limited is seeking a Digital Marketing Intern to support its digital outreach and marketing initiatives. This six-month opportunity offers practical exposure to campaign execution, audience engagement, and performance tracking in a professional business environment. The stipend ranges from ₹1,000 to ₹3,000 per month based on performance. Responsibilities: Assist with planning and coordinating digital marketing activities across relevant online channels. Support the preparation and scheduling of engaging content aligned with campaign objectives and brand guidelines. Track campaign ",
+          "deadline": "2026-12-16",
+          "tags": [
+            "internship",
+            "focus:internship"
+          ],
+          "native_id": "1840122",
+          "score": 0,
+          "ai_score": -1,
+          "ai_summary": "",
+          "action_plan": [],
+          "dimensions": {},
+          "pitch": "💰 ₹3,000/month\n📍 Mumbai",
+          "facts": {
+            "pay_min": 1000,
+            "pay_max": 3000,
+            "cities": [
+              "Mumbai"
+            ],
+            "company": "BNW Wealthplay Private Limited",
+            "category": "internships",
+            "region": "online"
+          },
+          "key": "3d9349516bf2"
+        },
+        {
+          "title": "US IT Recruiter Internship",
+          "url": "https://unstop.com/internships/us-it-recruiter-internship-aspire-jobs-ai-1839892",
+          "source": "unstop",
+          "description": "internship | online | Pay: Rs 10,000/month | Location: Ahmedabad | Eligibility: open to: fresher, students | Team size: 1-1 | By Aspire Jobs AI | Location: Ahmedabad (Onsite) Experience: Freshers Key Responsibilities Handling candidate profiles. Exploring job boards, career pages, and social media platforms. Finding relevant job requirements and applying candidates' resumes to suitable positions. Building and maintaining good relationships with vendors. Coordinating and scheduling interviews with hiring teams. Checking and managing emails. Staying updated with the latest trends in IT recruitment, technologies, and hiring practices. Building and maintaining a strong pipeline of interviews. Required Qualifications Bachelor’s degree in any field. Fresher to 2 years of experience in IT recruitment or Technical Talent Acquisition (preferre",
+          "deadline": "2026-12-16",
+          "tags": [
+            "internship",
+            "focus:internship",
+            "eligibility:verify"
+          ],
+          "native_id": "1839892",
+          "score": 0,
+          "ai_score": -1,
+          "ai_summary": "",
+          "action_plan": [],
+          "dimensions": {},
+          "pitch": "💰 ₹10,000/month\n📍 Ahmedabad",
+          "facts": {
+            "pay_min": 10000,
+            "pay_max": 10000,
+            "cities": [
+              "Ahmedabad"
+            ],
+            "company": "Aspire Jobs AI",
+            "category": "internships",
+            "region": "online"
+          },
+          "key": "f6547040f272"
+        },
+        {
+          "title": "Social Media Management Internship",
+          "url": "https://unstop.com/internships/social-media-management-internship-moi-technology-pvt-ltd-1840047",
+          "source": "unstop",
+          "description": "internship | online | Pay: Rs 10,000-12,000/month | Location: Chennai | Eligibility: open to: students, fresher | Team size: 1-1 | By Moi Technology Pvt Ltd | Moi Technology Pvt Ltd is hiring for Social Media Management Intern About the Company Moi Technology Pvt Ltd is looking for a creative Social Media Management Intern to help strengthen its digital presence. This internship offers an opportunity to contribute to marketing initiatives and create content that connects with online audiences. Responsibilities Develop engaging social media content, including posts, viral-style memes, and short-form Reels. Support blog content and marketing campaigns across relevant social platforms. Track trends and translate timely ideas into content that aligns with the brand's voice. Help grow audience engagement and social media presence through thoughtful, co",
+          "deadline": "2026-12-16",
+          "tags": [
+            "internship",
+            "focus:internship"
+          ],
+          "native_id": "1840047",
+          "score": 0,
+          "ai_score": -1,
+          "ai_summary": "",
+          "action_plan": [],
+          "dimensions": {},
+          "pitch": "💰 ₹12,000/month\n📍 Chennai",
+          "facts": {
+            "pay_min": 10000,
+            "pay_max": 12000,
+            "cities": [
+              "Chennai"
+            ],
+            "company": "Moi Technology Pvt Ltd",
+            "category": "internships",
+            "region": "online"
+          },
+          "key": "ea0988b305ac"
+        },
+        {
+          "title": "Marketing Internship",
+          "url": "https://unstop.com/internships/marketing-internship-gradus-1839944",
+          "source": "unstop",
+          "description": "internship | online | Pay: Rs 5,000-25,000/month | Remote/WFH | Eligibility: open to: students; passout: 2028, 2029, 2030, 2031, 2032 | Team size: 1-1 | By Gradus | Marketing Intern Role: Marketing Intern Work Mode: Remote / Part-Time Duration: 1–3 Months Eligibility: College Students / Freshers About the Role We are looking for enthusiastic and proactive students to join our team as Marketing Interns . The role involves supporting marketing campaigns, promoting our upskilling programs, certification courses, internships, and career opportunities among students and online communities. Key Responsibilities Assist in promoting internship, upskilling, and certification opportunities. Execute marketing campaigns through WhatsApp, social media, and online communities. Create awareness and engagement around programs and career opportunities. Reach out to stud",
+          "deadline": "2026-12-16",
+          "tags": [
+            "internship",
+            "focus:internship"
+          ],
+          "native_id": "1839944",
+          "score": 0,
+          "ai_score": -1,
+          "ai_summary": "",
+          "action_plan": [],
+          "dimensions": {},
+          "pitch": "💰 ₹25,000/month\n🏠 remote",
+          "facts": {
+            "pay_min": 5000,
+            "pay_max": 25000,
+            "remote": true,
+            "company": "Gradus",
+            "category": "internships",
+            "region": "online"
+          },
+          "key": "98baf1f3b219"
+        },
+        {
+          "title": "Social Media Internship",
+          "url": "https://unstop.com/internships/social-media-internship-tryambak-media-1839575",
+          "source": "unstop",
+          "description": "internship | online | Pay: Rs 15,000/month | Location: Mumbai | Eligibility: open to: students, fresher | Team size: 1-1 | By Tryambak Media | Tryambak Media is hiring for Social Media Intern (Video Content Production) About the Company Tryambak Media is building a focused creative practice to help homegrown Bharatiya, Dharmic, spiritual, and Sanatani brands grow in the social era. The team brings together media understanding, content craft, and a deep appreciation for Bharat and Hindu Dharma to serve an underserved niche. This internship offers an opportunity to contribute during the early stages of that work, learning directly from a mentor with more than six years of experience in the field. Responsibilities Support social media strategy and content planning for the founder’s channels and client brands. Research ideas and develo",
+          "deadline": "2026-12-16",
+          "tags": [
+            "internship",
+            "focus:internship"
+          ],
+          "native_id": "1839575",
+          "score": 0,
+          "ai_score": -1,
+          "ai_summary": "",
+          "action_plan": [],
+          "dimensions": {},
+          "pitch": "💰 ₹15,000/month\n📍 Mumbai",
+          "facts": {
+            "pay_min": 15000,
+            "pay_max": 15000,
+            "cities": [
+              "Mumbai"
+            ],
+            "company": "Tryambak Media",
+            "category": "internships",
+            "region": "online"
+          },
+          "key": "751c6cbd48a1"
+        }
+      ]
     }
   ]
 }
