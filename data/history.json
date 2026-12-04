@@ -217398,6 +217398,49 @@
           "key": "9df0a51eccbb"
         }
       ]
+    },
+    {
+      "date": "2026-12-04",
+      "items": [
+        {
+          "title": "Amazon — Software Engineer Intern",
+          "url": "https://amazon.jobs/en/jobs/10619681/software-engineering-intern",
+          "source": "internships",
+          "description": "internship | Amazon | SF | Winter 2027 | Other",
+          "deadline": null,
+          "tags": [
+            "internship",
+            "focus:internship",
+            "eligibility:verify"
+          ],
+          "native_id": "bf8f3e5d-9739-46a8-9429-6ddda5c16645",
+          "score": 8,
+          "ai_score": 7,
+          "ai_summary": "Top‑tier tech brand, boosts resume and AI‑related engineering exposure.",
+          "action_plan": [
+            "Week 1: Update resume with AI projects, tailor for Amazon.",
+            "Week 2: Submit application via university portal.",
+            "Week 3: Prepare for online coding interview (LeetCode, system design).",
+            "Week 4: Mock interview with peer, refine answers."
+          ],
+          "dimensions": {
+            "career": 8,
+            "interest": 6,
+            "prestige": 9,
+            "deadline": 4,
+            "skill": 7,
+            "time": 6,
+            "regret": true,
+            "eligible": "yes"
+          },
+          "pitch": "🏢 Amazon\n📍 Sf",
+          "facts": {
+            "company": "Amazon",
+            "location": "SF"
+          },
+          "key": "28b00a1291a5"
+        }
+      ]
     }
   ]
 }
