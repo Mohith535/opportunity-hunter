@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-05T01:50:48Z",
-  "hunted_at": "2026-12-04T02:32:19Z",
+  "updated_at": "2026-12-05T02:31:52Z",
+  "hunted_at": "2026-12-05T02:31:52Z",
   "items": [
     {
       "key": "6996a9a2e0d4",
@@ -162,21 +162,6 @@
       "deadline": "2026-11-29",
       "tags": [
         "workshop",
-        "focus:off-topic"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "a170b6db0465",
-      "title": "Hack for Good: Open Innovation Hackathon",
-      "company": "ICFAI Business School (IBS), Hyderabad",
-      "url": "https://unstop.com/hackathons/hack-for-good-open-innovation-hackathon-ibs-hyderabad-1828382",
-      "source": "unstop",
-      "score": 10,
-      "deadline": "2026-12-05",
-      "tags": [
-        "hackathon",
         "focus:off-topic"
       ],
       "ai_summary": "",
@@ -696,6 +681,38 @@
       "action_plan": []
     },
     {
+      "key": "3756f1a33a99",
+      "title": "RL Gym Hackathon (hackerrank.com)",
+      "company": "",
+      "url": "https://hackerrank.com/contests/rl-gym-dec-26",
+      "source": "clist",
+      "score": 9,
+      "deadline": "2026-12-05",
+      "tags": [
+        "contest",
+        "competitive programming",
+        "focus:off-topic"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "1a57c5f2944d",
+      "title": "AtCoder Beginner Contest 487 (atcoder.jp)",
+      "company": "",
+      "url": "https://atcoder.jp/contests/abc487",
+      "source": "clist",
+      "score": 9,
+      "deadline": "2026-12-05",
+      "tags": [
+        "contest",
+        "competitive programming",
+        "focus:off-topic"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
       "key": "c3f7ee3d2d86",
       "title": "IIT Bombay E-Summit’26 Workshop: Generative AI Unleashed | Google Cloud × E-Cell IIT Bombay",
       "company": "Indian Institute of Technology (IIT), Bombay",
@@ -714,6 +731,22 @@
         "Attend workshop (2h)",
         "Integrate learned prompts into personal project (1d)"
       ]
+    },
+    {
+      "key": "0ae28ad7398d",
+      "title": "Biweekly Contest 197 (leetcode.com)",
+      "company": "",
+      "url": "https://leetcode.com/contest/biweekly-contest-197",
+      "source": "clist",
+      "score": 9,
+      "deadline": "2026-12-05",
+      "tags": [
+        "contest",
+        "competitive programming",
+        "focus:off-topic"
+      ],
+      "ai_summary": "",
+      "action_plan": []
     },
     {
       "key": "03308a315af1",
@@ -784,6 +817,22 @@
         "Contact recruiter for eligibility clarification (1h).",
         "Submit application before deadline."
       ]
+    },
+    {
+      "key": "a6de6117059c",
+      "title": "Codeforces Round 1139 (Div. 2) (codeforces.com)",
+      "company": "",
+      "url": "https://codeforces.com/contests/2294",
+      "source": "clist",
+      "score": 9,
+      "deadline": "2026-12-05",
+      "tags": [
+        "contest",
+        "competitive programming",
+        "focus:off-topic"
+      ],
+      "ai_summary": "",
+      "action_plan": []
     },
     {
       "key": "8ce922f0ac18",
@@ -1582,55 +1631,6 @@
       ],
       "ai_summary": "",
       "action_plan": []
-    },
-    {
-      "key": "aa29761f8afb",
-      "title": "REFORGE: LLM-Assisted RTL Bug Repair with Structured Context and Verification Feedback",
-      "company": "",
-      "url": "https://arxiv.org/abs/2611.33748v1",
-      "source": "arxiv",
-      "score": 8,
-      "deadline": null,
-      "tags": [
-        "research",
-        "focus:off-topic"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "546faff21cea",
-      "title": "Tells of a Lying Machine: Analyzing LLM-Generated Strategic Dialogue in Chinese Werewolf",
-      "company": "",
-      "url": "https://arxiv.org/abs/2611.33747v1",
-      "source": "arxiv",
-      "score": 8,
-      "deadline": null,
-      "tags": [
-        "research",
-        "focus:off-topic"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "59a92ac62691",
-      "title": "Rust AI Engineer Internship",
-      "company": "Amund AI",
-      "url": "https://unstop.com/internships/rust-ai-engineer-internship-amund-ai-1829641",
-      "source": "unstop",
-      "score": 8,
-      "deadline": "2026-12-10",
-      "tags": [
-        "internship",
-        "focus:internship"
-      ],
-      "ai_summary": "Rust AI agents align with his AI agent/build focus and elite signal.",
-      "action_plan": [
-        "Read Amund AI repo overview (2h)",
-        "Set up Rust dev env (1h)",
-        "Submit application with mini Rust AI demo (3d)"
-      ]
     }
   ]
 }
