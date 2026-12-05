@@ -219537,6 +219537,51 @@
           "key": "fc7997195c7c"
         }
       ]
+    },
+    {
+      "date": "2026-12-05",
+      "items": [
+        {
+          "title": "AI Engineer Internship",
+          "url": "https://unstop.com/internships/ai-engineer-internship-fortune-analytics-1844073",
+          "source": "unstop",
+          "description": "internship | online | Pay: Rs 8,000/month | Remote/WFH | Eligibility: open to: students; courses: allEngineering, btech, mtech, integrated, engOthers, bca (+5 more) | Team size: 1-1 | By Fortune Analytics | Responsibilities: Design and develop AI-powered applications such as chatbots, recommendation systems, and automation tools Build, train, and optimize machine learning and deep learning models Work with large datasets including data collection, cleaning, preprocessing, and transformation Implement and integrate AI models using Python and relevant frameworks (e.g., TensorFlow, PyTorch) Work with APIs (OpenAI APIs, REST APIs) and integrate AI features into applications Collaborate with frontend/backend teams to deploy AI models into real-world systems Perform model evaluation, testing, and performance optimization Stay updated with latest trends in Artificial Intelligence and apply them to pro",
+          "deadline": "2026-12-18",
+          "tags": [
+            "internship",
+            "focus:internship"
+          ],
+          "native_id": "1844073",
+          "score": 10,
+          "ai_score": 8,
+          "ai_summary": "Direct AI build experience aligns with his AI‑engineer goal and portfolio.",
+          "action_plan": [
+            "Week1: Update resume with TaskFlow/Nova, draft cover letter (2 hrs).",
+            "Week2: Submit application before 2026‑12‑18 (1 hr).",
+            "If selected, allocate 10 hrs/week to project tasks, deliver a demo by week4."
+          ],
+          "dimensions": {
+            "career": 9,
+            "interest": 9,
+            "prestige": 5,
+            "deadline": 7,
+            "skill": 8,
+            "time": 6,
+            "regret": true,
+            "eligible": "yes"
+          },
+          "pitch": "💰 ₹8,000/month\n🏠 remote",
+          "facts": {
+            "pay_min": 8000,
+            "pay_max": 8000,
+            "remote": true,
+            "company": "Fortune Analytics",
+            "category": "internships",
+            "region": "online"
+          },
+          "key": "563f3113a23f"
+        }
+      ]
     }
   ]
 }
