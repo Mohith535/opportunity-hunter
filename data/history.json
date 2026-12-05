@@ -219629,6 +219629,48 @@
           "key": "deb218daa0dd"
         }
       ]
+    },
+    {
+      "date": "2026-12-05",
+      "items": [
+        {
+          "title": "Seven Research — Machine Learning Engineer Intern",
+          "url": "https://job-boards.greenhouse.io/sevenresearch/jobs/5503416008",
+          "source": "internships",
+          "description": "internship | Seven Research | NYC | Summer 2027 | Other",
+          "deadline": null,
+          "tags": [
+            "internship",
+            "focus:internship",
+            "eligibility:verify"
+          ],
+          "native_id": "a6f10414-dfbf-4fec-8640-f1df227b5458",
+          "score": 8,
+          "ai_score": 7,
+          "ai_summary": "Direct ML engineering role aligns with AI goals and builds portfolio.",
+          "action_plan": [
+            "Week 1: Update resume with TaskFlow/Nova projects (2h).",
+            "Week 2: Draft cover letter highlighting AI agent work (3h).",
+            "Week 3: Submit application via company portal (1h).",
+            "If selected: Prepare for interview by reviewing NYC ML use‑cases (5h)."
+          ],
+          "dimensions": {
+            "career": 8,
+            "interest": 9,
+            "prestige": 6,
+            "deadline": 3,
+            "skill": 7,
+            "time": 5,
+            "eligible": "yes"
+          },
+          "pitch": "📍 Nyc",
+          "facts": {
+            "company": "Seven Research",
+            "location": "NYC"
+          },
+          "key": "457223a2e1f3"
+        }
+      ]
     }
   ]
 }
