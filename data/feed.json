@@ -1,22 +1,7 @@
 {
-  "updated_at": "2026-12-04T16:50:49Z",
+  "updated_at": "2026-12-05T01:50:48Z",
   "hunted_at": "2026-12-04T02:32:19Z",
   "items": [
-    {
-      "key": "5b183a2ae281",
-      "title": "CircuitX",
-      "company": "BMS Institute of Technology and Management (BMSITM), Bangalore",
-      "url": "https://unstop.com/hackathons/circuitx-bms-institute-of-technology-and-management-bmsitm-bangalore-1811526",
-      "source": "unstop",
-      "score": 10,
-      "deadline": "2026-11-30",
-      "tags": [
-        "hackathon",
-        "focus:off-topic"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
     {
       "key": "6996a9a2e0d4",
       "title": "Operation Blackout",
@@ -198,6 +183,21 @@
       "action_plan": []
     },
     {
+      "key": "5b183a2ae281",
+      "title": "CircuitX",
+      "company": "BMS Institute of Technology and Management (BMSITM), Bangalore",
+      "url": "https://unstop.com/hackathons/circuitx-bms-institute-of-technology-and-management-bmsitm-bangalore-1811526",
+      "source": "unstop",
+      "score": 10,
+      "deadline": "2026-11-30",
+      "tags": [
+        "hackathon",
+        "focus:off-topic"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
       "key": "b550bf4b81c5",
       "title": "Code Fort 2027",
       "company": "Chandigarh University (CU), Ajitgarh, Punjab",
@@ -288,84 +288,6 @@
       "action_plan": []
     },
     {
-      "key": "53c46cc7c6ad",
-      "title": "Business & Product Strategy Internship",
-      "company": "Mentskool",
-      "url": "https://unstop.com/internships/business-product-strategy-internship-mentskool-1823178",
-      "source": "unstop",
-      "score": 9,
-      "deadline": "2026-12-06",
-      "tags": [
-        "internship",
-        "focus:internship"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "df0ca4e4276f",
-      "title": "Website Testing Internship",
-      "company": "Inslit",
-      "url": "https://unstop.com/internships/website-testing-internship-inslit-1823005",
-      "source": "unstop",
-      "score": 9,
-      "deadline": "2026-12-06",
-      "tags": [
-        "internship",
-        "focus:internship"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "b370fd9ec46b",
-      "title": "Monday Munch - DSA Challenge 030 (Rated) (codechef.com)",
-      "company": "",
-      "url": "https://www.codechef.comDSAMONDAY030",
-      "source": "clist",
-      "score": 9,
-      "deadline": "2026-11-23",
-      "tags": [
-        "contest",
-        "competitive programming",
-        "focus:off-topic"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "fc10abc07bff",
-      "title": "Starters 266 (codechef.com)",
-      "company": "",
-      "url": "https://www.codechef.comSTART266",
-      "source": "clist",
-      "score": 9,
-      "deadline": "2026-11-25",
-      "tags": [
-        "contest",
-        "competitive programming",
-        "focus:off-topic"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "8620f5894f1b",
-      "title": "AtCoder Beginner Contest 486 (atcoder.jp)",
-      "company": "",
-      "url": "https://atcoder.jp/contests/abc486",
-      "source": "clist",
-      "score": 9,
-      "deadline": "2026-11-28",
-      "tags": [
-        "contest",
-        "competitive programming",
-        "focus:off-topic"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
       "key": "e7f852100bc1",
       "title": "Amazon — Software Development Engineer Intern - Artificial General Intelligence",
       "company": "Amazon",
@@ -417,6 +339,22 @@
       "deadline": null,
       "tags": [
         "research",
+        "focus:off-topic"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "fc10abc07bff",
+      "title": "Starters 266 (codechef.com)",
+      "company": "",
+      "url": "https://www.codechef.comSTART266",
+      "source": "clist",
+      "score": 9,
+      "deadline": "2026-11-25",
+      "tags": [
+        "contest",
+        "competitive programming",
         "focus:off-topic"
       ],
       "ai_summary": "",
@@ -489,6 +427,22 @@
       "tags": [
         "internship",
         "focus:internship"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "8620f5894f1b",
+      "title": "AtCoder Beginner Contest 486 (atcoder.jp)",
+      "company": "",
+      "url": "https://atcoder.jp/contests/abc486",
+      "source": "clist",
+      "score": 9,
+      "deadline": "2026-11-28",
+      "tags": [
+        "contest",
+        "competitive programming",
+        "focus:off-topic"
       ],
       "ai_summary": "",
       "action_plan": []
@@ -853,6 +807,66 @@
       ]
     },
     {
+      "key": "d9d3424083d8",
+      "title": "Spotify — Research Scientist Intern - Personalization",
+      "company": "Spotify",
+      "url": "https://jobs.lever.co/spotify/e7f1ad5a-0cde-4c1b-ba0b-b8fcbde00304/apply",
+      "source": "internships",
+      "score": 9,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "Spotify research internship offers elite signal and AI research · ⚠ verify eligibility: UK work eligibility not given",
+      "action_plan": [
+        "Confirm UK visa eligibility (1h)",
+        "Gather research papers (2d)",
+        "Apply with project portfolio (3h)"
+      ]
+    },
+    {
+      "key": "280ebbf8f78a",
+      "title": "Spotify — Research Scientist Intern - Personalization",
+      "company": "Spotify",
+      "url": "https://jobs.lever.co/spotify/47c5651e-c37c-4bcd-bee5-2a1e701b0c94/apply",
+      "source": "internships",
+      "score": 9,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "US Spotify research role, high prestige and skill growth · ⚠ verify eligibility: US work eligibility not given",
+      "action_plan": [
+        "Check US work‑auth (1h)",
+        "Prepare research summary (2d)",
+        "Submit application (2h)"
+      ]
+    },
+    {
+      "key": "970cacb5fa4c",
+      "title": "Spotify — Research Scientist Intern - Content Platform",
+      "company": "Spotify",
+      "url": "https://jobs.lever.co/spotify/c71bde83-3569-4602-95ef-8bd438f24e56/apply",
+      "source": "internships",
+      "score": 9,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "Content platform research at Spotify, strong AI relevance · ⚠ verify eligibility: US work eligibility not given",
+      "action_plan": [
+        "Verify US eligibility (1h)",
+        "Showcase content‑AI project (2d)",
+        "Apply (2h)"
+      ]
+    },
+    {
       "key": "ba2c03b55195",
       "title": "IIT Bombay Physical AI Hackathon",
       "company": "Indian Institute of Technology (IIT), Bombay",
@@ -872,36 +886,6 @@
         "Test on hardware (3d)",
         "Prepare final demo (2d)"
       ]
-    },
-    {
-      "key": "24a2f54cfec9",
-      "title": "Zoho Administrator Internship",
-      "company": "RBP Finivis Private Limited",
-      "url": "https://unstop.com/internships/zoho-administrator-internship-rbp-finivis-private-limited-1823423",
-      "source": "unstop",
-      "score": 8,
-      "deadline": "2026-12-06",
-      "tags": [
-        "internship",
-        "focus:internship"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "c2b9c6dc1b32",
-      "title": "AI & Forward Deployed Engineer Internship",
-      "company": "RBP Finivis Private Limited",
-      "url": "https://unstop.com/internships/ai-forward-deployed-engineer-internship-rbp-finivis-private-limited-1823388",
-      "source": "unstop",
-      "score": 8,
-      "deadline": "2026-12-06",
-      "tags": [
-        "internship",
-        "focus:internship"
-      ],
-      "ai_summary": "",
-      "action_plan": []
     },
     {
       "key": "8f7aae2ef210",
@@ -1613,6 +1597,40 @@
       ],
       "ai_summary": "",
       "action_plan": []
+    },
+    {
+      "key": "546faff21cea",
+      "title": "Tells of a Lying Machine: Analyzing LLM-Generated Strategic Dialogue in Chinese Werewolf",
+      "company": "",
+      "url": "https://arxiv.org/abs/2611.33747v1",
+      "source": "arxiv",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "research",
+        "focus:off-topic"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "59a92ac62691",
+      "title": "Rust AI Engineer Internship",
+      "company": "Amund AI",
+      "url": "https://unstop.com/internships/rust-ai-engineer-internship-amund-ai-1829641",
+      "source": "unstop",
+      "score": 8,
+      "deadline": "2026-12-10",
+      "tags": [
+        "internship",
+        "focus:internship"
+      ],
+      "ai_summary": "Rust AI agents align with his AI agent/build focus and elite signal.",
+      "action_plan": [
+        "Read Amund AI repo overview (2h)",
+        "Set up Rust dev env (1h)",
+        "Submit application with mini Rust AI demo (3d)"
+      ]
     }
   ]
 }
