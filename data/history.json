@@ -223547,6 +223547,51 @@
           "key": "0dd85edc4935"
         }
       ]
+    },
+    {
+      "date": "2026-12-07",
+      "items": [
+        {
+          "title": "AI/ML Internship",
+          "url": "https://unstop.com/internships/aiml-internship-404minds-technologies-1848296",
+          "source": "unstop",
+          "description": "internship | online | Pay: Rs 12,000-18,000/month | Remote/WFH | Eligibility: open to: students; courses: allEngineering, btech, mtech, integrated, engOthers, bca (+5 more) | Team size: 1-1 | By 404Minds Technologies | 404Minds Technologies is hiring for AI/ML Intern Responsibilities: Assist in the development and implementation of AI/ML models. Write and maintain Python code for various AI projects. Collaborate with the team on project requirements and solutions. Contribute to the entire lifecycle of AI projects, from conception to deployment. Requirements: Proficiency in Python programming. Understanding of Artificial Intelligence and Machine Learning concepts. Ability to work remotely for 4-6 hours a day. Flexible timings. Good exposure to AI projects is a plus.",
+          "deadline": "2026-12-21",
+          "tags": [
+            "internship",
+            "focus:internship"
+          ],
+          "native_id": "1848296",
+          "score": 8,
+          "ai_score": 7,
+          "ai_summary": "Boosts AI/ML portfolio, aligns with his building focus, but low brand signal.",
+          "action_plan": [
+            "Day 1: Update resume with TaskFlow/Nova projects (1h).",
+            "Day 2: Draft application email and attach portfolio (2h).",
+            "Day 3: Submit application before deadline (30m).",
+            "Week after acceptance: Allocate 4‑6 h daily to intern tasks, track deliverables."
+          ],
+          "dimensions": {
+            "career": 7,
+            "interest": 9,
+            "prestige": 3,
+            "deadline": 6,
+            "skill": 7,
+            "time": 5,
+            "eligible": "yes"
+          },
+          "pitch": "💰 ₹18,000/month\n🏠 remote",
+          "facts": {
+            "pay_min": 12000,
+            "pay_max": 18000,
+            "remote": true,
+            "company": "404Minds Technologies",
+            "category": "internships",
+            "region": "online"
+          },
+          "key": "fe3596b2764c"
+        }
+      ]
     }
   ]
 }
