@@ -1,67 +1,7 @@
 {
-  "updated_at": "2026-12-07T17:51:06Z",
+  "updated_at": "2026-12-08T01:50:44Z",
   "hunted_at": "2026-12-07T02:32:10Z",
   "items": [
-    {
-      "key": "2024c9653fd1",
-      "title": "Operations Internship",
-      "company": "CoMemor",
-      "url": "https://unstop.com/internships/operations-internship-comemor-1828395",
-      "source": "unstop",
-      "score": 10,
-      "deadline": "2026-12-09",
-      "tags": [
-        "internship",
-        "focus:internship"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "86fe66a20639",
-      "title": "Full Stack Developer Internship",
-      "company": "Aeromedia",
-      "url": "https://unstop.com/internships/full-stack-developer-internship-aeromedia-1828400",
-      "source": "unstop",
-      "score": 10,
-      "deadline": "2026-12-09",
-      "tags": [
-        "internship",
-        "focus:internship"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "644ed4c78789",
-      "title": "Data Science & Advanced AI with Job Assistance program",
-      "company": "Sattix AI",
-      "url": "https://unstop.com/workshops-webinars/build-your-future-with-artificial-intelligence-sattix-ai-1819236",
-      "source": "unstop",
-      "score": 10,
-      "deadline": "2026-11-30",
-      "tags": [
-        "workshop",
-        "focus:off-topic"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "68f8fbcd2624",
-      "title": "Divergent Merch Design Challenge",
-      "company": "Divergent Classes",
-      "url": "https://unstop.com/hackathons/divergent-merch-design-challenge-divergent-classes-1814036",
-      "source": "unstop",
-      "score": 10,
-      "deadline": "2026-11-28",
-      "tags": [
-        "hackathon",
-        "focus:off-topic"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
     {
       "key": "b528ccb6ae82",
       "title": "Gen Ai Testing Workshop: Practical LLM Evaluation, AI Automation & Quality Assurance",
@@ -273,68 +213,6 @@
       "action_plan": []
     },
     {
-      "key": "92671a8a1978",
-      "title": "Human Resource Internship",
-      "company": "Aeromedia",
-      "url": "https://unstop.com/internships/human-resource-internship-aeromedia-1828062",
-      "source": "unstop",
-      "score": 9,
-      "deadline": "2026-12-09",
-      "tags": [
-        "internship",
-        "focus:internship"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "7b5cc9ad421a",
-      "title": "FlashProve-Next: Verifiable Inference for Production LLM APIs",
-      "company": "",
-      "url": "https://arxiv.org/abs/2611.33741v1",
-      "source": "arxiv",
-      "score": 9,
-      "deadline": null,
-      "tags": [
-        "research",
-        "focus:off-topic"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "a5f81da183f7",
-      "title": "Codeforces Round 1138 (Div. 3) (codeforces.com)",
-      "company": "",
-      "url": "https://codeforces.com/contests/2292",
-      "source": "clist",
-      "score": 9,
-      "deadline": "2026-11-27",
-      "tags": [
-        "contest",
-        "competitive programming",
-        "focus:off-topic"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "8620f5894f1b",
-      "title": "AtCoder Beginner Contest 486 (atcoder.jp)",
-      "company": "",
-      "url": "https://atcoder.jp/contests/abc486",
-      "source": "clist",
-      "score": 9,
-      "deadline": "2026-11-28",
-      "tags": [
-        "contest",
-        "competitive programming",
-        "focus:off-topic"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
       "key": "2194016d99fa",
       "title": "Content Creation / Writer",
       "company": "Amaanitvam Foundation",
@@ -394,6 +272,38 @@
         "uk",
         "masters",
         "in-season",
+        "focus:off-topic"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "a5f81da183f7",
+      "title": "Codeforces Round 1138 (Div. 3) (codeforces.com)",
+      "company": "",
+      "url": "https://codeforces.com/contests/2292",
+      "source": "clist",
+      "score": 9,
+      "deadline": "2026-11-27",
+      "tags": [
+        "contest",
+        "competitive programming",
+        "focus:off-topic"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "8620f5894f1b",
+      "title": "AtCoder Beginner Contest 486 (atcoder.jp)",
+      "company": "",
+      "url": "https://atcoder.jp/contests/abc486",
+      "source": "clist",
+      "score": 9,
+      "deadline": "2026-11-28",
+      "tags": [
+        "contest",
+        "competitive programming",
         "focus:off-topic"
       ],
       "ai_summary": "",
@@ -788,446 +698,24 @@
       ]
     },
     {
-      "key": "770cf3dd3c7b",
-      "title": "Security Engineer Intern — Coinbase",
-      "company": "Coinbase",
-      "url": "https://www.coinbase.com/careers/positions/8415869?gh_jid=8415869",
-      "source": "ats",
-      "score": 8,
-      "deadline": null,
-      "tags": [
-        "internship",
-        "focus:internship",
-        "eligibility:verify"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "9cdec83cf54b",
-      "title": "Microsoft — Research Intern - Machine Learning for Biology and Healthcare",
-      "company": "Microsoft",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557097217",
+      "key": "b13a4990852b",
+      "title": "Meta — Embodied AI Intern - Advanced Manufacturing",
+      "company": "Meta",
+      "url": "https://www.metacareers.com/jobs/1788979895518004",
       "source": "internships",
-      "score": 8,
+      "score": 9,
       "deadline": null,
       "tags": [
         "internship",
         "focus:internship",
         "eligibility:verify"
       ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "042a0895b4d4",
-      "title": "Total Quality Logistics — Software Development Intern",
-      "company": "Total Quality Logistics",
-      "url": "https://tql.avature.net/en_US/TQLexternalcareers/JobDetail/19763",
-      "source": "internships",
-      "score": 8,
-      "deadline": null,
-      "tags": [
-        "internship",
-        "focus:internship",
-        "eligibility:verify"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "525529625b3d",
-      "title": "Founding Engineer (contract / part-time), AI products for real estate — Produktively",
-      "company": "Produktively",
-      "url": "https://himalayas.app/companies/produktively/jobs/founding-engineer-contract-part-time-ai-products-for-real-estate?utm_source=api",
-      "source": "remote",
-      "score": 8,
-      "deadline": null,
-      "tags": [
-        "job",
-        "focus:job"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "a7d82481dc53",
-      "title": "Ai Dashboard Internship",
-      "company": "Toniq Retail Brands Pvt Ltd",
-      "url": "https://unstop.com/internships/ai-dashboard-internship-toniq-retail-brands-pvt-ltd-1826497",
-      "source": "unstop",
-      "score": 8,
-      "deadline": "2026-12-08",
-      "tags": [
-        "internship",
-        "focus:internship"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "5d05c5589363",
-      "title": "Market Research Analyst Internship",
-      "company": "Knowledge Sourcing Intelligence",
-      "url": "https://unstop.com/internships/market-research-analyst-internship-knowledge-sourcing-intelligence-1828260",
-      "source": "unstop",
-      "score": 8,
-      "deadline": "2026-12-09",
-      "tags": [
-        "internship",
-        "focus:internship"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "3c6c3d0d0adb",
-      "title": "Business Strategy & Growth Internship",
-      "company": "Testorbit",
-      "url": "https://unstop.com/internships/business-strategy-growth-internship-testorbit-1822094",
-      "source": "unstop",
-      "score": 8,
-      "deadline": "2026-12-05",
-      "tags": [
-        "internship",
-        "focus:internship"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "e1b241aa33af",
-      "title": "Total Quality Logistics — Data Science & Analytics Intern",
-      "company": "Total Quality Logistics",
-      "url": "https://tql.avature.net/en_US/TQLexternalcareers/JobDetail/19764",
-      "source": "internships",
-      "score": 8,
-      "deadline": null,
-      "tags": [
-        "internship",
-        "focus:internship",
-        "eligibility:verify"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "0df5fb77d14a",
-      "title": "Total Quality Logistics — AI Product Intern",
-      "company": "Total Quality Logistics",
-      "url": "https://tql.avature.net/en_US/TQLexternalcareers/JobDetail/19757",
-      "source": "internships",
-      "score": 8,
-      "deadline": null,
-      "tags": [
-        "internship",
-        "focus:internship",
-        "eligibility:verify"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "7dce857d4ad9",
-      "title": "Digital Control — Software Engineer Intern",
-      "company": "Digital Control",
-      "url": "https://apply.workable.com/digital-control/j/AB9A181560/apply",
-      "source": "internships",
-      "score": 8,
-      "deadline": null,
-      "tags": [
-        "internship",
-        "focus:internship",
-        "eligibility:verify"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "58f273594207",
-      "title": "Best Egg — Software Engineer Intern",
-      "company": "Best Egg",
-      "url": "https://jobs.lever.co/BestEgg/c29a9c21-d939-4a5a-82fd-4b1440d71392/apply",
-      "source": "internships",
-      "score": 8,
-      "deadline": null,
-      "tags": [
-        "internship",
-        "focus:internship",
-        "eligibility:verify"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "b6ce69f0367a",
-      "title": "Veeva Systems — Software Engineer Intern",
-      "company": "Veeva Systems",
-      "url": "https://jobs.lever.co/veeva/f277bc52-1dd6-4447-ac3b-a6127e625ec7/apply",
-      "source": "internships",
-      "score": 8,
-      "deadline": null,
-      "tags": [
-        "internship",
-        "focus:internship",
-        "eligibility:verify"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "0d4dea3aa90e",
-      "title": "Veeva Systems — Software Engineer Intern",
-      "company": "Veeva Systems",
-      "url": "https://jobs.lever.co/veeva/4738ae75-9f7b-4082-b129-69fb82f6d7b2/apply",
-      "source": "internships",
-      "score": 8,
-      "deadline": null,
-      "tags": [
-        "internship",
-        "focus:internship",
-        "eligibility:verify"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "d299700942ef",
-      "title": "Tombras — Data Science Intern",
-      "company": "Tombras",
-      "url": "https://ats.rippling.com/tombrascareers/jobs/fe7d5efc-78ca-4e57-8f46-2b9a1c9e8cf9",
-      "source": "internships",
-      "score": 8,
-      "deadline": null,
-      "tags": [
-        "internship",
-        "focus:internship",
-        "eligibility:verify"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "215e6c6649ba",
-      "title": "ManTech — C++ Developer Intern",
-      "company": "ManTech",
-      "url": "https://mantech.avature.net/en_US/careers/JobDetail/67268",
-      "source": "internships",
-      "score": 8,
-      "deadline": null,
-      "tags": [
-        "internship",
-        "focus:internship",
-        "eligibility:verify"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "f1ee349fb9d0",
-      "title": "Staples — Full Stack Software Engineer Intern",
-      "company": "Staples",
-      "url": "https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/77145",
-      "source": "internships",
-      "score": 8,
-      "deadline": null,
-      "tags": [
-        "internship",
-        "focus:internship",
-        "eligibility:verify"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "e9b6528c60c9",
-      "title": "Tecsys — Developer Intern",
-      "company": "Tecsys",
-      "url": "https://apply.workable.com/tecsys/j/B6D2B7128A/apply",
-      "source": "internships",
-      "score": 8,
-      "deadline": null,
-      "tags": [
-        "internship",
-        "focus:internship",
-        "eligibility:verify"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "2713634019fd",
-      "title": "Starkey — Software Engineer Intern",
-      "company": "Starkey",
-      "url": "https://recruiting2.ultipro.com/sta1003stark/JobBoard/aa9d7813-93e5-4731-9f45-8ccb56bea5fd/OpportunityDetail?opportunityId=dffb5d69-1f21-45e3-8929-c8a4746e349a",
-      "source": "internships",
-      "score": 8,
-      "deadline": null,
-      "tags": [
-        "internship",
-        "focus:internship",
-        "eligibility:verify"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "138adff7df2e",
-      "title": "IXL Learning — Software Engineer Intern",
-      "company": "IXL Learning",
-      "url": "https://www.ixl.com/company/jobs?gh_jid=8963039002",
-      "source": "internships",
-      "score": 8,
-      "deadline": null,
-      "tags": [
-        "internship",
-        "focus:internship",
-        "eligibility:verify"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "c7d2717c954e",
-      "title": "SambaNova Systems — Machine Learning Engineer Intern",
-      "company": "SambaNova Systems",
-      "url": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6271395004",
-      "source": "internships",
-      "score": 8,
-      "deadline": null,
-      "tags": [
-        "internship",
-        "focus:internship",
-        "eligibility:verify"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "abd5381d0227",
-      "title": "SambaNova Systems — ML Infrastructure Engineer Intern",
-      "company": "SambaNova Systems",
-      "url": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6271289004",
-      "source": "internships",
-      "score": 8,
-      "deadline": null,
-      "tags": [
-        "internship",
-        "focus:internship",
-        "eligibility:verify"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "c3242704c310",
-      "title": "SambaNova Systems — AI Performance Engineer Intern",
-      "company": "SambaNova Systems",
-      "url": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6271183004",
-      "source": "internships",
-      "score": 8,
-      "deadline": null,
-      "tags": [
-        "internship",
-        "focus:internship",
-        "eligibility:verify"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "6337c3ba7a21",
-      "title": "L3Harris Technologies — Software Engineer Intern",
-      "company": "L3Harris Technologies",
-      "url": "https://jobs.l3harris.com/job/Melbourne-Software-Engineer-Intern-FL-32919/1453684500/?ats=successfactors",
-      "source": "internships",
-      "score": 8,
-      "deadline": null,
-      "tags": [
-        "internship",
-        "focus:internship",
-        "eligibility:verify"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "7347e5e5c3ec",
-      "title": "Harvard Companies — AI Engineer Intern",
-      "company": "Harvard Companies",
-      "url": "https://hmi-harvard.icims.com/jobs/41029/job?mobile=true&needsRedirect=false",
-      "source": "internships",
-      "score": 8,
-      "deadline": null,
-      "tags": [
-        "internship",
-        "focus:internship",
-        "eligibility:verify"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "271650ac7776",
-      "title": "Bandwidth — Software Engineer Intern",
-      "company": "Bandwidth",
-      "url": "https://job-boards.greenhouse.io/bandwidth/jobs/8414430",
-      "source": "internships",
-      "score": 8,
-      "deadline": null,
-      "tags": [
-        "internship",
-        "focus:internship",
-        "eligibility:verify"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "6ff84d534411",
-      "title": "alesha-pro/llm.asm — ★332",
-      "company": "",
-      "url": "https://github.com/alesha-pro/llm.asm",
-      "source": "github",
-      "score": 8,
-      "deadline": null,
-      "tags": [
-        "github",
-        "learning",
-        "focus:off-topic"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "aa29761f8afb",
-      "title": "REFORGE: LLM-Assisted RTL Bug Repair with Structured Context and Verification Feedback",
-      "company": "",
-      "url": "https://arxiv.org/abs/2611.33748v1",
-      "source": "arxiv",
-      "score": 8,
-      "deadline": null,
-      "tags": [
-        "research",
-        "focus:off-topic"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "546faff21cea",
-      "title": "Tells of a Lying Machine: Analyzing LLM-Generated Strategic Dialogue in Chinese Werewolf",
-      "company": "",
-      "url": "https://arxiv.org/abs/2611.33747v1",
-      "source": "arxiv",
-      "score": 8,
-      "deadline": null,
-      "tags": [
-        "research",
-        "focus:off-topic"
-      ],
-      "ai_summary": "",
-      "action_plan": []
+      "ai_summary": "Meta embodied AI internship is elite, directly matches his AI agent focus.",
+      "action_plan": [
+        "Study Meta embodied AI research (2h)",
+        "Build a small embodied AI demo (4h)",
+        "Submit application (1h)"
+      ]
     },
     {
       "key": "59a92ac62691",
@@ -1625,6 +1113,561 @@
       "title": "Amazon — Software Developer Engineer Intern",
       "company": "Amazon",
       "url": "https://amazon.jobs/en/jobs/10617199/software-dev-engineer-intern",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "c8fcfc2afe8a",
+      "title": "Keysight Technologies — Applied AI Intern - RAG & Agents",
+      "company": "Keysight Technologies",
+      "url": "https://jobs.keysight.com/jobs/58554?icims=1&lang=en-us",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "353c8eb10433",
+      "title": "KPMG — AI Builder Intern/Co-op",
+      "company": "KPMG",
+      "url": "https://careers.kpmg.ca/jobs/38679?icims=1&lang=en-us",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "c2c265ae3b73",
+      "title": "Meta — Research Scientist Intern - Multimodal Agentic Post-Training",
+      "company": "Meta",
+      "url": "https://www.metacareers.com/jobs/4748097332169551",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "Top-tier research at Meta aligns with his AI agent focus and resume goals",
+      "action_plan": [
+        "Week 1: Update CV with TaskFlow/Nova, highlight AI agent projects",
+        "Week 2: Draft a concise cover letter linking his work to multimodal agents",
+        "Week 3: Submit application via Meta portal",
+        "Week 4-6: Prepare for technical interview – practice ML system design"
+      ]
+    },
+    {
+      "key": "70b984714023",
+      "title": "Wayve — Spatial AI Intern",
+      "company": "Wayve",
+      "url": "https://jobs.ashbyhq.com/wayve/4647155f-9251-4dd8-90e7-66acf43da25d/application?embed=true",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "Top AI internship, boosts resume for Google/DeepMind path.",
+      "action_plan": [
+        "Week1: Update CV with TaskFlow/Nova, highlight AI projects.",
+        "Week2: Draft tailored cover letter linking Wayve's Spatial AI to his work.",
+        "Week3: Submit application via Wayve portal.",
+        "Week4: Prepare for interview – study spatial AI papers, build a mini demo."
+      ]
+    },
+    {
+      "key": "82cb201df82b",
+      "title": "Software Engineering Internship (AI & Open Source)",
+      "company": "Raytrace",
+      "url": "https://unstop.com/internships/software-engineering-internship-ai-open-source-raytrace-1839106",
+      "source": "unstop",
+      "score": 8,
+      "deadline": "2026-12-15",
+      "tags": [
+        "internship",
+        "focus:internship"
+      ],
+      "ai_summary": "AI‑focused startup, remote, tight deadline, high skill/interest payoff",
+      "action_plan": [
+        "Polish GitHub portfolio (2 days)",
+        "Write tailored cover letter (1 day)",
+        "Apply before 2026‑12‑15 (30 mins)"
+      ]
+    },
+    {
+      "key": "c12edfa0eeca",
+      "title": "Apple — Machine Learning Research Intern - Science of Training",
+      "company": "Apple",
+      "url": "https://jobs.apple.com/en-us/details/200697050",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "Apple ML research intern aligns with AI goals, elite signal.",
+      "action_plan": [
+        "Gather recent ML papers (2h)",
+        "Craft research‑focused SOP (3h)",
+        "Submit before deadline (1h)"
+      ]
+    },
+    {
+      "key": "de942aae0594",
+      "title": "Netflix — Machine Learning/Artificial Intelligence Scientist Intern",
+      "company": "Netflix",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319819645",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "Netflix AI scientist intern is high‑impact, strong resume signal.",
+      "action_plan": [
+        "Study Netflix recommendation research (2h)",
+        "Create project showcase (3h)",
+        "Submit app (1h)"
+      ]
+    },
+    {
+      "key": "43fad10fff19",
+      "title": "Brand Ambassador Internship",
+      "company": "AI Academia",
+      "url": "https://unstop.com/internships/brand-ambassador-internship-ai-academia-1838294",
+      "source": "unstop",
+      "score": 8,
+      "deadline": "2026-12-08",
+      "tags": [
+        "internship",
+        "focus:internship"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "e202a0c4be26",
+      "title": "AI/ML Internship",
+      "company": "atomicAds.ai",
+      "url": "https://unstop.com/internships/aiml-internship-atomicadsai-1838271",
+      "source": "unstop",
+      "score": 8,
+      "deadline": "2026-12-15",
+      "tags": [
+        "internship",
+        "focus:internship"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "7f9b4b9af3a1",
+      "title": "Ralliant — Software Architecture Intern",
+      "company": "Ralliant",
+      "url": "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11150",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "06453d18da0d",
+      "title": "Vertiv — Software Engineering Placement Student Intern",
+      "company": "Vertiv",
+      "url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20284865",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "847af938bac5",
+      "title": "Tesla — Manufacturing Test and Engineering Software Intern - Manufacturing Test Engineering - Software",
+      "company": "Tesla",
+      "url": "https://www.tesla.com/careers/search/job/291706",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "0f5485305970",
+      "title": "Netflix — Machine Learning Engineer Intern",
+      "company": "Netflix",
+      "url": "https://explore.jobs.netflix.net/careers/job/790319819644",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "370a16f983a1",
+      "title": "W.W. Grainger — Applied Machine Learning Intern - Applied Machine Learning",
+      "company": "W.W. Grainger",
+      "url": "https://jobs.grainger.com/job/CHICAGO-GTG-Intern-Applied-Machine-Learning,-Summer-2027-IL-60661-4555/1454927600/?ats=successfactors",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "a8e25521999d",
+      "title": "W.W. Grainger — Data Science Intern",
+      "company": "W.W. Grainger",
+      "url": "https://jobs.grainger.com/job/LAKE-FOREST-Data-Science-Intern-(Summer-2027)-IL-60045-5202/1454939400/?ats=successfactors",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "6a573bf2db97",
+      "title": "Toyota Research Institute — Research Scientist Intern - Human-Scale Mobility",
+      "company": "Toyota Research Institute",
+      "url": "https://jobs.lever.co/tri/ffaf099f-9456-44bb-aa0a-bbacc003e704/apply",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "TRI is top AI research lab, international exposure, hard‑to‑replace internship.",
+      "action_plan": [
+        "Read TRI intern guide (1h)",
+        "Map past projects to mobility research (2h)",
+        "Apply with tailored cover letter (45m)"
+      ]
+    },
+    {
+      "key": "b960fdfc1780",
+      "title": "TikTok — AI Agent Research Engineer Intern",
+      "company": "TikTok",
+      "url": "https://lifeattiktok.com/search/7712474642816764213",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "TikTok AI Agent research is high‑impact, strong AI focus, good brand.",
+      "action_plan": [
+        "Read TikTok AI papers (2d)",
+        "Prepare research‑oriented CV (1d)",
+        "Apply before internal deadline (1d)"
+      ]
+    },
+    {
+      "key": "f17b018360b7",
+      "title": "Staples — Software Engineer Intern - Enterprise Product & Pricing Platforms",
+      "company": "Staples",
+      "url": "https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/78151",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "7d38da853490",
+      "title": "Qualitest — AI & Data Center of Excellence Intern",
+      "company": "Qualitest",
+      "url": "https://careers.quality-ai.com/job/Santa-Clara-Intern-(AI-&-Data-CoE)-CA-95054/62051044/?ats=successfactors",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "187402043a8d",
+      "title": "GoFundMe — Machine Learning Engineer Intern",
+      "company": "GoFundMe",
+      "url": "https://job-boards.greenhouse.io/gofundme/jobs/8438752",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "7df94196dea7",
+      "title": "Eaton — Software Development Intern - Research & Development Engineering",
+      "company": "Eaton",
+      "url": "https://eaton.eightfold.ai/careers/job/687240602537",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "f7c445a35527",
+      "title": "Podium — Software Engineer Intern",
+      "company": "Podium",
+      "url": "https://job-boards.greenhouse.io/podium81/jobs/8396524",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "9c3812d5c0a3",
+      "title": "Garmin — Software Engineer Intern",
+      "company": "Garmin",
+      "url": "https://careers.garmin.com/jobs/23236?icims=1&lang=en-us",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "32a9955969c0",
+      "title": "Helcim — Software Intern",
+      "company": "Helcim",
+      "url": "https://helcim.careers.hibob.com/jobs/dceff776-a311-4c0f-80e4-c93f6a5ab314",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "7fd5ae88903c",
+      "title": "PrizePicks — Data Science Intern",
+      "company": "PrizePicks",
+      "url": "https://prizepicks.com/position?gh_jid=8209421003",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "f40db027c825",
+      "title": "Bosch Home Comfort — AI Research Intern",
+      "company": "Bosch Home Comfort",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164843655",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "04431a3ae042",
+      "title": "Calico Labs — Machine Learning for Molecule Design Intern",
+      "company": "Calico Labs",
+      "url": "https://www.calicolabs.com/careers/?gh_jid=8967962002",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "24182ceb99c1",
+      "title": "Calico Labs — Machine Learning for Medical Imaging and Genetics in Human Cohorts Intern",
+      "company": "Calico Labs",
+      "url": "https://www.calicolabs.com/careers/?gh_jid=8967959002",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "7633ba4c0f7c",
+      "title": "Calico Labs — Machine Learning and Genomics Intern",
+      "company": "Calico Labs",
+      "url": "https://www.calicolabs.com/careers/?gh_jid=8967953002",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "c1f468e41715",
+      "title": "Microsoft — Research Intern - AI-Assisted Hardware Design and Security",
+      "company": "Microsoft",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557113289",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "a800dae5de01",
+      "title": "Intuitive Surgical — Data Science & Analytics Engineering Intern",
+      "company": "Intuitive Surgical",
+      "url": "https://jobs.smartrecruiters.com/Intuitive/744000164668224",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "b65c95b123c9",
+      "title": "Intuitive Surgical — AI Solutions Engineer Intern - Global Operations",
+      "company": "Intuitive Surgical",
+      "url": "https://jobs.smartrecruiters.com/Intuitive/744000164668000",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "d8f9040e840b",
+      "title": "Intuitive Surgical — Software Engineer Intern",
+      "company": "Intuitive Surgical",
+      "url": "https://jobs.smartrecruiters.com/Intuitive/744000164668929",
       "source": "internships",
       "score": 8,
       "deadline": null,
