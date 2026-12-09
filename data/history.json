@@ -227717,6 +227717,51 @@
           "key": "606008c27154"
         }
       ]
+    },
+    {
+      "date": "2026-12-09",
+      "items": [
+        {
+          "title": "AI Engineer Internship",
+          "url": "https://unstop.com/internships/ai-engineer-internship-softius-technologies-1852522",
+          "source": "unstop",
+          "description": "internship | online | Pay: Rs 7,000/month | Remote/WFH | Eligibility: open to: fresher, students; courses: btech, bca, mca, bsc, msc | Team size: 1-1 | By Softius Technologies | Job Title: AI Engineer Intern Department: Artificial Intelligence & Technology Job Type: Internship Experience: Fresher Employment Type: Internship Job Category: AI / Machine Learning / Software Engineering About the Internship We are looking for an enthusiastic and talented AI Engineer Intern who is passionate about Artificial Intelligence, Machine Learning, Generative AI, and Agentic AI. As an AI Engineer Intern, you will get hands-on experience designing, developing, and implementing AI-powered applications, intelligent automation systems, AI agents, and Large Language Model (LLM)-based solutions. You will work with modern AI technologies and frameworks, including Python, OpenAI, LangChai",
+          "deadline": "2026-12-23",
+          "tags": [
+            "internship",
+            "focus:internship"
+          ],
+          "native_id": "1852522",
+          "score": 10,
+          "ai_score": 7,
+          "ai_summary": "AI focus aligns with his goals; remote internship adds portfolio value.",
+          "action_plan": [
+            "Update resume with AI projects (1d)",
+            "Apply via portal (0.5d)",
+            "Prepare LLM demo for interview (2d)"
+          ],
+          "dimensions": {
+            "career": 7,
+            "interest": 9,
+            "prestige": 5,
+            "deadline": 7,
+            "skill": 7,
+            "time": 6,
+            "regret": true,
+            "eligible": "yes"
+          },
+          "pitch": "💰 ₹7,000/month\n🏠 remote",
+          "facts": {
+            "pay_min": 7000,
+            "pay_max": 7000,
+            "remote": true,
+            "company": "Softius Technologies",
+            "category": "internships",
+            "region": "online"
+          },
+          "key": "098d25df1810"
+        }
+      ]
     }
   ]
 }
