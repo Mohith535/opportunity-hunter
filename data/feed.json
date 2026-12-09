@@ -1,67 +1,7 @@
 {
-  "updated_at": "2026-12-08T14:50:46Z",
+  "updated_at": "2026-12-09T01:50:46Z",
   "hunted_at": "2026-12-08T02:32:21Z",
   "items": [
-    {
-      "key": "b528ccb6ae82",
-      "title": "Gen Ai Testing Workshop: Practical LLM Evaluation, AI Automation & Quality Assurance",
-      "company": "Quality Thought Info Systems",
-      "url": "https://unstop.com/workshops-webinars/gen-ai-testing-workshop-practical-llm-evaluation-ai-automation-quality-assurance-quality-thought-info-1828955",
-      "source": "unstop",
-      "score": 10,
-      "deadline": "2026-11-28",
-      "tags": [
-        "workshop",
-        "focus:off-topic"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "9d43ed2c9566",
-      "title": "Imagine the Impossible: The Game Design Challenge",
-      "company": "Kalindi College (KC), University of Delhi (DU), Delhi",
-      "url": "https://unstop.com/hackathons/imagine-the-impossible-the-game-design-challenge-kalindi-college-kc-university-of-delhi-du-delhi-1826953",
-      "source": "unstop",
-      "score": 10,
-      "deadline": "2026-11-28",
-      "tags": [
-        "hackathon",
-        "focus:off-topic"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "2f289bf9949c",
-      "title": "AI for CRM: From Customer Data to Business Decisions",
-      "company": "Centre for Innovation and Entrepreneurship Development",
-      "url": "https://unstop.com/workshops-webinars/ai-for-crm-from-customer-data-to-business-decisions-innowave26-centre-for-innovation-and-entrepreneur-1825369",
-      "source": "unstop",
-      "score": 10,
-      "deadline": "2026-11-28",
-      "tags": [
-        "workshop",
-        "focus:off-topic"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "1f10ec2f97a3",
-      "title": "Workshop: Build a Real-Time NLP App with Hugging Face Transformers in 90 Minutes",
-      "company": "RaiseTech",
-      "url": "https://unstop.com/workshops-webinars/workshop-build-a-real-time-nlp-app-with-hugging-face-transformers-in-90-minutes-raisetech-1828784",
-      "source": "unstop",
-      "score": 10,
-      "deadline": "2026-11-28",
-      "tags": [
-        "workshop",
-        "focus:off-topic"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
     {
       "key": "3620c4745133",
       "title": "CodeHive Coding Night",
@@ -85,6 +25,36 @@
       "source": "unstop",
       "score": 10,
       "deadline": "2026-11-29",
+      "tags": [
+        "workshop",
+        "focus:off-topic"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "9d43ed2c9566",
+      "title": "Imagine the Impossible: The Game Design Challenge",
+      "company": "Kalindi College (KC), University of Delhi (DU), Delhi",
+      "url": "https://unstop.com/hackathons/imagine-the-impossible-the-game-design-challenge-kalindi-college-kc-university-of-delhi-du-delhi-1826953",
+      "source": "unstop",
+      "score": 10,
+      "deadline": "2026-11-28",
+      "tags": [
+        "hackathon",
+        "focus:off-topic"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "b528ccb6ae82",
+      "title": "Gen Ai Testing Workshop: Practical LLM Evaluation, AI Automation & Quality Assurance",
+      "company": "Quality Thought Info Systems",
+      "url": "https://unstop.com/workshops-webinars/gen-ai-testing-workshop-practical-llm-evaluation-ai-automation-quality-assurance-quality-thought-info-1828955",
+      "source": "unstop",
+      "score": 10,
+      "deadline": "2026-11-28",
       "tags": [
         "workshop",
         "focus:off-topic"
@@ -213,118 +183,6 @@
       "action_plan": []
     },
     {
-      "key": "2194016d99fa",
-      "title": "Content Creation / Writer",
-      "company": "Amaanitvam Foundation",
-      "url": "https://unstop.com/internships/content-creation-writer-amaanitvam-foundation-1829262",
-      "source": "unstop",
-      "score": 9,
-      "deadline": "2026-12-10",
-      "tags": [
-        "internship",
-        "focus:internship"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "48de61a74e23",
-      "title": "Finance Internship",
-      "company": "Synkoc IT Services Private Limited",
-      "url": "https://unstop.com/internships/finance-internship-synkoc-it-services-private-limited-1829888",
-      "source": "unstop",
-      "score": 9,
-      "deadline": "2026-12-05",
-      "tags": [
-        "internship",
-        "focus:internship"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "8a2b4d37d119",
-      "title": "Software Developer Internship",
-      "company": "AI Raccoon",
-      "url": "https://unstop.com/internships/software-developer-internship-ai-raccoon-1829943",
-      "source": "unstop",
-      "score": 9,
-      "deadline": "2026-12-10",
-      "tags": [
-        "internship",
-        "focus:internship"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "dd6e39aa72ea",
-      "title": "Chevening Scholarships",
-      "company": "",
-      "url": "https://www.chevening.org/",
-      "source": "programs",
-      "score": 9,
-      "deadline": "2026-11-30",
-      "tags": [
-        "scholarship",
-        "government",
-        "funded",
-        "uk",
-        "masters",
-        "in-season",
-        "focus:off-topic"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "a5f81da183f7",
-      "title": "Codeforces Round 1138 (Div. 3) (codeforces.com)",
-      "company": "",
-      "url": "https://codeforces.com/contests/2292",
-      "source": "clist",
-      "score": 9,
-      "deadline": "2026-11-27",
-      "tags": [
-        "contest",
-        "competitive programming",
-        "focus:off-topic"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "8620f5894f1b",
-      "title": "AtCoder Beginner Contest 486 (atcoder.jp)",
-      "company": "",
-      "url": "https://atcoder.jp/contests/abc486",
-      "source": "clist",
-      "score": 9,
-      "deadline": "2026-11-28",
-      "tags": [
-        "contest",
-        "competitive programming",
-        "focus:off-topic"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "6357489709f9",
-      "title": "Software Developer Internship",
-      "company": "Bhai.AR",
-      "url": "https://unstop.com/internships/software-developer-internship-bhaiar-1829142",
-      "source": "unstop",
-      "score": 9,
-      "deadline": "2026-12-01",
-      "tags": [
-        "internship",
-        "focus:internship"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
       "key": "7d30a17384dd",
       "title": "Campus Ambassador",
       "company": "Indian Institute of Management (IIM), Kozhikode",
@@ -350,6 +208,57 @@
       "tags": [
         "internship",
         "focus:internship"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "6357489709f9",
+      "title": "Software Developer Internship",
+      "company": "Bhai.AR",
+      "url": "https://unstop.com/internships/software-developer-internship-bhaiar-1829142",
+      "source": "unstop",
+      "score": 9,
+      "deadline": "2026-12-01",
+      "tags": [
+        "internship",
+        "focus:internship"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "8620f5894f1b",
+      "title": "AtCoder Beginner Contest 486 (atcoder.jp)",
+      "company": "",
+      "url": "https://atcoder.jp/contests/abc486",
+      "source": "clist",
+      "score": 9,
+      "deadline": "2026-11-28",
+      "tags": [
+        "contest",
+        "competitive programming",
+        "focus:off-topic"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "dd6e39aa72ea",
+      "title": "Chevening Scholarships",
+      "company": "",
+      "url": "https://www.chevening.org/",
+      "source": "programs",
+      "score": 9,
+      "deadline": "2026-11-30",
+      "tags": [
+        "scholarship",
+        "government",
+        "funded",
+        "uk",
+        "masters",
+        "in-season",
+        "focus:off-topic"
       ],
       "ai_summary": "",
       "action_plan": []
@@ -715,44 +624,6 @@
         "Study Meta embodied AI research (2h)",
         "Build a small embodied AI demo (4h)",
         "Submit application (1h)"
-      ]
-    },
-    {
-      "key": "59a92ac62691",
-      "title": "Rust AI Engineer Internship",
-      "company": "Amund AI",
-      "url": "https://unstop.com/internships/rust-ai-engineer-internship-amund-ai-1829641",
-      "source": "unstop",
-      "score": 8,
-      "deadline": "2026-12-10",
-      "tags": [
-        "internship",
-        "focus:internship"
-      ],
-      "ai_summary": "Rust AI agents align with his AI agent/build focus and elite signal.",
-      "action_plan": [
-        "Read Amund AI repo overview (2h)",
-        "Set up Rust dev env (1h)",
-        "Submit application with mini Rust AI demo (3d)"
-      ]
-    },
-    {
-      "key": "9c6e394a02e2",
-      "title": "Diverse Alternative Reasoning Traces for Hard Math Problems",
-      "company": "",
-      "url": "https://arxiv.org/abs/2611.34928v1",
-      "source": "arxiv",
-      "score": 8,
-      "deadline": null,
-      "tags": [
-        "research",
-        "focus:off-topic"
-      ],
-      "ai_summary": "Research paper on DART aligns with his top AI interests and adds high‑impact publication potential.",
-      "action_plan": [
-        "Read abstract & related work (1 h)",
-        "Implement baseline DART step (2 days)",
-        "Write short report for submission"
       ]
     },
     {
@@ -1675,6 +1546,133 @@
         "internship",
         "focus:internship",
         "eligibility:verify"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "4517604e2baa",
+      "title": "Intuitive Surgical — Embedded Software Engineer Intern",
+      "company": "Intuitive Surgical",
+      "url": "https://jobs.smartrecruiters.com/Intuitive/744000164668489",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "83f79e2d8ee2",
+      "title": "First PREMIER Bank — Software Development Intern",
+      "company": "First PREMIER Bank",
+      "url": "https://firstpremier.wd503.myworkdayjobs.com/PREMIER_Careers/job/Sioux-Falls-SD/PREMIER-Software-Development-Internship_R-557-1",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "d133c33463b3",
+      "title": "General Dynamics Mission Systems — Enterprise Software Asset Management Data Quality Intern",
+      "company": "General Dynamics Mission Systems",
+      "url": "https://careers-gdms.icims.com/jobs/76212/job?mobile=true&needsRedirect=false",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "02e26b0ad18b",
+      "title": "Sony — Research Intern on Generative and Protective AI for Content Creation",
+      "company": "Sony",
+      "url": "https://sonyglobal.wd1.myworkdayjobs.com/SonyGlobalCareers/job/Remote---California/Research-Intern-on-Generative-and-Protective-AI-for-Content-Creation_JR-119975",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "ddc658ccd277",
+      "title": "Northrop Grumman — Software Engineer Intern",
+      "company": "Northrop Grumman",
+      "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Arizona-Chandler/XMLNAME-2027-Software-Engineering-Intern---Chandler-AZ_R10262806-1",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "1a3f82cb67a7",
+      "title": "RTX — Engineer Intern - Agile Software Development",
+      "company": "RTX",
+      "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Engineering-Intern-Summer-2027---Agile-Software-Development---Onsite_01885359",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "04417625e507",
+      "title": "Software Engineer Intern - Automation — Electronic Arts",
+      "company": "Electronic Arts",
+      "url": "https://jobs.ea.com/en_US/careers/JobDetail/Software-Engineer-Intern-Automation/216571",
+      "source": "ats",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "0dbbc7c0f1a5",
+      "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+      "company": "",
+      "url": "https://arxiv.org/abs/2612.02442v1",
+      "source": "arxiv",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "research",
+        "focus:off-topic"
       ],
       "ai_summary": "",
       "action_plan": []
