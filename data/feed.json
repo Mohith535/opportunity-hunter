@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T02:32:29Z",
+  "updated_at": "2026-12-09T02:50:43Z",
   "hunted_at": "2026-12-09T02:32:29Z",
   "items": [
     {
@@ -624,6 +624,27 @@
         "Study Meta embodied AI research (2h)",
         "Build a small embodied AI demo (4h)",
         "Submit application (1h)"
+      ]
+    },
+    {
+      "key": "606008c27154",
+      "title": "Samsung Research America — Machine Learning Research Engineer Intern - AI Agent Security",
+      "company": "Samsung Research America",
+      "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8971522002",
+      "source": "internships",
+      "score": 9,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "Fits AI agent focus, strong resume boost, but no hard deadline",
+      "action_plan": [
+        "Week1: Update CV with TaskFlow/Nova, draft cover letter",
+        "Week2: Submit application via Samsung portal",
+        "Week3: Prepare for potential interview (review agent security papers)",
+        "Week4: Follow up if no response"
       ]
     },
     {
@@ -1658,21 +1679,6 @@
         "internship",
         "focus:internship",
         "eligibility:verify"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "0dbbc7c0f1a5",
-      "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
-      "company": "",
-      "url": "https://arxiv.org/abs/2612.02442v1",
-      "source": "arxiv",
-      "score": 8,
-      "deadline": null,
-      "tags": [
-        "research",
-        "focus:off-topic"
       ],
       "ai_summary": "",
       "action_plan": []
