@@ -1,67 +1,7 @@
 {
-  "updated_at": "2026-12-09T16:50:56Z",
+  "updated_at": "2026-12-10T01:50:48Z",
   "hunted_at": "2026-12-09T02:32:29Z",
   "items": [
-    {
-      "key": "3620c4745133",
-      "title": "CodeHive Coding Night",
-      "company": "Code Hive",
-      "url": "https://unstop.com/hackathons/codehive-rivalry-night-code-hive-1830429",
-      "source": "unstop",
-      "score": 10,
-      "deadline": "2026-11-28",
-      "tags": [
-        "hackathon",
-        "focus:off-topic"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "6fee1104afc3",
-      "title": "Game On Night: Imagine The Impossible - Google Gemini Challenge",
-      "company": "Vivekananda Institute of Professional Studies (VIPS), Delhi",
-      "url": "https://unstop.com/workshops-webinars/game-on-night-imagine-the-impossible-google-gemini-challenge-vivekananda-institute-of-professional-st-1830607",
-      "source": "unstop",
-      "score": 10,
-      "deadline": "2026-11-29",
-      "tags": [
-        "workshop",
-        "focus:off-topic"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "9d43ed2c9566",
-      "title": "Imagine the Impossible: The Game Design Challenge",
-      "company": "Kalindi College (KC), University of Delhi (DU), Delhi",
-      "url": "https://unstop.com/hackathons/imagine-the-impossible-the-game-design-challenge-kalindi-college-kc-university-of-delhi-du-delhi-1826953",
-      "source": "unstop",
-      "score": 10,
-      "deadline": "2026-11-28",
-      "tags": [
-        "hackathon",
-        "focus:off-topic"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "b528ccb6ae82",
-      "title": "Gen Ai Testing Workshop: Practical LLM Evaluation, AI Automation & Quality Assurance",
-      "company": "Quality Thought Info Systems",
-      "url": "https://unstop.com/workshops-webinars/gen-ai-testing-workshop-practical-llm-evaluation-ai-automation-quality-assurance-quality-thought-info-1828955",
-      "source": "unstop",
-      "score": 10,
-      "deadline": "2026-11-28",
-      "tags": [
-        "workshop",
-        "focus:off-topic"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
     {
       "key": "6996a9a2e0d4",
       "title": "Operation Blackout",
@@ -183,119 +123,6 @@
       "action_plan": []
     },
     {
-      "key": "7d30a17384dd",
-      "title": "Campus Ambassador",
-      "company": "Indian Institute of Management (IIM), Kozhikode",
-      "url": "https://unstop.com/internships/campus-ambassador-backwaters-2027-iim-kozhikodes-management-festival-indian-institute-of-management-iim-kozh-1825181",
-      "source": "unstop",
-      "score": 9,
-      "deadline": "2026-12-06",
-      "tags": [
-        "internship",
-        "focus:internship"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "0c2bae895903",
-      "title": "Internship for Campus Ambassador",
-      "company": "Whaleora",
-      "url": "https://unstop.com/internships/internship-for-campus-ambassador-whaleora-1830746",
-      "source": "unstop",
-      "score": 9,
-      "deadline": "2026-12-11",
-      "tags": [
-        "internship",
-        "focus:internship"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "6357489709f9",
-      "title": "Software Developer Internship",
-      "company": "Bhai.AR",
-      "url": "https://unstop.com/internships/software-developer-internship-bhaiar-1829142",
-      "source": "unstop",
-      "score": 9,
-      "deadline": "2026-12-01",
-      "tags": [
-        "internship",
-        "focus:internship"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "8620f5894f1b",
-      "title": "AtCoder Beginner Contest 486 (atcoder.jp)",
-      "company": "",
-      "url": "https://atcoder.jp/contests/abc486",
-      "source": "clist",
-      "score": 9,
-      "deadline": "2026-11-28",
-      "tags": [
-        "contest",
-        "competitive programming",
-        "focus:off-topic"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "dd6e39aa72ea",
-      "title": "Chevening Scholarships",
-      "company": "",
-      "url": "https://www.chevening.org/",
-      "source": "programs",
-      "score": 9,
-      "deadline": "2026-11-30",
-      "tags": [
-        "scholarship",
-        "government",
-        "funded",
-        "uk",
-        "masters",
-        "in-season",
-        "focus:off-topic"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "e6bdaeaf268f",
-      "title": "Weekly Contest 530 (leetcode.com)",
-      "company": "",
-      "url": "https://leetcode.com/contest/weekly-contest-530",
-      "source": "clist",
-      "score": 9,
-      "deadline": "2026-11-29",
-      "tags": [
-        "contest",
-        "competitive programming",
-        "focus:off-topic"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "dc369add1f9d",
-      "title": "AtCoder Heuristic Contest 075 (atcoder.jp)",
-      "company": "",
-      "url": "https://atcoder.jp/contests/ahc075",
-      "source": "clist",
-      "score": 9,
-      "deadline": "2026-11-29",
-      "tags": [
-        "contest",
-        "competitive programming",
-        "focus:off-topic"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
       "key": "80087ff5cbb6",
       "title": "Campus Lead Internship",
       "company": "rush crowd",
@@ -351,6 +178,42 @@
       "tags": [
         "internship",
         "focus:internship"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "dc369add1f9d",
+      "title": "AtCoder Heuristic Contest 075 (atcoder.jp)",
+      "company": "",
+      "url": "https://atcoder.jp/contests/ahc075",
+      "source": "clist",
+      "score": 9,
+      "deadline": "2026-11-29",
+      "tags": [
+        "contest",
+        "competitive programming",
+        "focus:off-topic"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "dd6e39aa72ea",
+      "title": "Chevening Scholarships",
+      "company": "",
+      "url": "https://www.chevening.org/",
+      "source": "programs",
+      "score": 9,
+      "deadline": "2026-11-30",
+      "tags": [
+        "scholarship",
+        "government",
+        "funded",
+        "uk",
+        "masters",
+        "in-season",
+        "focus:off-topic"
       ],
       "ai_summary": "",
       "action_plan": []
@@ -646,139 +509,6 @@
         "Week3: Prepare for potential interview (review agent security papers)",
         "Week4: Follow up if no response"
       ]
-    },
-    {
-      "key": "b1b4b9da73bd",
-      "title": "Microsoft — Research Intern - Distributed AI systems for agentic workflows",
-      "company": "Microsoft",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557106762",
-      "source": "internships",
-      "score": 8,
-      "deadline": null,
-      "tags": [
-        "internship",
-        "focus:internship",
-        "eligibility:verify"
-      ],
-      "ai_summary": "Microsoft research on agentic AI aligns perfectly with his goals and prestige.",
-      "action_plan": [
-        "Find exact application link (1h)",
-        "Tailor CV to research focus (1d)",
-        "Write a short research statement (2d)",
-        "Submit (30m)"
-      ]
-    },
-    {
-      "key": "b23a8c3ccf92",
-      "title": "DSA Mentor – Java/Python",
-      "company": "Examate",
-      "url": "https://unstop.com/jobs/dsa-mentor-javapython-examate-1830857",
-      "source": "unstop",
-      "score": 8,
-      "deadline": "2026-12-11",
-      "tags": [
-        "job",
-        "focus:job",
-        "eligibility:verify"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "9abfa4b3837d",
-      "title": "Software Engineering & Product Internship",
-      "company": "RawatLabs Tech Private Limited",
-      "url": "https://unstop.com/internships/software-engineering-product-internship-rawatlabs-tech-private-limited-1830667",
-      "source": "unstop",
-      "score": 8,
-      "deadline": "2026-12-11",
-      "tags": [
-        "internship",
-        "focus:internship",
-        "eligibility:verify"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "517daf36f823",
-      "title": "CARFAX Canada — Developer Co-op",
-      "company": "CARFAX Canada",
-      "url": "https://carfaxcanada.bamboohr.com/careers/84/",
-      "source": "internships",
-      "score": 8,
-      "deadline": null,
-      "tags": [
-        "internship",
-        "focus:internship",
-        "eligibility:verify"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "8ef430e10694",
-      "title": "Baker Hughes — Software Developer Intern",
-      "company": "Baker Hughes",
-      "url": "https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/GB-NU-CRAMLINGTON-ATLEY-WAY-NORTH-NELSON-INDUSTRIAL-ESTATE/Intern---Software-Developer---2027_R173441",
-      "source": "internships",
-      "score": 8,
-      "deadline": null,
-      "tags": [
-        "internship",
-        "focus:internship",
-        "eligibility:verify"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "0c325d910f4c",
-      "title": "Atoms — Software Engineer Intern",
-      "company": "Atoms",
-      "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8963704002",
-      "source": "internships",
-      "score": 8,
-      "deadline": null,
-      "tags": [
-        "internship",
-        "focus:internship",
-        "eligibility:verify"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "19a16aba3cb7",
-      "title": "PQShield — Software Engineer Intern",
-      "company": "PQShield",
-      "url": "https://pqshield.com/careers/apply/5049820101?gh_jid=5049820101",
-      "source": "internships",
-      "score": 8,
-      "deadline": null,
-      "tags": [
-        "internship",
-        "focus:internship",
-        "eligibility:verify"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "6d9779530750",
-      "title": "CAE — Business Intelligence and Applied AI Intern - Sustainable Procurement",
-      "company": "CAE",
-      "url": "https://cae.wd3.myworkdayjobs.com/career/job/Montreal-St-Laurent/C-GSS-157-Business-Intelligence-and-Applied-AI-Intern---Sustainable-Procurement_124528",
-      "source": "internships",
-      "score": 8,
-      "deadline": null,
-      "tags": [
-        "internship",
-        "focus:internship",
-        "eligibility:verify"
-      ],
-      "ai_summary": "",
-      "action_plan": []
     },
     {
       "key": "ed59af5f9e3f",
@@ -1675,6 +1405,278 @@
       "source": "ats",
       "score": 8,
       "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "0dbbc7c0f1a5",
+      "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+      "company": "",
+      "url": "https://arxiv.org/abs/2612.02442v1",
+      "source": "arxiv",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "research",
+        "focus:off-topic"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "a67c1de08e18",
+      "title": "OpenEmbed: A Family of Frontier Multimodal Embedding Models with Open Data, Code, and Weights",
+      "company": "",
+      "url": "https://arxiv.org/abs/2612.02432v1",
+      "source": "arxiv",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "research",
+        "focus:off-topic"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "91d21cfda675",
+      "title": "RAG & MCP AI Internship",
+      "company": "DevTechAI.Org",
+      "url": "https://unstop.com/internships/rag-mcp-ai-internship-devtechaiorg-1841044",
+      "source": "unstop",
+      "score": 8,
+      "deadline": "2026-12-30",
+      "tags": [
+        "internship",
+        "focus:internship"
+      ],
+      "ai_summary": "Direct AI agent/RAG work boosts portfolio & signals AI focus",
+      "action_plan": [
+        "Day 1: Draft concise cover letter highlighting TaskFlow (1 hr)",
+        "Day 2: Tailor resume to AI internship keywords (1 hr)",
+        "Day 3: Submit application before 2026‑12‑30 (30 min)",
+        "If accepted: Allocate 10‑12 hrs/week to build MCP server prototype"
+      ]
+    },
+    {
+      "key": "d0b2aca95a20",
+      "title": "Microsoft — Research Intern - AI for Digital Fabrication: Models, Materials and Machines",
+      "company": "Microsoft",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557114605",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "Microsoft name, AI focus, strong resume boost",
+      "action_plan": [
+        "Update CV (1h)",
+        "Apply via portal (2h)",
+        "Prepare interview basics (3d)"
+      ]
+    },
+    {
+      "key": "4e3511daeaf6",
+      "title": "Campus Internship",
+      "company": "JoviQ Technologies Private Limited",
+      "url": "https://unstop.com/internships/campus-ambassador-internship-joviq-technologies-private-limited-1841562",
+      "source": "unstop",
+      "score": 8,
+      "deadline": "2026-12-17",
+      "tags": [
+        "internship",
+        "focus:internship"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "f1e9b3e0310d",
+      "title": "UI/UX Design Internship",
+      "company": "Celebcrush",
+      "url": "https://unstop.com/internships/uiux-design-internship-celebcrush-1842006",
+      "source": "unstop",
+      "score": 8,
+      "deadline": "2026-12-11",
+      "tags": [
+        "internship",
+        "focus:internship"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "6dc35e047c1c",
+      "title": "QA Testing Internship",
+      "company": "clinatrix",
+      "url": "https://unstop.com/internships/qa-testing-internship-clinatrix-1841970",
+      "source": "unstop",
+      "score": 8,
+      "deadline": "2026-12-16",
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "2947b437be61",
+      "title": "AI Trainer Internship",
+      "company": "Biforgence Private Limited",
+      "url": "https://unstop.com/internships/ai-trainer-internship-biforgence-private-limited-1842012",
+      "source": "unstop",
+      "score": 8,
+      "deadline": "2026-12-17",
+      "tags": [
+        "internship",
+        "focus:internship"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "e14fc6941d14",
+      "title": "Web Development Internship",
+      "company": "Codenprofit Technologies",
+      "url": "https://unstop.com/internships/web-development-internship-codenprofit-technologies-1840400",
+      "source": "unstop",
+      "score": 8,
+      "deadline": "2026-12-16",
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "bda0fa206288",
+      "title": "WSP — Web Developer Intern",
+      "company": "WSP",
+      "url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100625",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "ad2fc95f2958",
+      "title": "Intact Insurance Specialty Solutions — Software Developer Intern",
+      "company": "Intact Insurance Specialty Solutions",
+      "url": "https://recruiting.ultipro.com/ONE1004ONEB/JobBoard/72fdae0d-0544-4d81-ae26-562ccfcb8266/OpportunityDetail?opportunityId=bc026cd3-5093-4037-b912-3e21fda2728a",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "d84518905aff",
+      "title": "Sonatype — Software Engineer Intern",
+      "company": "Sonatype",
+      "url": "https://jobs.lever.co/sonatype/304ed253-5aa5-446d-b644-491cf80d28eb/apply",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "501689505b0d",
+      "title": "Rivian and Volkswagen Group Technologies — Software Engineer Intern - Connected Systems",
+      "company": "Rivian and Volkswagen Group Technologies",
+      "url": "https://jobs.ashbyhq.com/rivianvw.tech/220a440e-5298-4450-a00d-a4fb6391c1d6/application?embed=true",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "5bfdddaa89a6",
+      "title": "The Economics of LLM-Driven Program Search: What Model, Method, and Budget Achieve",
+      "company": "",
+      "url": "https://arxiv.org/abs/2612.04951v1",
+      "source": "arxiv",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "research",
+        "focus:off-topic"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "a91ebc5dca9f",
+      "title": "UI/UX Designer",
+      "company": "Decto Healthcare Technology private Limited",
+      "url": "https://unstop.com/internships/uiux-designer-decto-healthcare-technology-private-limited-1843827",
+      "source": "unstop",
+      "score": 8,
+      "deadline": "2026-12-11",
+      "tags": [
+        "internship",
+        "focus:internship"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "bff0e7c65a40",
+      "title": "Campus Ambassador",
+      "company": "Mark18",
+      "url": "https://unstop.com/internships/campus-ambassador-mark18-1844069",
+      "source": "unstop",
+      "score": 8,
+      "deadline": "2026-12-11",
+      "tags": [
+        "internship",
+        "focus:internship"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "19b011914ff0",
+      "title": "Student Ambassador Internship",
+      "company": "The North Axis",
+      "url": "https://unstop.com/internships/student-ambassador-internship-the-north-axis-1843092",
+      "source": "unstop",
+      "score": 8,
+      "deadline": "2026-12-18",
       "tags": [
         "internship",
         "focus:internship",
