@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T17:51:00Z",
+  "updated_at": "2026-12-11T01:50:54Z",
   "hunted_at": "2026-12-10T02:32:24Z",
   "items": [
     {
@@ -123,80 +123,24 @@
       "action_plan": []
     },
     {
-      "key": "80087ff5cbb6",
-      "title": "Campus Lead Internship",
-      "company": "rush crowd",
-      "url": "https://unstop.com/internships/campus-lead-internship-rush-crowd-1833050",
+      "key": "c3f7ee3d2d86",
+      "title": "IIT Bombay E-Summit’26 Workshop: Generative AI Unleashed | Google Cloud × E-Cell IIT Bombay",
+      "company": "Indian Institute of Technology (IIT), Bombay",
+      "url": "https://unstop.com/workshops-webinars/generative-ai-unleashed-workshop-iit-bombay-1794318",
       "source": "unstop",
       "score": 9,
-      "deadline": "2026-12-12",
+      "deadline": "2026-12-01",
       "tags": [
-        "internship",
-        "focus:internship"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "837d7fcbd961",
-      "title": "Campus Captain Internship",
-      "company": "Prepyard Technologies",
-      "url": "https://unstop.com/internships/campus-captain-internship-prepyard-technologies-1831746",
-      "source": "unstop",
-      "score": 9,
-      "deadline": "2026-12-12",
-      "tags": [
-        "internship",
-        "focus:internship"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "08d0792fa882",
-      "title": "Data Science Internship",
-      "company": "Sclaria",
-      "url": "https://unstop.com/internships/data-science-internship-sclaria-1831938",
-      "source": "unstop",
-      "score": 9,
-      "deadline": "2026-12-12",
-      "tags": [
-        "internship",
-        "focus:internship"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "a2a5bd948bf8",
-      "title": "Data Automation Internship",
-      "company": "Springer Capital",
-      "url": "https://unstop.com/internships/data-automation-internship-remote-springer-capital-1832411",
-      "source": "unstop",
-      "score": 9,
-      "deadline": "2026-12-12",
-      "tags": [
-        "internship",
-        "focus:internship"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "dc369add1f9d",
-      "title": "AtCoder Heuristic Contest 075 (atcoder.jp)",
-      "company": "",
-      "url": "https://atcoder.jp/contests/ahc075",
-      "source": "clist",
-      "score": 9,
-      "deadline": "2026-11-29",
-      "tags": [
-        "contest",
-        "competitive programming",
+        "workshop",
         "focus:off-topic"
       ],
-      "ai_summary": "",
-      "action_plan": []
+      "ai_summary": "Google Cloud generative AI workshop gives top‑tier credential and direct relevance",
+      "action_plan": [
+        "Register (5m)",
+        "Read Google Cloud GenAI docs (2h)",
+        "Attend workshop (2h)",
+        "Integrate learned prompts into personal project (1d)"
+      ]
     },
     {
       "key": "dd6e39aa72ea",
@@ -235,58 +179,6 @@
       "action_plan": []
     },
     {
-      "key": "3756f1a33a99",
-      "title": "RL Gym Hackathon (hackerrank.com)",
-      "company": "",
-      "url": "https://hackerrank.com/contests/rl-gym-dec-26",
-      "source": "clist",
-      "score": 9,
-      "deadline": "2026-12-05",
-      "tags": [
-        "contest",
-        "competitive programming",
-        "focus:off-topic"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "1a57c5f2944d",
-      "title": "AtCoder Beginner Contest 487 (atcoder.jp)",
-      "company": "",
-      "url": "https://atcoder.jp/contests/abc487",
-      "source": "clist",
-      "score": 9,
-      "deadline": "2026-12-05",
-      "tags": [
-        "contest",
-        "competitive programming",
-        "focus:off-topic"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "c3f7ee3d2d86",
-      "title": "IIT Bombay E-Summit’26 Workshop: Generative AI Unleashed | Google Cloud × E-Cell IIT Bombay",
-      "company": "Indian Institute of Technology (IIT), Bombay",
-      "url": "https://unstop.com/workshops-webinars/generative-ai-unleashed-workshop-iit-bombay-1794318",
-      "source": "unstop",
-      "score": 9,
-      "deadline": "2026-12-01",
-      "tags": [
-        "workshop",
-        "focus:off-topic"
-      ],
-      "ai_summary": "Google Cloud generative AI workshop gives top‑tier credential and direct relevance",
-      "action_plan": [
-        "Register (5m)",
-        "Read Google Cloud GenAI docs (2h)",
-        "Attend workshop (2h)",
-        "Integrate learned prompts into personal project (1d)"
-      ]
-    },
-    {
       "key": "0ae28ad7398d",
       "title": "Biweekly Contest 197 (leetcode.com)",
       "company": "",
@@ -323,6 +215,22 @@
       ]
     },
     {
+      "key": "3756f1a33a99",
+      "title": "RL Gym Hackathon (hackerrank.com)",
+      "company": "",
+      "url": "https://hackerrank.com/contests/rl-gym-dec-26",
+      "source": "clist",
+      "score": 9,
+      "deadline": "2026-12-05",
+      "tags": [
+        "contest",
+        "competitive programming",
+        "focus:off-topic"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
       "key": "78dc3f9a0643",
       "title": "Finance Internship",
       "company": "The Capital School",
@@ -347,6 +255,22 @@
       "deadline": null,
       "tags": [
         "research",
+        "focus:off-topic"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "1a57c5f2944d",
+      "title": "AtCoder Beginner Contest 487 (atcoder.jp)",
+      "company": "",
+      "url": "https://atcoder.jp/contests/abc487",
+      "source": "clist",
+      "score": 9,
+      "deadline": "2026-12-05",
+      "tags": [
+        "contest",
+        "competitive programming",
         "focus:off-topic"
       ],
       "ai_summary": "",
@@ -531,23 +455,23 @@
       ]
     },
     {
-      "key": "ed59af5f9e3f",
-      "title": "TWS AgentForge Build Day: Hands-On Agentic AI Workshop",
-      "company": "Delhi institute of technology and management",
-      "url": "https://unstop.com/workshops-webinars/agentforge-build-day-hands-on-agentic-ai-workshop-delhi-institute-of-technology-and-management-1821383",
-      "source": "unstop",
-      "score": 8,
-      "deadline": "2026-12-04",
+      "key": "1ee2be0c17b7",
+      "title": "Amazon — Applied Scientist Intern",
+      "company": "Amazon",
+      "url": "https://amazon.jobs/en/jobs/10597127/2027-applied-scientist-intern-phd-student-science-recruiting",
+      "source": "internships",
+      "score": 9,
+      "deadline": null,
       "tags": [
-        "workshop",
-        "focus:off-topic"
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
       ],
-      "ai_summary": "Agentic AI workshop, hands‑on building with Claude & AWS, strong resume signal.",
+      "ai_summary": "Top AI research role at Amazon, strong resume boost",
       "action_plan": [
-        "Reserve spot (quick sign‑up)",
-        "Set up AWS sandbox (1h)",
-        "Implement ReAct loop demo (3h)",
-        "Document and push code to GitHub"
+        "Polish ML project portfolio 3h",
+        "Write tailored cover letter 1h",
+        "Submit application 30m"
       ]
     },
     {
@@ -647,6 +571,26 @@
         "Draft tailored cover letter (2h)",
         "Apply (15m)",
         "Deep dive into Meta AI papers (1w)"
+      ]
+    },
+    {
+      "key": "ed59af5f9e3f",
+      "title": "TWS AgentForge Build Day: Hands-On Agentic AI Workshop",
+      "company": "Delhi institute of technology and management",
+      "url": "https://unstop.com/workshops-webinars/agentforge-build-day-hands-on-agentic-ai-workshop-delhi-institute-of-technology-and-management-1821383",
+      "source": "unstop",
+      "score": 8,
+      "deadline": "2026-12-04",
+      "tags": [
+        "workshop",
+        "focus:off-topic"
+      ],
+      "ai_summary": "Agentic AI workshop, hands‑on building with Claude & AWS, strong resume signal.",
+      "action_plan": [
+        "Reserve spot (quick sign‑up)",
+        "Set up AWS sandbox (1h)",
+        "Implement ReAct loop demo (3h)",
+        "Document and push code to GitHub"
       ]
     },
     {
@@ -1688,6 +1632,77 @@
       ],
       "ai_summary": "",
       "action_plan": []
+    },
+    {
+      "key": "19b011914ff0",
+      "title": "Student Ambassador Internship",
+      "company": "The North Axis",
+      "url": "https://unstop.com/internships/student-ambassador-internship-the-north-axis-1843092",
+      "source": "unstop",
+      "score": 8,
+      "deadline": "2026-12-18",
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "e81a03ed238d",
+      "title": "Data Engineer Internship",
+      "company": "FlatUIUX",
+      "url": "https://unstop.com/internships/data-engineer-internship-flatuiux-1843162",
+      "source": "unstop",
+      "score": 8,
+      "deadline": "2027-01-02",
+      "tags": [
+        "internship",
+        "focus:internship"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "563f3113a23f",
+      "title": "AI Engineer Internship",
+      "company": "Fortune Analytics",
+      "url": "https://unstop.com/internships/ai-engineer-internship-fortune-analytics-1844073",
+      "source": "unstop",
+      "score": 8,
+      "deadline": "2026-12-18",
+      "tags": [
+        "internship",
+        "focus:internship"
+      ],
+      "ai_summary": "Direct AI build experience aligns with his AI‑engineer goal and portfolio.",
+      "action_plan": [
+        "Week1: Update resume with TaskFlow/Nova, draft cover letter (2 hrs).",
+        "Week2: Submit application before 2026‑12‑18 (1 hr).",
+        "If selected, allocate 10 hrs/week to project tasks, deliver a demo by week4."
+      ]
+    },
+    {
+      "key": "deb218daa0dd",
+      "title": "AI Product Internship",
+      "company": "Oxyzen",
+      "url": "https://unstop.com/internships/ai-product-internship-oxyzen-1844802",
+      "source": "unstop",
+      "score": 8,
+      "deadline": "2026-12-19",
+      "tags": [
+        "internship",
+        "focus:internship"
+      ],
+      "ai_summary": "Remote AI product eval aligns with his AI focus and builds resume quickly.",
+      "action_plan": [
+        "Day 1: Register on unstop and save the posting.",
+        "Day 2-3: Draft a concise CV highlighting TaskFlow, Nova, and AI coursework.",
+        "Day 4: Write a 200‑word cover letter linking his AI agent interest to product evaluation.",
+        "Day 5: Submit application before deadline.",
+        "Week 2: Prepare a short demo of past AI evaluation work to share if asked."
+      ]
     }
   ]
 }

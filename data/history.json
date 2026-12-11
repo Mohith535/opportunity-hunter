@@ -229873,6 +229873,120 @@
           "key": "a32d08761fde"
         }
       ]
+    },
+    {
+      "date": "2026-12-11",
+      "items": [
+        {
+          "title": "Amazon — Applied Scientist Intern",
+          "url": "https://amazon.jobs/en/jobs/10597127/2027-applied-scientist-intern-phd-student-science-recruiting",
+          "source": "internships",
+          "description": "internship | Amazon | Seattle, WA | Summer 2027 | Other",
+          "deadline": null,
+          "tags": [
+            "internship",
+            "focus:internship",
+            "eligibility:verify"
+          ],
+          "native_id": "df226923-4497-4c73-a072-c750cebc6585",
+          "score": 8,
+          "ai_score": 9,
+          "ai_summary": "Top AI research role at Amazon, strong resume boost",
+          "action_plan": [
+            "Polish ML project portfolio 3h",
+            "Write tailored cover letter 1h",
+            "Submit application 30m"
+          ],
+          "dimensions": {
+            "career": 9,
+            "interest": 9,
+            "prestige": 9,
+            "deadline": 6,
+            "skill": 9,
+            "time": 6,
+            "regret": true,
+            "eligible": "yes"
+          },
+          "pitch": "🏢 Amazon\n📍 Seattle, Wa",
+          "facts": {
+            "company": "Amazon",
+            "location": "Seattle, WA"
+          },
+          "key": "1ee2be0c17b7"
+        },
+        {
+          "title": "Hyundai Motor Company — ADAS Perception & Machine Learning Engineering Intern",
+          "url": "https://careers-americas.hyundai.com/hatci/job/Superior-Charter-Township-ADAS-Perception-&-ML-Engineering-Intern-(Internship-Summer-2027)-MI-48198/1457639300/?ats=successfactors",
+          "source": "internships",
+          "description": "internship | Hyundai Motor Company | Superior Township, MI | Summer 2027 | Other",
+          "deadline": null,
+          "tags": [
+            "internship",
+            "focus:internship",
+            "eligibility:verify"
+          ],
+          "native_id": "6311b3fa-f1d8-4ee8-8307-afdc66368ab6",
+          "score": 8,
+          "ai_score": 7,
+          "ai_summary": "ML perception fits goals, moderate brand",
+          "action_plan": [
+            "Research ADAS basics 2h",
+            "Update CV with ML projects 1h",
+            "Apply 30m"
+          ],
+          "dimensions": {
+            "career": 8,
+            "interest": 8,
+            "prestige": 5,
+            "deadline": 2,
+            "skill": 7,
+            "time": 6,
+            "eligible": "yes"
+          },
+          "pitch": "📍 Superior Township, Mi",
+          "facts": {
+            "company": "Hyundai Motor Company",
+            "location": "Superior Township, MI"
+          },
+          "key": "875dc5a53f88"
+        },
+        {
+          "title": "Synopsys — Hardware-Assisted Verification & Agentic AI Intern",
+          "url": "https://synopsys.avature.net/careers/JobDetail/20029",
+          "source": "internships",
+          "description": "internship | Synopsys | Sunnyvale, CA | Summer 2027 | Other",
+          "deadline": null,
+          "tags": [
+            "internship",
+            "focus:internship",
+            "eligibility:verify"
+          ],
+          "native_id": "761099e3-9882-48d2-b4d6-1346c2eacd27",
+          "score": 8,
+          "ai_score": 7,
+          "ai_summary": "Agentic AI focus matches interests, decent brand",
+          "action_plan": [
+            "Gather AI agent demos 2h",
+            "Update resume 1h",
+            "Apply 30m"
+          ],
+          "dimensions": {
+            "career": 7,
+            "interest": 9,
+            "prestige": 5,
+            "deadline": 2,
+            "skill": 7,
+            "time": 6,
+            "eligible": "yes"
+          },
+          "pitch": "📍 Sunnyvale, Ca",
+          "facts": {
+            "company": "Synopsys",
+            "location": "Sunnyvale, CA"
+          },
+          "key": "22d8e4ddee46"
+        }
+      ]
     }
   ]
 }
