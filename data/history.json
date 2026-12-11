@@ -231955,6 +231955,54 @@
           "key": "6e26e8cd77ba"
         }
       ]
+    },
+    {
+      "date": "2026-12-11",
+      "items": [
+        {
+          "title": "Agentic AI Internship",
+          "url": "https://unstop.com/internships/agentic-ai-internship-eightplabs-1855819",
+          "source": "unstop",
+          "description": "internship | online | Pay: Rs 4,000-10,000/month | Location: Pune | Remote/WFH | Eligibility: open to: students, fresher; courses: allEngineering, btech, mtech, integrated, engOthers, bca (+5 more) | Team size: 1-1 | By eightplabs | About eightplabs eightplabs is a startup incubator: we build and launch our own products and the startups we incubate. As an intern you work on our own products, not on placements with other companies. You will help build agentic AI: software agents that plan, use tools, call APIs and finish multi-step tasks. Internship details: Duration: 3 months, part time, fully remote (India) Stipend: ₹4,000 to ₹10,000 per month, based on your work Certificate of completion and a letter of recommendation for good work What you will do? Learn to build AI agents with Python, LLM APIs (Claude, OpenAI, Gemini) and frameworks such as LangGraph Write the tools and API connectors that agents call, and test them",
+          "deadline": "2026-12-25",
+          "tags": [
+            "internship",
+            "focus:internship"
+          ],
+          "native_id": "1855819",
+          "score": 8,
+          "ai_score": 8,
+          "ai_summary": "Builds AI agents, matches his core interests and adds portfolio value",
+          "action_plan": [
+            "Week1: Review eightplabs internship brief and set up repo",
+            "Week2: Draft application email and attach TaskFlow demo",
+            "Week3: Prepare short video on agentic AI concepts",
+            "Week4: Submit application and follow up"
+          ],
+          "dimensions": {
+            "career": 8,
+            "interest": 9,
+            "prestige": 5,
+            "deadline": 7,
+            "skill": 8,
+            "time": 6,
+            "eligible": "yes"
+          },
+          "pitch": "💰 ₹10,000/month\n🏠 remote",
+          "facts": {
+            "pay_min": 4000,
+            "pay_max": 10000,
+            "remote": true,
+            "cities": [
+              "Pune"
+            ],
+            "company": "eightplabs",
+            "category": "internships",
+            "region": "online"
+          },
+          "key": "88987830c290"
+        }
+      ]
     }
   ]
 }
