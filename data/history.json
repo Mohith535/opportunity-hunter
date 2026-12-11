@@ -232090,6 +232090,159 @@
           "key": "9f7dd23a8438"
         }
       ]
+    },
+    {
+      "date": "2026-12-11",
+      "items": [
+        {
+          "title": "Amazon — Software Development Engineer Apprentice",
+          "url": "https://amazon.jobs/en/jobs/10626784/software-development-engineer-apprentice-42-month-fixed-term-contract",
+          "source": "internships",
+          "description": "internship | Amazon | Cambridge, UK | Fall 2027 | Other",
+          "deadline": null,
+          "tags": [
+            "internship",
+            "focus:internship",
+            "eligibility:verify"
+          ],
+          "native_id": "10d82d8f-52e5-48cf-badc-54a1059405ce",
+          "score": 8,
+          "ai_score": 7,
+          "ai_summary": "Top tech name, builds software, boosts resume for Google/Microsoft path",
+          "action_plan": [
+            "Update resume with TaskFlow, 1h",
+            "Apply via Amazon portal, 30m",
+            "Prepare SDE interview basics, 2d"
+          ],
+          "dimensions": {
+            "career": 8,
+            "interest": 7,
+            "prestige": 9,
+            "deadline": 3,
+            "skill": 8,
+            "time": 6,
+            "regret": true,
+            "eligible": "yes"
+          },
+          "pitch": "🏢 Amazon\n📍 Cambridge, Uk",
+          "facts": {
+            "company": "Amazon",
+            "location": "Cambridge, UK"
+          },
+          "key": "fea7e3379d83"
+        },
+        {
+          "title": "Amazon — Software Development Engineer Intern",
+          "url": "https://amazon.jobs/en/jobs/10626930/2027-software-dev-engineer-intern-edinburgh",
+          "source": "internships",
+          "description": "internship | Amazon | Edinburgh, UK | Winter 2027, Spring 2027, Summer 2027, Fall 2027 | Other",
+          "deadline": null,
+          "tags": [
+            "internship",
+            "focus:internship",
+            "eligibility:verify"
+          ],
+          "native_id": "f4e4dde0-3bcd-459d-af05-55e17d869e79",
+          "score": 8,
+          "ai_score": 7,
+          "ai_summary": "Same as above, multiple start windows increase chance",
+          "action_plan": [
+            "Tailor cover letter for UK office, 1h",
+            "Submit application, 30m",
+            "Practice coding problems, 3d"
+          ],
+          "dimensions": {
+            "career": 8,
+            "interest": 7,
+            "prestige": 9,
+            "deadline": 3,
+            "skill": 8,
+            "time": 6,
+            "regret": true,
+            "eligible": "yes"
+          },
+          "pitch": "🏢 Amazon\n📍 Edinburgh, Uk",
+          "facts": {
+            "company": "Amazon",
+            "location": "Edinburgh, UK"
+          },
+          "key": "998d2bb90072"
+        },
+        {
+          "title": "Huawei — Engineer Intern - ML Infrastructure",
+          "url": "https://huaweicanada.recruitee.com/o/intern-engineer-ml-infrastructure",
+          "source": "internships",
+          "description": "internship | Huawei | Waterloo, ON, Canada | N/A | Other",
+          "deadline": null,
+          "tags": [
+            "internship",
+            "focus:internship",
+            "eligibility:verify"
+          ],
+          "native_id": "aa64db80-cd77-47fd-aab6-aaa9e2c1f5f6",
+          "score": 8,
+          "ai_score": 7,
+          "ai_summary": "ML infra at Huawei aligns with AI engineering interest, good signal",
+          "action_plan": [
+            "Gather ML infra projects, 1h",
+            "Submit application, 30m",
+            "Read Huawei ML papers, 2d"
+          ],
+          "dimensions": {
+            "career": 7,
+            "interest": 8,
+            "prestige": 7,
+            "deadline": 3,
+            "skill": 7,
+            "time": 5,
+            "regret": true,
+            "eligible": "yes"
+          },
+          "pitch": "📍 Waterloo, On, Canada",
+          "facts": {
+            "company": "Huawei",
+            "location": "Waterloo, ON, Canada"
+          },
+          "key": "46829d389e48"
+        },
+        {
+          "title": "Huawei — Engineer Intern - AI Evaluation",
+          "url": "https://huaweicanada.recruitee.com/o/intern-engineer-ai-evaluation",
+          "source": "internships",
+          "description": "internship | Huawei | Waterloo, ON, Canada | N/A | Other",
+          "deadline": null,
+          "tags": [
+            "internship",
+            "focus:internship",
+            "eligibility:verify"
+          ],
+          "native_id": "1d6c6f42-c605-4538-a877-4cbbea0649fb",
+          "score": 8,
+          "ai_score": 7,
+          "ai_summary": "AI evaluation role directly matches AI agent focus, strong relevance",
+          "action_plan": [
+            "Prepare evaluation metrics examples, 1h",
+            "Apply, 30m",
+            "Study recent AI eval research, 2d"
+          ],
+          "dimensions": {
+            "career": 7,
+            "interest": 9,
+            "prestige": 7,
+            "deadline": 3,
+            "skill": 7,
+            "time": 5,
+            "regret": true,
+            "eligible": "yes"
+          },
+          "pitch": "📍 Waterloo, On, Canada",
+          "facts": {
+            "company": "Huawei",
+            "location": "Waterloo, ON, Canada"
+          },
+          "key": "48b9136b5d55"
+        }
+      ]
     }
   ]
 }
