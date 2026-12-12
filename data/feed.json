@@ -1,67 +1,7 @@
 {
-  "updated_at": "2026-12-11T16:50:56Z",
+  "updated_at": "2026-12-12T01:51:01Z",
   "hunted_at": "2026-12-11T02:32:14Z",
   "items": [
-    {
-      "key": "6996a9a2e0d4",
-      "title": "Operation Blackout",
-      "company": "R.V. College of Engineering (RVCE), Bangalore",
-      "url": "https://unstop.com/hackathons/operation-blackout-react-2026-rv-college-of-engineering-rvce-bangalore-1818820",
-      "source": "unstop",
-      "score": 10,
-      "deadline": "2026-12-02",
-      "tags": [
-        "hackathon",
-        "focus:off-topic"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "5b183a2ae281",
-      "title": "CircuitX",
-      "company": "BMS Institute of Technology and Management (BMSITM), Bangalore",
-      "url": "https://unstop.com/hackathons/circuitx-bms-institute-of-technology-and-management-bmsitm-bangalore-1811526",
-      "source": "unstop",
-      "score": 10,
-      "deadline": "2026-11-30",
-      "tags": [
-        "hackathon",
-        "focus:off-topic"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "b550bf4b81c5",
-      "title": "Code Fort 2027",
-      "company": "Chandigarh University (CU), Ajitgarh, Punjab",
-      "url": "https://unstop.com/hackathons/code-fort-2027-chandigarh-university-cu-ajitgarh-punjab-1817736",
-      "source": "unstop",
-      "score": 10,
-      "deadline": "2026-11-30",
-      "tags": [
-        "hackathon",
-        "focus:off-topic"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "6282135c6769",
-      "title": "CODERED'26",
-      "company": "BMS Insitute of Technology and Management",
-      "url": "https://unstop.com/hackathons/codered26-bms-insitute-of-technology-and-management-1810268",
-      "source": "unstop",
-      "score": 10,
-      "deadline": "2026-11-30",
-      "tags": [
-        "hackathon",
-        "focus:off-topic"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
     {
       "key": "72fd30a99f5c",
       "title": "Campus Ambassador",
@@ -118,78 +58,6 @@
       "tags": [
         "internship",
         "focus:internship"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "c3f7ee3d2d86",
-      "title": "IIT Bombay E-Summit’26 Workshop: Generative AI Unleashed | Google Cloud × E-Cell IIT Bombay",
-      "company": "Indian Institute of Technology (IIT), Bombay",
-      "url": "https://unstop.com/workshops-webinars/generative-ai-unleashed-workshop-iit-bombay-1794318",
-      "source": "unstop",
-      "score": 9,
-      "deadline": "2026-12-01",
-      "tags": [
-        "workshop",
-        "focus:off-topic"
-      ],
-      "ai_summary": "Google Cloud generative AI workshop gives top‑tier credential and direct relevance",
-      "action_plan": [
-        "Register (5m)",
-        "Read Google Cloud GenAI docs (2h)",
-        "Attend workshop (2h)",
-        "Integrate learned prompts into personal project (1d)"
-      ]
-    },
-    {
-      "key": "dd6e39aa72ea",
-      "title": "Chevening Scholarships",
-      "company": "",
-      "url": "https://www.chevening.org/",
-      "source": "programs",
-      "score": 9,
-      "deadline": "2026-11-30",
-      "tags": [
-        "scholarship",
-        "government",
-        "funded",
-        "uk",
-        "masters",
-        "in-season",
-        "focus:off-topic"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "4c8d3a573961",
-      "title": "Monday Munch - DSA Challenge 030 (Rated) (codechef.com)",
-      "company": "",
-      "url": "https://www.codechef.comDSAMONDAY031",
-      "source": "clist",
-      "score": 9,
-      "deadline": "2026-11-30",
-      "tags": [
-        "contest",
-        "competitive programming",
-        "focus:off-topic"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "0ae28ad7398d",
-      "title": "Biweekly Contest 197 (leetcode.com)",
-      "company": "",
-      "url": "https://leetcode.com/contest/biweekly-contest-197",
-      "source": "clist",
-      "score": 9,
-      "deadline": "2026-12-05",
-      "tags": [
-        "contest",
-        "competitive programming",
-        "focus:off-topic"
       ],
       "ai_summary": "",
       "action_plan": []
@@ -265,6 +133,22 @@
       "title": "AtCoder Beginner Contest 487 (atcoder.jp)",
       "company": "",
       "url": "https://atcoder.jp/contests/abc487",
+      "source": "clist",
+      "score": 9,
+      "deadline": "2026-12-05",
+      "tags": [
+        "contest",
+        "competitive programming",
+        "focus:off-topic"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "0ae28ad7398d",
+      "title": "Biweekly Contest 197 (leetcode.com)",
+      "company": "",
+      "url": "https://leetcode.com/contest/biweekly-contest-197",
       "source": "clist",
       "score": 9,
       "deadline": "2026-12-05",
@@ -475,63 +359,6 @@
       ]
     },
     {
-      "key": "9260de0fe415",
-      "title": "Infriqa Design. Build. Operate. Challenge",
-      "company": "Infriqa",
-      "url": "https://unstop.com/hackathons/infriqa-design-build-operate-challenge-infriqa-1829467",
-      "source": "unstop",
-      "score": 8,
-      "deadline": "2026-12-05",
-      "tags": [
-        "hackathon",
-        "focus:off-topic"
-      ],
-      "ai_summary": "End‑to‑end AI app challenge aligns perfectly with building, portfolio, and elite signal.",
-      "action_plan": [
-        "Register and pick solo or small team (1 day)",
-        "Design architecture using agentic cloud (2 days)",
-        "Implement, deploy, and operate prototype (3 weeks)"
-      ]
-    },
-    {
-      "key": "05d59bef6b73",
-      "title": "IIT Bombay E-Summit’26 Workshop: From Idea to Scale - Building the AI-Native Startup on Cloud Workshop | Microsoft × E-Cell IIT Bombay",
-      "company": "Indian Institute of Technology (IIT), Bombay",
-      "url": "https://unstop.com/workshops-webinars/from-idea-to-scale-building-the-ai-native-startup-on-cloud-workshop-iit-bombay-1808438",
-      "source": "unstop",
-      "score": 8,
-      "deadline": "2026-12-01",
-      "tags": [
-        "workshop",
-        "focus:off-topic"
-      ],
-      "ai_summary": "Microsoft‑run AI‑native startup workshop at IIT Bombay gives elite signal and direct cloud builder experience.",
-      "action_plan": [
-        "Register now; attend 2‑hr session; follow up with a 3‑day prototype on Azure."
-      ]
-    },
-    {
-      "key": "713d267965b6",
-      "title": "Micron Technology — Product Development AI Intern",
-      "company": "Micron Technology",
-      "url": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---Product-Development-AI_JR116871",
-      "source": "internships",
-      "score": 8,
-      "deadline": null,
-      "tags": [
-        "internship",
-        "focus:internship",
-        "eligibility:verify"
-      ],
-      "ai_summary": "Top AI intern at a major chip firm boosts resume and AI engineering skills.",
-      "action_plan": [
-        "Week 1: Update resume with AI projects, tailor cover letter.",
-        "Week 2: Submit application via Micron portal.",
-        "Week 3: Prepare for technical interview (ML, Python).",
-        "Week 4: Follow up and schedule interview."
-      ]
-    },
-    {
       "key": "4598cf79196b",
       "title": "Meta — Research Scientist Intern - Optical Metrology",
       "company": "Meta",
@@ -591,6 +418,23 @@
         "Set up AWS sandbox (1h)",
         "Implement ReAct loop demo (3h)",
         "Document and push code to GitHub"
+      ]
+    },
+    {
+      "key": "05d59bef6b73",
+      "title": "IIT Bombay E-Summit’26 Workshop: From Idea to Scale - Building the AI-Native Startup on Cloud Workshop | Microsoft × E-Cell IIT Bombay",
+      "company": "Indian Institute of Technology (IIT), Bombay",
+      "url": "https://unstop.com/workshops-webinars/from-idea-to-scale-building-the-ai-native-startup-on-cloud-workshop-iit-bombay-1808438",
+      "source": "unstop",
+      "score": 8,
+      "deadline": "2026-12-01",
+      "tags": [
+        "workshop",
+        "focus:off-topic"
+      ],
+      "ai_summary": "Microsoft‑run AI‑native startup workshop at IIT Bombay gives elite signal and direct cloud builder experience.",
+      "action_plan": [
+        "Register now; attend 2‑hr session; follow up with a 3‑day prototype on Azure."
       ]
     },
     {
@@ -1007,6 +851,25 @@
         "Read TikTok AI papers (2d)",
         "Prepare research‑oriented CV (1d)",
         "Apply before internal deadline (1d)"
+      ]
+    },
+    {
+      "key": "9260de0fe415",
+      "title": "Infriqa Design. Build. Operate. Challenge",
+      "company": "Infriqa",
+      "url": "https://unstop.com/hackathons/infriqa-design-build-operate-challenge-infriqa-1829467",
+      "source": "unstop",
+      "score": 8,
+      "deadline": "2026-12-05",
+      "tags": [
+        "hackathon",
+        "focus:off-topic"
+      ],
+      "ai_summary": "End‑to‑end AI app challenge aligns perfectly with building, portfolio, and elite signal.",
+      "action_plan": [
+        "Register and pick solo or small team (1 day)",
+        "Design architecture using agentic cloud (2 days)",
+        "Implement, deploy, and operate prototype (3 weeks)"
       ]
     },
     {
@@ -1703,6 +1566,159 @@
         "Day 5: Submit application before deadline.",
         "Week 2: Prepare a short demo of past AI evaluation work to share if asked."
       ]
+    },
+    {
+      "key": "08141397eeff",
+      "title": "Apple — Applied ML Intern - Applied Machine Learning - Developer Publications Intelligence",
+      "company": "Apple",
+      "url": "https://jobs.apple.com/en-us/details/200698078",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "Top-tier AI internship aligns with his builder goal and resume boost",
+      "action_plan": [
+        "1. Update CV with AI projects (2 hrs)",
+        "2. Draft cover letter highlighting TaskFlow/Nova (3 hrs)",
+        "3. Submit application via Apple portal (1 hr)",
+        "4. Prepare for interview: review Apple ML papers (5 days)",
+        "5. Follow up with recruiter (1 wk)"
+      ]
+    },
+    {
+      "key": "0dd85edc4935",
+      "title": "Microsoft — Software Engineer Intern - CoreAI",
+      "company": "Microsoft",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557114913",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "Microsoft CoreAI aligns with his AI builder goals and adds elite brand.",
+      "action_plan": [
+        "Week1: Update resume with TaskFlow, Nova; highlight AI projects.",
+        "Week2: Draft cover letter linking his work to CoreAI research.",
+        "Week3: Submit application via Microsoft portal."
+      ]
+    },
+    {
+      "key": "5283fcce259d",
+      "title": "Synopsys — R&D Intern - AI-Driven FPGA",
+      "company": "Synopsys",
+      "url": "https://synopsys.avature.net/careers/JobDetail/20005",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "AI‑driven FPGA at Synopsys aligns with ML hardware, high‑impact resume. · ⚠ verify eligibility: US work authorization may be required",
+      "action_plan": [
+        "Check visa eligibility (1h)",
+        "Contact recruiter for clarification (1h)",
+        "Prepare ML project showcase (3h)"
+      ]
+    },
+    {
+      "key": "9d70990945b5",
+      "title": "Milliman — AI Product Engineer Intern - CMH Health",
+      "company": "Milliman",
+      "url": "https://recruiting2.ultipro.com/MIL1017/JobBoard/f54234e9-dfde-b183-fd20-4fbdb19cba7a/OpportunityDetail?opportunityId=dc55a112-5c5a-45ca-aad6-945833ab4143",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "AI product role at health firm offers real‑world AI impact and resume boost.",
+      "action_plan": [
+        "Research Milliman AI products (1h)",
+        "Prepare health‑AI case study (3h)",
+        "Apply (1h)"
+      ]
+    },
+    {
+      "key": "fe13ce44daac",
+      "title": "Talk Is Not Coordination: Testing LLM-Collusion Detectors Against a Causal Control",
+      "company": "",
+      "url": "https://arxiv.org/abs/2612.08633v1",
+      "source": "arxiv",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "research",
+        "focus:off-topic"
+      ],
+      "ai_summary": "Cutting‑edge LLM research paper, strong AI relevance, high prestige if published.",
+      "action_plan": [
+        "Week1: Read full arXiv paper",
+        "Week2: Replicate experiment on small scale",
+        "Week3: Write short proposal to authors",
+        "Week4: Submit collaboration request"
+      ]
+    },
+    {
+      "key": "a6dad3e83320",
+      "title": "AI Engineering & Production Internship",
+      "company": "ParivartanX",
+      "url": "https://unstop.com/internships/ai-engineering-production-internship-parivartanx-1848708",
+      "source": "unstop",
+      "score": 8,
+      "deadline": "2026-12-21",
+      "tags": [
+        "internship",
+        "focus:internship"
+      ],
+      "ai_summary": "Direct AI engineering work, builds portfolio, near‑deadline, strong signal",
+      "action_plan": [
+        "Read internship brief (1h)",
+        "Prepare Python/LLM demo (2d)",
+        "Submit application (30m)"
+      ]
+    },
+    {
+      "key": "a245182efbf2",
+      "title": "Nebo — Full Stack Engineer Intern",
+      "company": "Nebo",
+      "url": "https://neboagency.applytojob.com/apply/LjpaOqetOU/Full-Stack-Engineering-Intern",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "25d58799acb4",
+      "title": "XPENG Motors — Research Scientist Intern - Multiple Teams",
+      "company": "XPENG Motors",
+      "url": "https://job-boards.greenhouse.io/xpengmotors/jobs/8975276002",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "",
+      "action_plan": []
     }
   ]
 }
