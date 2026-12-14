@@ -238061,6 +238061,85 @@
           "key": "fdad52db8ade"
         }
       ]
+    },
+    {
+      "date": "2026-12-14",
+      "items": [
+        {
+          "title": "Royal Bank of Canada — Machine Learning Software Engineer Co-op - Machine Learning Software Engineer",
+          "url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-RBC-Borealis---Machine-Learning-Software-Engineer--4-8-Months_R-0000194837-1",
+          "source": "internships",
+          "description": "internship | Royal Bank of Canada | Toronto, ON, Canada, Vancouver, BC, Canada | Summer 2027 | Other",
+          "deadline": null,
+          "tags": [
+            "internship",
+            "focus:internship",
+            "eligibility:verify"
+          ],
+          "native_id": "83f0cf09-1cb3-4f30-aa6f-d64cd4e6b636",
+          "score": 8,
+          "ai_score": 7,
+          "ai_summary": "ML engineer role at RBC, aligns with AI goals, good prestige · ⚠ verify eligibility: Canadian co‑op may need work permit",
+          "action_plan": [
+            "Confirm eligibility (30m)",
+            "Build ML project showcase (2d)",
+            "Apply (1h)"
+          ],
+          "dimensions": {
+            "career": 7,
+            "interest": 7,
+            "prestige": 7,
+            "deadline": 4,
+            "skill": 7,
+            "time": 5,
+            "eligible": "unclear",
+            "elig_note": "Canadian co‑op may need work permit"
+          },
+          "pitch": "📍 Toronto, On, Canada; Vancouver, Bc, Canada",
+          "facts": {
+            "company": "Royal Bank of Canada",
+            "location": "Toronto, ON, Canada; Vancouver, BC, Canada"
+          },
+          "key": "7efd3122f1a3"
+        },
+        {
+          "title": "Rockwell Automation — Robotics Research Co-op - Physical AI",
+          "url": "https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Waterloo-Ontario-Canada/Co-op--Robotics-Research---Physical-AI--Summer-2027-_R26-9110",
+          "source": "internships",
+          "description": "internship | Rockwell Automation | Waterloo, ON, Canada | Summer 2027 | Other",
+          "deadline": null,
+          "tags": [
+            "internship",
+            "focus:internship",
+            "eligibility:verify"
+          ],
+          "native_id": "f561e207-adf4-4bdd-9e17-d79ae42e8b7d",
+          "score": 8,
+          "ai_score": 8,
+          "ai_summary": "Robotics/Physical AI research at Rockwell, strong AI relevance, elite signal",
+          "action_plan": [
+            "Read recent Rockwell AI papers (2h)",
+            "Contact professor for referral (1h)",
+            "Submit tailored application (1h)"
+          ],
+          "dimensions": {
+            "career": 8,
+            "interest": 9,
+            "prestige": 8,
+            "deadline": 3,
+            "skill": 8,
+            "time": 6,
+            "regret": true,
+            "eligible": "yes"
+          },
+          "pitch": "📍 Waterloo, On, Canada",
+          "facts": {
+            "company": "Rockwell Automation",
+            "location": "Waterloo, ON, Canada"
+          },
+          "key": "880ed68d1d4d"
+        }
+      ]
     }
   ]
 }
