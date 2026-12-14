@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-13T02:32:14Z",
-  "hunted_at": "2026-12-13T02:32:14Z",
+  "updated_at": "2026-12-14T02:32:29Z",
+  "hunted_at": "2026-12-14T02:32:29Z",
   "items": [
     {
       "key": "72fd30a99f5c",
@@ -63,42 +63,6 @@
       "action_plan": []
     },
     {
-      "key": "03308a315af1",
-      "title": "Meta — Research Scientist Intern - Applied Perception Science",
-      "company": "Meta",
-      "url": "https://www.metacareers.com/jobs/1416472113892601",
-      "source": "internships",
-      "score": 9,
-      "deadline": null,
-      "tags": [
-        "internship",
-        "focus:internship",
-        "eligibility:verify"
-      ],
-      "ai_summary": "Meta research intern offers top‑tier AI research exposure.",
-      "action_plan": [
-        "Read Meta perception papers (2h)",
-        "Prepare research summary (3h)",
-        "Submit application (1h)"
-      ]
-    },
-    {
-      "key": "3756f1a33a99",
-      "title": "RL Gym Hackathon (hackerrank.com)",
-      "company": "",
-      "url": "https://hackerrank.com/contests/rl-gym-dec-26",
-      "source": "clist",
-      "score": 9,
-      "deadline": "2026-12-05",
-      "tags": [
-        "contest",
-        "competitive programming",
-        "focus:off-topic"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
       "key": "78dc3f9a0643",
       "title": "Finance Internship",
       "company": "The Capital School",
@@ -123,6 +87,22 @@
       "deadline": null,
       "tags": [
         "research",
+        "focus:off-topic"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "3756f1a33a99",
+      "title": "RL Gym Hackathon (hackerrank.com)",
+      "company": "",
+      "url": "https://hackerrank.com/contests/rl-gym-dec-26",
+      "source": "clist",
+      "score": 9,
+      "deadline": "2026-12-05",
+      "tags": [
+        "contest",
+        "competitive programming",
         "focus:off-topic"
       ],
       "ai_summary": "",
@@ -359,46 +339,6 @@
       ]
     },
     {
-      "key": "c12edfa0eeca",
-      "title": "Apple — Machine Learning Research Intern - Science of Training",
-      "company": "Apple",
-      "url": "https://jobs.apple.com/en-us/details/200697050",
-      "source": "internships",
-      "score": 8,
-      "deadline": null,
-      "tags": [
-        "internship",
-        "focus:internship",
-        "eligibility:verify"
-      ],
-      "ai_summary": "Apple ML research intern aligns with AI goals, elite signal.",
-      "action_plan": [
-        "Gather recent ML papers (2h)",
-        "Craft research‑focused SOP (3h)",
-        "Submit before deadline (1h)"
-      ]
-    },
-    {
-      "key": "de942aae0594",
-      "title": "Netflix — Machine Learning/Artificial Intelligence Scientist Intern",
-      "company": "Netflix",
-      "url": "https://explore.jobs.netflix.net/careers/job/790319819645",
-      "source": "internships",
-      "score": 8,
-      "deadline": null,
-      "tags": [
-        "internship",
-        "focus:internship",
-        "eligibility:verify"
-      ],
-      "ai_summary": "Netflix AI scientist intern is high‑impact, strong resume signal.",
-      "action_plan": [
-        "Study Netflix recommendation research (2h)",
-        "Create project showcase (3h)",
-        "Submit app (1h)"
-      ]
-    },
-    {
       "key": "ed59af5f9e3f",
       "title": "TWS AgentForge Build Day: Hands-On Agentic AI Workshop",
       "company": "Delhi institute of technology and management",
@@ -416,172 +356,6 @@
         "Set up AWS sandbox (1h)",
         "Implement ReAct loop demo (3h)",
         "Document and push code to GitHub"
-      ]
-    },
-    {
-      "key": "43fad10fff19",
-      "title": "Brand Ambassador Internship",
-      "company": "AI Academia",
-      "url": "https://unstop.com/internships/brand-ambassador-internship-ai-academia-1838294",
-      "source": "unstop",
-      "score": 8,
-      "deadline": "2026-12-08",
-      "tags": [
-        "internship",
-        "focus:internship"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "e202a0c4be26",
-      "title": "AI/ML Internship",
-      "company": "atomicAds.ai",
-      "url": "https://unstop.com/internships/aiml-internship-atomicadsai-1838271",
-      "source": "unstop",
-      "score": 8,
-      "deadline": "2026-12-15",
-      "tags": [
-        "internship",
-        "focus:internship"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "7f9b4b9af3a1",
-      "title": "Ralliant — Software Architecture Intern",
-      "company": "Ralliant",
-      "url": "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11150",
-      "source": "internships",
-      "score": 8,
-      "deadline": null,
-      "tags": [
-        "internship",
-        "focus:internship",
-        "eligibility:verify"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "06453d18da0d",
-      "title": "Vertiv — Software Engineering Placement Student Intern",
-      "company": "Vertiv",
-      "url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20284865",
-      "source": "internships",
-      "score": 8,
-      "deadline": null,
-      "tags": [
-        "internship",
-        "focus:internship",
-        "eligibility:verify"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "847af938bac5",
-      "title": "Tesla — Manufacturing Test and Engineering Software Intern - Manufacturing Test Engineering - Software",
-      "company": "Tesla",
-      "url": "https://www.tesla.com/careers/search/job/291706",
-      "source": "internships",
-      "score": 8,
-      "deadline": null,
-      "tags": [
-        "internship",
-        "focus:internship",
-        "eligibility:verify"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "0f5485305970",
-      "title": "Netflix — Machine Learning Engineer Intern",
-      "company": "Netflix",
-      "url": "https://explore.jobs.netflix.net/careers/job/790319819644",
-      "source": "internships",
-      "score": 8,
-      "deadline": null,
-      "tags": [
-        "internship",
-        "focus:internship",
-        "eligibility:verify"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "370a16f983a1",
-      "title": "W.W. Grainger — Applied Machine Learning Intern - Applied Machine Learning",
-      "company": "W.W. Grainger",
-      "url": "https://jobs.grainger.com/job/CHICAGO-GTG-Intern-Applied-Machine-Learning,-Summer-2027-IL-60661-4555/1454927600/?ats=successfactors",
-      "source": "internships",
-      "score": 8,
-      "deadline": null,
-      "tags": [
-        "internship",
-        "focus:internship",
-        "eligibility:verify"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "a8e25521999d",
-      "title": "W.W. Grainger — Data Science Intern",
-      "company": "W.W. Grainger",
-      "url": "https://jobs.grainger.com/job/LAKE-FOREST-Data-Science-Intern-(Summer-2027)-IL-60045-5202/1454939400/?ats=successfactors",
-      "source": "internships",
-      "score": 8,
-      "deadline": null,
-      "tags": [
-        "internship",
-        "focus:internship",
-        "eligibility:verify"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "6a573bf2db97",
-      "title": "Toyota Research Institute — Research Scientist Intern - Human-Scale Mobility",
-      "company": "Toyota Research Institute",
-      "url": "https://jobs.lever.co/tri/ffaf099f-9456-44bb-aa0a-bbacc003e704/apply",
-      "source": "internships",
-      "score": 8,
-      "deadline": null,
-      "tags": [
-        "internship",
-        "focus:internship",
-        "eligibility:verify"
-      ],
-      "ai_summary": "TRI is top AI research lab, international exposure, hard‑to‑replace internship.",
-      "action_plan": [
-        "Read TRI intern guide (1h)",
-        "Map past projects to mobility research (2h)",
-        "Apply with tailored cover letter (45m)"
-      ]
-    },
-    {
-      "key": "b960fdfc1780",
-      "title": "TikTok — AI Agent Research Engineer Intern",
-      "company": "TikTok",
-      "url": "https://lifeattiktok.com/search/7712474642816764213",
-      "source": "internships",
-      "score": 8,
-      "deadline": null,
-      "tags": [
-        "internship",
-        "focus:internship",
-        "eligibility:verify"
-      ],
-      "ai_summary": "TikTok AI Agent research is high‑impact, strong AI focus, good brand.",
-      "action_plan": [
-        "Read TikTok AI papers (2d)",
-        "Prepare research‑oriented CV (1d)",
-        "Apply before internal deadline (1d)"
       ]
     },
     {
@@ -1689,6 +1463,229 @@
       "title": "Smartsheet — Software Engineering Intern - Knowledge Graph Team",
       "company": "Smartsheet",
       "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8464329",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "6251a6d2d462",
+      "title": "Keysight Technologies — AI and Business Analytics Intern",
+      "company": "Keysight Technologies",
+      "url": "https://jobs.keysight.com/jobs/58523?icims=1&lang=en-us",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "17adda3218c6",
+      "title": "AV Producer INTERN — Microsoft",
+      "company": "Microsoft",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557114754",
+      "source": "ats",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship"
+      ],
+      "ai_summary": "Microsoft internship aligns with his target companies and AI engineering goals.",
+      "action_plan": [
+        "Identify Microsoft AI teams (1d)",
+        "Craft role‑specific cover letter (1d)",
+        "Submit via portal (0.5d)"
+      ]
+    },
+    {
+      "key": "cf79217fc425",
+      "title": "Meta — Research Scientist Intern - Display Optics & Photonics",
+      "company": "Meta",
+      "url": "https://www.metacareers.com/jobs/1816476056131136",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "Meta research intern in optics/photonics adds cutting‑edge AI research prestige. · ⚠ verify eligibility: Meta US location; visa unclear.",
+      "action_plan": [
+        "Confirm eligibility for US research intern (1h)",
+        "Prepare research statement (3h)",
+        "Submit (30m)"
+      ]
+    },
+    {
+      "key": "e5d6490458e8",
+      "title": "Meta — Research Scientist Intern - Image Sensor Design and Characterization",
+      "company": "Meta",
+      "url": "https://www.metacareers.com/jobs/2317716962106354",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "Meta research intern in image sensors aligns with AI hardware, high prestige. · ⚠ verify eligibility: Meta US location; visa unclear.",
+      "action_plan": [
+        "Check US intern eligibility (1h)",
+        "Highlight sensor/AI work (2h)",
+        "Apply (30m)"
+      ]
+    },
+    {
+      "key": "ad7f7b00faa3",
+      "title": "Keysight Technologies — Machine Learning Engineer Intern",
+      "company": "Keysight Technologies",
+      "url": "https://jobs.keysight.com/jobs/60402?icims=1&lang=en-us",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "Machine Learning engineer intern at Keysight, strong ML focus, good brand",
+      "action_plan": [
+        "Study Keysight ML products (2d)",
+        "Polish ML project portfolio (2d)",
+        "Apply (1d)"
+      ]
+    },
+    {
+      "key": "0147dd04bd3a",
+      "title": "Waymo — Software Engineer Intern - Multiple Teams",
+      "company": "Waymo",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8465430",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "85f9b46fb521",
+      "title": "Samsung Research America — Wireless Connectivity & AI Incubation Research Intern",
+      "company": "Samsung Research America",
+      "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8971836002",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "88075cd8ca22",
+      "title": "Smartsheet — Software Engineer Intern - Agent Engineering",
+      "company": "Smartsheet",
+      "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8469895",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "5b37719d09ad",
+      "title": "M.C. Dean — Software Engineer Intern",
+      "company": "M.C. Dean",
+      "url": "https://careers.mcdean.com/jobs/35389?icims=1&lang=en-us",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "c196bf067bf6",
+      "title": "Forward Networks — Software Engineer Intern - Java - Apps Team",
+      "company": "Forward Networks",
+      "url": "https://job-boards.greenhouse.io/forwardnetworks/jobs/8228746003",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "6f130338d8d3",
+      "title": "Forward Networks — AI Engineering Intern",
+      "company": "Forward Networks",
+      "url": "https://job-boards.greenhouse.io/forwardnetworks/jobs/8228732003",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "2a29572dd72f",
+      "title": "Rivian — Research Park Intern - ML AI Motor Controls Algorithm",
+      "company": "Rivian",
+      "url": "https://careers.rivian.com/jobs/40046?icims=1&lang=en-us",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "6e43fa327c81",
+      "title": "Systems Planning and Analysis — Full Stack AI Developer Intern",
+      "company": "Systems Planning and Analysis",
+      "url": "https://spa.jibeapply.com/jobs/25121?icims=1&lang=en-us",
       "source": "internships",
       "score": 8,
       "deadline": null,
