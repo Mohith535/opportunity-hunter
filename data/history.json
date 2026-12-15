@@ -240112,6 +240112,51 @@
           "key": "a43ae470030b"
         }
       ]
+    },
+    {
+      "date": "2026-12-15",
+      "items": [
+        {
+          "title": "Machine Learning Internship",
+          "url": "https://unstop.com/internships/machine-learning-internship-kukbit-sl-1866131",
+          "source": "unstop",
+          "description": "internship | online | Pay: Rs 12,000-15,000/month | Remote/WFH | Eligibility: open to: students, fresher; courses: allEngineering, btech, mtech, integrated, mcm, phdEng (+5 more) | Team size: 1-1 | By Kukbit SL | Kukbit SL is hiring for Machine Learning Intern! Responsibilities: Work on machine learning algorithms. Develop and implement data-driven solutions to business problems. Analyze large datasets to identify trends, patterns, and correlations. Develop predictive models and algorithms to optimize business processes. Design and develop data visualizations to communicate insights. Collaborate with other teams to ensure data accuracy and integrity. Monitor and analyze system performance and suggest improvements. Requirements: Proficiency in programming languages such as Python, R, and SQL Knowledge of machine learning algorithms and techniques Excellent problem-solving and analytical skills Strong ",
+          "deadline": "2026-12-30",
+          "tags": [
+            "internship",
+            "focus:internship"
+          ],
+          "native_id": "1866131",
+          "score": 10,
+          "ai_score": 7,
+          "ai_summary": "Fits AI/ML focus, builds portfolio, deadline soon, decent resume boost.",
+          "action_plan": [
+            "Update resume with ML projects (1d)",
+            "Apply via portal (0.5d)",
+            "Prepare Python/ML interview prep (2d)"
+          ],
+          "dimensions": {
+            "career": 7,
+            "interest": 8,
+            "prestige": 5,
+            "deadline": 7,
+            "skill": 7,
+            "time": 6,
+            "regret": true,
+            "eligible": "yes"
+          },
+          "pitch": "💰 ₹15,000/month\n🏠 remote",
+          "facts": {
+            "pay_min": 12000,
+            "pay_max": 15000,
+            "remote": true,
+            "company": "Kukbit SL",
+            "category": "internships",
+            "region": "online"
+          },
+          "key": "6d5b85353fe9"
+        }
+      ]
     }
   ]
 }
