@@ -238140,6 +238140,87 @@
           "key": "880ed68d1d4d"
         }
       ]
+    },
+    {
+      "date": "2026-12-15",
+      "items": [
+        {
+          "title": "Commonwealth of Massachusetts — AI Engineering Co-op Intern",
+          "url": "https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=260007U1",
+          "source": "internships",
+          "description": "internship | Commonwealth of Massachusetts | Boston, MA | Summer 2027 | Other",
+          "deadline": null,
+          "tags": [
+            "internship",
+            "focus:internship",
+            "eligibility:verify"
+          ],
+          "native_id": "41c6050c-2983-41d4-96ce-856156d0e766",
+          "score": 8,
+          "ai_score": 7,
+          "ai_summary": "AI Engineering co‑op at MA govt, strong AI relevance, good resume value",
+          "action_plan": [
+            "Research MA AI projects (2h)",
+            "Customize cover letter (2h)",
+            "Apply (1h)",
+            "Mock interview (3h)"
+          ],
+          "dimensions": {
+            "career": 7,
+            "interest": 8,
+            "prestige": 7,
+            "deadline": 3,
+            "skill": 8,
+            "time": 6,
+            "regret": true,
+            "eligible": "yes"
+          },
+          "pitch": "📍 Boston, Ma",
+          "facts": {
+            "company": "Commonwealth of Massachusetts",
+            "location": "Boston, MA"
+          },
+          "key": "e7b0fd56d693"
+        },
+        {
+          "title": "Synopsys — AI Engineer Intern",
+          "url": "https://synopsys.avature.net/careers/JobDetail/20050",
+          "source": "internships",
+          "description": "internship | Synopsys | Sunnyvale, CA | Summer 2027 | Other",
+          "deadline": null,
+          "tags": [
+            "internship",
+            "focus:internship",
+            "eligibility:verify"
+          ],
+          "native_id": "27ad8f5f-920d-4054-ad7b-ed4436b4f1ba",
+          "score": 8,
+          "ai_score": 8,
+          "ai_summary": "Synopsys AI Engineer intern, top‑tier tech, strong AI focus, high prestige",
+          "action_plan": [
+            "Polish AI project portfolio (3h)",
+            "Craft tailored cover letter (2h)",
+            "Apply (1h)",
+            "Technical interview prep (5h)"
+          ],
+          "dimensions": {
+            "career": 8,
+            "interest": 9,
+            "prestige": 9,
+            "deadline": 3,
+            "skill": 9,
+            "time": 7,
+            "regret": true,
+            "eligible": "yes"
+          },
+          "pitch": "📍 Sunnyvale, Ca",
+          "facts": {
+            "company": "Synopsys",
+            "location": "Sunnyvale, CA"
+          },
+          "key": "45f4196c9934"
+        }
+      ]
     }
   ]
 }
