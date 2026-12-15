@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T15:50:56Z",
+  "updated_at": "2026-12-15T16:51:05Z",
   "hunted_at": "2026-12-15T02:32:53Z",
   "items": [
     {
@@ -1547,6 +1547,46 @@
       ]
     },
     {
+      "key": "e764e0941272",
+      "title": "Microsoft — Applied Scientist Intern - Spoken-Language Text Generation",
+      "company": "Microsoft",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557138179",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "Top company, AI focus, strong resume boost",
+      "action_plan": [
+        "Update CV (2h)",
+        "Apply via portal (1h)",
+        "Prepare ML interview questions (1d)"
+      ]
+    },
+    {
+      "key": "527a3f70a886",
+      "title": "Microsoft — Applied Scientist Intern - Robust Multi-Person Detection",
+      "company": "Microsoft",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557138162",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "Microsoft AI research, high signal for future roles",
+      "action_plan": [
+        "Tailor cover letter to detection work (2h)",
+        "Submit application (1h)",
+        "Study multi‑person detection papers (2d)"
+      ]
+    },
+    {
       "key": "1759fa07fb7a",
       "title": "Meta — Research Scientist Intern - Robotics Sim-to-Real Learning",
       "company": "Meta",
@@ -1720,46 +1760,6 @@
         "Week 2: Submit application via university portal.",
         "Week 3: Prepare for online coding interview (LeetCode, system design).",
         "Week 4: Mock interview with peer, refine answers."
-      ]
-    },
-    {
-      "key": "fb68ab1d695f",
-      "title": "Ralliant — Software Engineer Intern",
-      "company": "Ralliant",
-      "url": "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11383",
-      "source": "internships",
-      "score": 7,
-      "deadline": null,
-      "tags": [
-        "internship",
-        "focus:internship",
-        "eligibility:verify"
-      ],
-      "ai_summary": "Software engineer role aligns with building AI tools; decent signal but no firm deadline",
-      "action_plan": [
-        "Check Ralliant eligibility, 15m",
-        "Prepare resume highlighting AI projects, 2h",
-        "Submit application, 30m"
-      ]
-    },
-    {
-      "key": "173b0bdc850c",
-      "title": "Hammond Power Solutions — Software Developer – AI Co-op",
-      "company": "Hammond Power Solutions",
-      "url": "https://recruiting.ultipro.ca/HAM5000HAMM/JobBoard/d886e470-2a21-498f-9532-54d7b09cb302/OpportunityDetail?opportunityId=2c69a2b5-1c1a-42cf-8ade-e9c1e0822ab6",
-      "source": "internships",
-      "score": 7,
-      "deadline": null,
-      "tags": [
-        "internship",
-        "focus:internship",
-        "eligibility:verify"
-      ],
-      "ai_summary": "AI‑focused dev role, strong portfolio relevance · ⚠ verify eligibility: Canada work eligibility unclear",
-      "action_plan": [
-        "Verify eligibility for Canada co‑op (1h)",
-        "Prepare AI project demo (2d)",
-        "Apply (1h)"
       ]
     }
   ]

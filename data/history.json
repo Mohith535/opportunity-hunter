@@ -240157,6 +240157,83 @@
           "key": "6d5b85353fe9"
         }
       ]
+    },
+    {
+      "date": "2026-12-15",
+      "items": [
+        {
+          "title": "Microsoft — Applied Scientist Intern - Spoken-Language Text Generation",
+          "url": "https://apply.careers.microsoft.com/careers/job/1970393557138179",
+          "source": "internships",
+          "description": "internship | Microsoft | Cambridge, UK | Summer 2027 | Other",
+          "deadline": null,
+          "tags": [
+            "internship",
+            "focus:internship",
+            "eligibility:verify"
+          ],
+          "native_id": "42dbd7a1-2ce9-49d2-ad4a-9465ef0d9ae1",
+          "score": 8,
+          "ai_score": 8,
+          "ai_summary": "Top company, AI focus, strong resume boost",
+          "action_plan": [
+            "Update CV (2h)",
+            "Apply via portal (1h)",
+            "Prepare ML interview questions (1d)"
+          ],
+          "dimensions": {
+            "career": 9,
+            "interest": 8,
+            "prestige": 9,
+            "deadline": 2,
+            "skill": 8,
+            "time": 6,
+            "eligible": "yes"
+          },
+          "pitch": "🏢 Microsoft\n📍 Cambridge, Uk",
+          "facts": {
+            "company": "Microsoft",
+            "location": "Cambridge, UK"
+          },
+          "key": "e764e0941272"
+        },
+        {
+          "title": "Microsoft — Applied Scientist Intern - Robust Multi-Person Detection",
+          "url": "https://apply.careers.microsoft.com/careers/job/1970393557138162",
+          "source": "internships",
+          "description": "internship | Microsoft | Cambridge, UK | Summer 2027 | Other",
+          "deadline": null,
+          "tags": [
+            "internship",
+            "focus:internship",
+            "eligibility:verify"
+          ],
+          "native_id": "4869624f-5128-424d-9ea8-ce6f1d84c14b",
+          "score": 8,
+          "ai_score": 8,
+          "ai_summary": "Microsoft AI research, high signal for future roles",
+          "action_plan": [
+            "Tailor cover letter to detection work (2h)",
+            "Submit application (1h)",
+            "Study multi‑person detection papers (2d)"
+          ],
+          "dimensions": {
+            "career": 9,
+            "interest": 8,
+            "prestige": 9,
+            "deadline": 2,
+            "skill": 8,
+            "time": 6,
+            "eligible": "yes"
+          },
+          "pitch": "🏢 Microsoft\n📍 Cambridge, Uk",
+          "facts": {
+            "company": "Microsoft",
+            "location": "Cambridge, UK"
+          },
+          "key": "527a3f70a886"
+        }
+      ]
     }
   ]
 }
