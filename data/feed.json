@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-16T01:50:48Z",
-  "hunted_at": "2026-12-15T02:32:53Z",
+  "updated_at": "2026-12-16T02:32:23Z",
+  "hunted_at": "2026-12-16T02:32:23Z",
   "items": [
     {
       "key": "d9d3424083d8",
@@ -1432,6 +1432,68 @@
       ]
     },
     {
+      "key": "759d73057b6b",
+      "title": "Meta — Research Scientist Intern - Physical Foundational Model",
+      "company": "Meta",
+      "url": "https://www.metacareers.com/jobs/2220426085498247",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "Meta research intern on foundational models, elite signal, directly matches interests.",
+      "action_plan": [
+        "Read paper on physical foundational models (1h)",
+        "Prepare research‑focused resume (2h)",
+        "Draft project summary (1h)",
+        "Apply (30m)"
+      ]
+    },
+    {
+      "key": "d0679bbf2e1d",
+      "title": "Meta — Research Science Intern - Optimization and ML",
+      "company": "Meta",
+      "url": "https://www.metacareers.com/jobs/1209043004893414",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "Meta optimization/ML research, high prestige and skill growth, aligns with ML focus.",
+      "action_plan": [
+        "Identify relevant ML projects (1h)",
+        "Update CV with optimization work (1h)",
+        "Write targeted cover letter (1h)",
+        "Submit (15m)"
+      ]
+    },
+    {
+      "key": "9a53f510bef3",
+      "title": "Artificial Intelligence Internship",
+      "company": "Xtragrad Technologie Private Limited",
+      "url": "https://unstop.com/internships/artificial-intelligence-internship-xtragrad-technologie-private-limited-1865618",
+      "source": "unstop",
+      "score": 8,
+      "deadline": "2026-12-29",
+      "tags": [
+        "internship",
+        "focus:internship"
+      ],
+      "ai_summary": "AI‑focused internship, deadline soon, good portfolio builder",
+      "action_plan": [
+        "Read internship brief (15m)",
+        "Map past AI work to tasks (1h)",
+        "Submit application (30m)",
+        "Prepare quick demo (2h)"
+      ]
+    },
+    {
       "key": "173b0bdc850c",
       "title": "Hammond Power Solutions — Software Developer – AI Co-op",
       "company": "Hammond Power Solutions",
@@ -1717,56 +1779,6 @@
       "deadline": "2026-12-10",
       "tags": [
         "scholarship",
-        "focus:off-topic"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "2c0f57a9c24f",
-      "title": "Twilio Voice AI Hackathon",
-      "company": "",
-      "url": "https://twilio.devpost.com/",
-      "source": "devpost",
-      "score": 7,
-      "deadline": "2027-01-25",
-      "tags": [
-        "hackathon",
-        "focus:off-topic"
-      ],
-      "ai_summary": "High‑visibility AI hackathon, strong portfolio piece, deadline tight.",
-      "action_plan": [
-        "Form team (2d)",
-        "Define project scope (4h)",
-        "Prototype core model (1w)",
-        "Finalize demo (2d)"
-      ]
-    },
-    {
-      "key": "ca33e7016f7d",
-      "title": "Biologically Inspired Robotics Webinar – Nature as an Engineer",
-      "company": "Hepelancer",
-      "url": "https://unstop.com/workshops-webinars/biologically-inspired-robotics-webinar-nature-as-an-engineer-hepelancer-1815690",
-      "source": "unstop",
-      "score": 7,
-      "deadline": "2026-12-26",
-      "tags": [
-        "workshop",
-        "focus:off-topic"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "a10e71f771af",
-      "title": "Relate by Neo4j Hackathon",
-      "company": "",
-      "url": "https://relate.devpost.com/",
-      "source": "devpost",
-      "score": 7,
-      "deadline": "2026-12-11",
-      "tags": [
-        "hackathon",
         "focus:off-topic"
       ],
       "ai_summary": "",
