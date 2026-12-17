@@ -244264,6 +244264,49 @@
           "key": "2366dc6ee79b"
         }
       ]
+    },
+    {
+      "date": "2026-12-17",
+      "items": [
+        {
+          "title": "Tesla — Machine Learning Software Engineer Intern - Information Security",
+          "url": "https://www.tesla.com/careers/search/job/293242",
+          "source": "internships",
+          "description": "internship | Tesla | Bellevue, WA | Summer 2027 | Other",
+          "deadline": null,
+          "tags": [
+            "internship",
+            "focus:internship",
+            "eligibility:verify"
+          ],
+          "native_id": "7534dbba-8a29-424c-abf0-67e8176eca9f",
+          "score": 8,
+          "ai_score": 7,
+          "ai_summary": "ML focus aligns with AI goals; Tesla brand adds strong resume signal · ⚠ verify eligibility: US work visa needed for summer internship",
+          "action_plan": [
+            "1. Confirm visa eligibility (1 day)",
+            "2. Highlight ML projects in resume (2 days)",
+            "3. Apply via Tesla portal (1 day)"
+          ],
+          "dimensions": {
+            "career": 7,
+            "interest": 7,
+            "prestige": 9,
+            "deadline": 3,
+            "skill": 8,
+            "time": 6,
+            "regret": true,
+            "eligible": "unclear",
+            "elig_note": "US work visa needed for summer internship"
+          },
+          "pitch": "📍 Bellevue, Wa",
+          "facts": {
+            "company": "Tesla",
+            "location": "Bellevue, WA"
+          },
+          "key": "383da70c0db1"
+        }
+      ]
     }
   ]
 }
