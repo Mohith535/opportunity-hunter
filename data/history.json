@@ -244350,6 +244350,162 @@
           "key": "2fb23d654b46"
         }
       ]
+    },
+    {
+      "date": "2026-12-17",
+      "items": [
+        {
+          "title": "Microsoft — Research Intern - Systems for efficient LLM inference",
+          "url": "https://apply.careers.microsoft.com/careers/job/1970393557139610",
+          "source": "internships",
+          "description": "internship | Microsoft | Cambridge, UK | N/A | Other",
+          "deadline": null,
+          "tags": [
+            "internship",
+            "focus:internship",
+            "eligibility:verify"
+          ],
+          "native_id": "ac074767-ec84-4250-bda5-b6dacf8823d6",
+          "score": 8,
+          "ai_score": 10,
+          "ai_summary": "Microsoft research on LLM inference is elite, directly matches his AI focus.",
+          "action_plan": [
+            "2d: Refine CV & research statement",
+            "3d: Gather recommendation letters",
+            "1w: Submit application",
+            "Follow‑up after 2 weeks"
+          ],
+          "dimensions": {
+            "career": 10,
+            "interest": 10,
+            "prestige": 10,
+            "deadline": 9,
+            "skill": 9,
+            "time": 7,
+            "regret": true,
+            "eligible": "yes"
+          },
+          "pitch": "🏢 Microsoft\n📍 Cambridge, Uk",
+          "facts": {
+            "company": "Microsoft",
+            "location": "Cambridge, UK"
+          },
+          "key": "91b571cb872b"
+        },
+        {
+          "title": "Machine Learning Engineer Internship",
+          "url": "https://unstop.com/internships/machine-learning-engineer-internship-fortune-analytics-1870932",
+          "source": "unstop",
+          "description": "internship | online | Pay: Rs 8,000-12,000/month | Remote/WFH | Eligibility: open to: students, fresher; courses: allEngineering, btech, mtech, integrated, engOthers, bca (+8 more) | Team size: 1-1 | By Fortune Analytics | About the Internship: We are looking for a passionate and highly motivated Machine Learning Engineer Intern to join our growing AI and Engineering team. This internship is ideal for students and freshers who want hands-on experience building real-world AI/ML systems, recommendation engines, intelligent automation tools, and scalable data-driven applications. As an ML Engineer Intern, you will work closely with developers, product teams, and data engineers to design, train, optimize, and deploy machine learning models for production-grade applications. This is an excellent opportunity to gain practical exposure to: Machine Learning Deep Learning NLP Recommendation Systems AI-powered Products ",
+          "deadline": "2026-12-31",
+          "tags": [
+            "internship",
+            "focus:internship"
+          ],
+          "native_id": "1870932",
+          "score": 10,
+          "ai_score": 7,
+          "ai_summary": "Hands‑on ML builds portfolio toward AI engineer goal.",
+          "action_plan": [
+            "1d: Update resume with ML projects",
+            "2d: Apply via portal",
+            "1w: Prepare for interview"
+          ],
+          "dimensions": {
+            "career": 7,
+            "interest": 8,
+            "prestige": 5,
+            "deadline": 6,
+            "skill": 7,
+            "time": 5,
+            "eligible": "yes"
+          },
+          "pitch": "💰 ₹12,000/month\n🏠 remote",
+          "facts": {
+            "pay_min": 8000,
+            "pay_max": 12000,
+            "remote": true,
+            "company": "Fortune Analytics",
+            "category": "internships",
+            "region": "online"
+          },
+          "key": "cf0f8e80adbd"
+        },
+        {
+          "title": "Pearson — Associate AI Scientist Intern - Corporate Functions",
+          "url": "https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/27043",
+          "source": "internships",
+          "description": "internship | Pearson | London, UK | N/A | Other",
+          "deadline": null,
+          "tags": [
+            "internship",
+            "focus:internship",
+            "eligibility:verify"
+          ],
+          "native_id": "22c570f7-c1f4-48f3-9d72-6483082ba194",
+          "score": 8,
+          "ai_score": 8,
+          "ai_summary": "AI scientist role aligns well, but residency requirement unclear. · ⚠ verify eligibility: UK work permit likely needed",
+          "action_plan": [
+            "1d: Verify visa/work eligibility",
+            "If clear, 2d: Prepare research portfolio",
+            "Submit within deadline"
+          ],
+          "dimensions": {
+            "career": 8,
+            "interest": 9,
+            "prestige": 8,
+            "deadline": 5,
+            "skill": 8,
+            "time": 6,
+            "eligible": "unclear",
+            "elig_note": "UK work permit likely needed"
+          },
+          "pitch": "📍 London, Uk",
+          "facts": {
+            "company": "Pearson",
+            "location": "London, UK"
+          },
+          "key": "5451d3b837ee"
+        },
+        {
+          "title": "NinjaHoldings — Software Engineer Intern",
+          "url": "https://ninjaholdings.breezy.hr/p/23a015fea536/apply",
+          "source": "internships",
+          "description": "internship | NinjaHoldings | Chicago, IL | Summer 2027 | Other",
+          "deadline": null,
+          "tags": [
+            "internship",
+            "focus:internship",
+            "eligibility:verify"
+          ],
+          "native_id": "ac56993a-222a-44a2-b1ec-30d7b129c049",
+          "score": 8,
+          "ai_score": 7,
+          "ai_summary": "Software engineer intern at US firm is valuable, but eligibility uncertain. · ⚠ verify eligibility: US internship may need work visa",
+          "action_plan": [
+            "1d: Research visa sponsorship policy",
+            "If eligible, 2d: Apply",
+            "Track timeline for summer 2027"
+          ],
+          "dimensions": {
+            "career": 7,
+            "interest": 7,
+            "prestige": 7,
+            "deadline": 5,
+            "skill": 7,
+            "time": 6,
+            "eligible": "unclear",
+            "elig_note": "US internship may need work visa"
+          },
+          "pitch": "📍 Chicago, Il",
+          "facts": {
+            "company": "NinjaHoldings",
+            "location": "Chicago, IL"
+          },
+          "key": "7a534147c7c2"
+        }
+      ]
     }
   ]
 }

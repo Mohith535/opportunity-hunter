@@ -1,7 +1,28 @@
 {
-  "updated_at": "2026-12-17T16:51:19Z",
+  "updated_at": "2026-12-17T17:50:52Z",
   "hunted_at": "2026-12-17T02:32:43Z",
   "items": [
+    {
+      "key": "91b571cb872b",
+      "title": "Microsoft — Research Intern - Systems for efficient LLM inference",
+      "company": "Microsoft",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557139610",
+      "source": "internships",
+      "score": 10,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "Microsoft research on LLM inference is elite, directly matches his AI focus.",
+      "action_plan": [
+        "2d: Refine CV & research statement",
+        "3d: Gather recommendation letters",
+        "1w: Submit application",
+        "Follow‑up after 2 weeks"
+      ]
+    },
     {
       "key": "b13a4990852b",
       "title": "Meta — Embodied AI Intern - Advanced Manufacturing",
@@ -1496,6 +1517,26 @@
       ]
     },
     {
+      "key": "5451d3b837ee",
+      "title": "Pearson — Associate AI Scientist Intern - Corporate Functions",
+      "company": "Pearson",
+      "url": "https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/27043",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "AI scientist role aligns well, but residency requirement unclear. · ⚠ verify eligibility: UK work permit likely needed",
+      "action_plan": [
+        "1d: Verify visa/work eligibility",
+        "If clear, 2d: Prepare research portfolio",
+        "Submit within deadline"
+      ]
+    },
+    {
       "key": "1b55055e3e61",
       "title": "Starfish Space — Software Engineer Intern",
       "company": "Starfish Space",
@@ -1730,36 +1771,6 @@
       "deadline": "2027-01-17",
       "tags": [
         "workshop",
-        "focus:off-topic"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "d46551176b47",
-      "title": "promptwaves",
-      "company": "",
-      "url": "https://promptwaves.devfolio.co",
-      "source": "devfolio",
-      "score": 7,
-      "deadline": "2026-12-09",
-      "tags": [
-        "hackathon",
-        "focus:off-topic"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "90d7a187316b",
-      "title": "CTF CICADA 2026",
-      "company": "",
-      "url": "https://ctf-cicada26.devfolio.co",
-      "source": "devfolio",
-      "score": 7,
-      "deadline": "2026-12-10",
-      "tags": [
-        "hackathon",
         "focus:off-topic"
       ],
       "ai_summary": "",
