@@ -242320,6 +242320,51 @@
           "key": "f518c3944400"
         }
       ]
+    },
+    {
+      "date": "2026-12-17",
+      "items": [
+        {
+          "title": "AI Engineer Internship",
+          "url": "https://unstop.com/internships/ai-engineer-internship-prexora-media-1868608",
+          "source": "unstop",
+          "description": "internship | online | Pay: Rs 2,000-5,000/month | Remote/WFH | Eligibility: open to: fresher, students; courses: allEngineering, btech, mtech, integrated, engOthers, bca (+5 more) | Team size: 1-1 | By Prexora Media | Prexora Media is hiring for AI Engineer Intern About the Company Prexora Media is seeking a curious and motivated AI Engineer Intern to contribute to practical artificial intelligence projects. This fully remote, part-time opportunity is designed for freshers eager to experiment, learn new technologies, and turn ideas into useful solutions. The internship runs for three months and offers a monthly stipend of ₹2,000–₹5,000, along with a certificate after successful completion. Responsibilities Build and test practical AI projects, prototypes, and tools using platforms and services such as Claude AI and other AI technologies. Create, configure, and test workflow automations using n8n, Make, an",
+          "deadline": "2026-12-30",
+          "tags": [
+            "internship",
+            "focus:internship"
+          ],
+          "native_id": "1868608",
+          "score": 10,
+          "ai_score": 8,
+          "ai_summary": "AI Engineer role directly builds AI prototypes; high relevance and deadline.",
+          "action_plan": [
+            "Identify a small AI prototype to showcase (2h)",
+            "Write concise cover letter (1h)",
+            "Apply via Prexora portal (15m)"
+          ],
+          "dimensions": {
+            "career": 8,
+            "interest": 9,
+            "prestige": 6,
+            "deadline": 6,
+            "skill": 8,
+            "time": 5,
+            "regret": true,
+            "eligible": "yes"
+          },
+          "pitch": "💰 ₹5,000/month\n🏠 remote",
+          "facts": {
+            "pay_min": 2000,
+            "pay_max": 5000,
+            "remote": true,
+            "company": "Prexora Media",
+            "category": "internships",
+            "region": "online"
+          },
+          "key": "f07f0715ff95"
+        }
+      ]
     }
   ]
 }
