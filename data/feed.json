@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17T17:50:52Z",
-  "hunted_at": "2026-12-17T02:32:43Z",
+  "updated_at": "2026-12-18T02:32:27Z",
+  "hunted_at": "2026-12-18T02:32:27Z",
   "items": [
     {
       "key": "91b571cb872b",
@@ -1537,160 +1537,146 @@
       ]
     },
     {
-      "key": "1b55055e3e61",
-      "title": "Starfish Space — Software Engineer Intern",
-      "company": "Starfish Space",
-      "url": "https://jobs.ashbyhq.com/starfish-space-inc/f45f0297-e21f-4c74-bf22-d8c30e72db9e/application?embed=true",
+      "key": "e5feef93c67c",
+      "title": "Meta — Research Scientist Intern - Multimodal Sensor Foundation Models",
+      "company": "Meta",
+      "url": "https://www.metacareers.com/jobs/1559676779328422",
       "source": "internships",
-      "score": 7,
+      "score": 8,
       "deadline": null,
       "tags": [
         "internship",
         "focus:internship",
         "eligibility:verify"
       ],
-      "ai_summary": "Space‑tech software intern, high prestige, strong AI/ML relevance, limited slots",
+      "ai_summary": "Meta research aligns with his AI research goals and high‑prestige signal · ⚠ verify eligibility: Meta internship may require US residency or",
       "action_plan": [
-        "Research Starfish Space projects (1h)",
-        "Prepare a short ML demo relevant to aerospace (4h)",
-        "Submit application (30m)"
+        "Check eligibility for international interns (1d)",
+        "Tailor cover letter to multimodal work (2d)",
+        "Apply (1d)"
       ]
     },
     {
-      "key": "21f9af8ebfae",
-      "title": "KLA — Software Engineer Intern",
-      "company": "KLA",
-      "url": "https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Software-Engineering-Intern_2643462",
+      "key": "678cc7a9e722",
+      "title": "Clarius Mobile Health — Software Development Co-op",
+      "company": "Clarius Mobile Health",
+      "url": "https://www.comeet.com/jobs/clarius/D7.009/software-development-coop/A7.578",
       "source": "internships",
-      "score": 7,
+      "score": 8,
       "deadline": null,
       "tags": [
         "internship",
         "focus:internship",
         "eligibility:verify"
       ],
-      "ai_summary": "KLA is a top semiconductor firm; AI‑engineer role signals elite resume",
-      "action_plan": [
-        "Read KLA’s AI research page (1h)",
-        "Build a tiny image‑processing script (3h)",
-        "Apply with tailored cover letter (30m)"
-      ]
+      "ai_summary": "",
+      "action_plan": []
     },
     {
-      "key": "1e0a59fbcc94",
-      "title": "The Future Developer: Combining Engineering Skills with Artificial Intelligence",
-      "company": "TechBairn",
-      "url": "https://unstop.com/workshops-webinars/the-future-developer-combining-engineering-skills-with-artificial-intelligence-techbairn-1845104",
-      "source": "unstop",
-      "score": 7,
-      "deadline": "2026-12-30",
+      "key": "1898a527a6bd",
+      "title": "Steelhead Technologies — Software Engineer Co-op",
+      "company": "Steelhead Technologies",
+      "url": "https://ats.rippling.com/steelhead-technologies-inc/jobs/00cf1198-1670-4fb0-a5b9-aa2a744e4fe0",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
       "tags": [
-        "workshop",
-        "focus:off-topic"
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
       ],
       "ai_summary": "",
       "action_plan": []
     },
     {
-      "key": "e6e06bcf5ff4",
-      "title": "Codegeist 2026: Build with context. Ship with confidence.",
+      "key": "d52beaed2abf",
+      "title": "Q-Block Computing — Embedded Systems Developer Intern",
+      "company": "Q-Block Computing",
+      "url": "https://q-block-computing.breezy.hr/p/6d13d3d6cc7e/apply",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "ad790327c65c",
+      "title": "GreenLancer — Software Engineer Intern - Summer 2027 Internship",
+      "company": "GreenLancer",
+      "url": "https://ats.rippling.com/greenlancer/jobs/2881d279-dd39-48d8-a046-e970829c6bdc",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "f2b847b6224d",
+      "title": "Apple — AI/ML Resident - Machine Intelligence Neural Design",
+      "company": "Apple",
+      "url": "https://jobs.apple.com/en-us/details/200700015",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "89c136001241",
+      "title": "Apple — AIML Resident - Cellular Software AIML",
+      "company": "Apple",
+      "url": "https://jobs.apple.com/en-us/details/200700440",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "ec402229b950",
+      "title": "Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development",
       "company": "",
-      "url": "https://codegeist2026.devpost.com/",
-      "source": "devpost",
-      "score": 7,
-      "deadline": "2026-12-22",
+      "url": "https://arxiv.org/abs/2612.27214v1",
+      "source": "arxiv",
+      "score": 8,
+      "deadline": null,
       "tags": [
-        "hackathon",
+        "research",
         "focus:off-topic"
       ],
       "ai_summary": "",
       "action_plan": []
     },
     {
-      "key": "bf6bef6e38a8",
-      "title": "AI Daily Quiz Challenge 2026",
-      "company": "QuizNex",
-      "url": "https://unstop.com/quiz/ai-daily-quiz-challenge-2026-quiznex-1844789",
-      "source": "unstop",
-      "score": 7,
-      "deadline": "2026-12-10",
-      "tags": [
-        "competition",
-        "focus:off-topic"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "e9e060702eaf",
-      "title": "How to crack Interview with Gen AI Free Webinar",
-      "company": "quality thought",
-      "url": "https://unstop.com/scholarships/how-to-crack-interview-with-gen-ai-free-webinar-quality-thought-1844673",
-      "source": "unstop",
-      "score": 7,
-      "deadline": "2026-12-21",
-      "tags": [
-        "scholarship",
-        "focus:off-topic"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "2e2c851a79e2",
-      "title": "AI Is Changing Software Engineering: Are You Ready for What the Industry Expects?",
-      "company": "TechBairn Research",
-      "url": "https://unstop.com/workshops-webinars/ai-is-changing-software-engineering-are-you-ready-for-what-the-industry-expects-techbairn-research-1845093",
-      "source": "unstop",
-      "score": 7,
-      "deadline": "2026-12-30",
-      "tags": [
-        "workshop",
-        "focus:off-topic"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "7a9ded78db2c",
-      "title": "Reddit’s Game of the Day Hackathon",
+      "key": "e4f67e4e5cd0",
+      "title": "Object-side Representation Engineering: Social Representations and their Function in Large Language Models",
       "company": "",
-      "url": "https://redditgameofday2026.devpost.com/",
-      "source": "devpost",
-      "score": 7,
-      "deadline": "2026-12-08",
+      "url": "https://arxiv.org/abs/2612.27167v1",
+      "source": "arxiv",
+      "score": 8,
+      "deadline": null,
       "tags": [
-        "hackathon",
-        "focus:off-topic"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "0a23cf2474e3",
-      "title": "Idea to Empire – The Zocri Startup Challenge",
-      "company": "Nerfed Lab Pvt Ltd",
-      "url": "https://unstop.com/competitions/idea-to-empire-the-zocri-startup-challenge-nerfed-lab-pvt-ltd-1829178",
-      "source": "unstop",
-      "score": 7,
-      "deadline": "2026-12-15",
-      "tags": [
-        "competition",
-        "focus:off-topic"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "c25e67c45729",
-      "title": "Free Scholarship Test on Data Analyst with Gen AI",
-      "company": "Quality Thought Info Systems",
-      "url": "https://unstop.com/scholarships/free-scholarship-test-on-data-analyst-with-gen-ai-quality-thought-info-systems-1843324",
-      "source": "unstop",
-      "score": 7,
-      "deadline": "2026-12-10",
-      "tags": [
-        "scholarship",
+        "research",
         "focus:off-topic"
       ],
       "ai_summary": "",
@@ -1771,6 +1757,21 @@
       "deadline": "2027-01-17",
       "tags": [
         "workshop",
+        "focus:off-topic"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "d46551176b47",
+      "title": "promptwaves",
+      "company": "",
+      "url": "https://promptwaves.devfolio.co",
+      "source": "devfolio",
+      "score": 7,
+      "deadline": "2026-12-09",
+      "tags": [
+        "hackathon",
         "focus:off-topic"
       ],
       "ai_summary": "",
