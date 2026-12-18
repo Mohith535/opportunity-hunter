@@ -246511,6 +246511,54 @@
           "key": "05b89fe05546"
         }
       ]
+    },
+    {
+      "date": "2026-12-18",
+      "items": [
+        {
+          "title": "AI Engineer Internship",
+          "url": "https://unstop.com/internships/ai-engineer-internship-solvusai-technologies-1872001",
+          "source": "unstop",
+          "description": "internship | online | Pay: Rs 8,000-10,000/month | Location: Bangalore | Remote/WFH | Eligibility: open to: students, fresher; courses: btech, mtech, integrated, bca, mca, mca1 | Team size: 1-1 | By SolvusAI Technologies | SolvusAI Technologies is hiring forn the role of AI Engineer Intern Location: Remote Commitment: Full-time (no exception) Experience: 0 - 1 year (open to freshers, college undergrads & recent graduates) Duration: 3 – 6 months About SolvusAI: SolvusAI is an AI-first technology company building intelligent, scalable products across GenAI, ML, and automation - from HRTech to enterprise productivity. We're also the force behind Talverge - an AI-powered hiring platform that helps companies hire faster and smarter. Talverge offers: AI-powered automated resume screening AI-powered assessments & interviews Detailed reports to make data-driven hiring decisions At SolvusAI, curiosity, ownership, and e",
+          "deadline": "2027-01-01",
+          "tags": [
+            "internship",
+            "focus:internship"
+          ],
+          "native_id": "1872001",
+          "score": 10,
+          "ai_score": 7,
+          "ai_summary": "AI intern at a GenAI startup builds relevant products, good resume signal.",
+          "action_plan": [
+            "Update resume with TaskFlow, 1h",
+            "Apply via portal, 30m",
+            "Prepare project demo, 2d"
+          ],
+          "dimensions": {
+            "career": 7,
+            "interest": 8,
+            "prestige": 6,
+            "deadline": 5,
+            "skill": 7,
+            "time": 5,
+            "regret": true,
+            "eligible": "yes"
+          },
+          "pitch": "💰 ₹10,000/month\n🏠 remote",
+          "facts": {
+            "pay_min": 8000,
+            "pay_max": 10000,
+            "remote": true,
+            "cities": [
+              "Bangalore"
+            ],
+            "company": "SolvusAI Technologies",
+            "category": "internships",
+            "region": "online"
+          },
+          "key": "239e63a8f33a"
+        }
+      ]
     }
   ]
 }
