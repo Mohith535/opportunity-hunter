@@ -246559,6 +246559,86 @@
           "key": "239e63a8f33a"
         }
       ]
+    },
+    {
+      "date": "2026-12-18",
+      "items": [
+        {
+          "title": "Apple — Software Engineer Intern - AI & Data Platforms",
+          "url": "https://jobs.apple.com/en-us/details/200699899",
+          "source": "internships",
+          "description": "internship | Apple | London, UK | N/A | Other",
+          "deadline": null,
+          "tags": [
+            "internship",
+            "focus:internship",
+            "eligibility:verify"
+          ],
+          "native_id": "4fd88fc7-1ee2-4106-a046-2112be57bfae",
+          "score": 8,
+          "ai_score": 9,
+          "ai_summary": "Apple AI intern offers elite signal, aligns with AI engineering goals",
+          "action_plan": [
+            "Check visa eligibility for UK (30m)",
+            "Tailor resume to AI & data platforms (2h)",
+            "Write cover letter highlighting TaskFlow (1h)",
+            "Submit via portal (15m)"
+          ],
+          "dimensions": {
+            "career": 9,
+            "interest": 9,
+            "prestige": 10,
+            "deadline": 5,
+            "skill": 8,
+            "time": 6,
+            "regret": true,
+            "eligible": "yes"
+          },
+          "pitch": "🏢 Apple\n📍 London, Uk",
+          "facts": {
+            "company": "Apple",
+            "location": "London, UK"
+          },
+          "key": "83964d305694"
+        },
+        {
+          "title": "Boston Dynamics — Software Intern - Multiple Teams",
+          "url": "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Software-Intern--AI-ML---Logistics-Robotics--Atlas-Team_R3546-1",
+          "source": "internships",
+          "description": "internship | Boston Dynamics | Waltham, MA | Summer 2027 | Other",
+          "deadline": null,
+          "tags": [
+            "internship",
+            "focus:internship",
+            "eligibility:verify"
+          ],
+          "native_id": "d64c7214-941a-40e9-b008-f75b9cc41364",
+          "score": 8,
+          "ai_score": 7,
+          "ai_summary": "Boston Dynamics is top robotics AI, strong resume boost, relevant tech",
+          "action_plan": [
+            "Research Boston Dynamics AI projects (30m)",
+            "Prepare portfolio of robotics/AI code (3h)",
+            "Apply with tailored resume (30m)"
+          ],
+          "dimensions": {
+            "career": 8,
+            "interest": 7,
+            "prestige": 9,
+            "deadline": 4,
+            "skill": 8,
+            "time": 6,
+            "regret": true,
+            "eligible": "yes"
+          },
+          "pitch": "📍 Waltham, Ma",
+          "facts": {
+            "company": "Boston Dynamics",
+            "location": "Waltham, MA"
+          },
+          "key": "2b6a127c8d45"
+        }
+      ]
     }
   ]
 }

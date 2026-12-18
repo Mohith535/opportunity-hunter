@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T11:50:42Z",
+  "updated_at": "2026-12-18T16:51:01Z",
   "hunted_at": "2026-12-18T02:32:27Z",
   "items": [
     {
@@ -122,6 +122,27 @@
         "Study Microsoft AI research (2d)",
         "Prepare system design portfolio (1w)",
         "Submit application (1h)"
+      ]
+    },
+    {
+      "key": "83964d305694",
+      "title": "Apple — Software Engineer Intern - AI & Data Platforms",
+      "company": "Apple",
+      "url": "https://jobs.apple.com/en-us/details/200699899",
+      "source": "internships",
+      "score": 9,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "Apple AI intern offers elite signal, aligns with AI engineering goals",
+      "action_plan": [
+        "Check visa eligibility for UK (30m)",
+        "Tailor resume to AI & data platforms (2h)",
+        "Write cover letter highlighting TaskFlow (1h)",
+        "Submit via portal (15m)"
       ]
     },
     {
@@ -1757,21 +1778,6 @@
       "deadline": "2027-01-17",
       "tags": [
         "workshop",
-        "focus:off-topic"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "d46551176b47",
-      "title": "promptwaves",
-      "company": "",
-      "url": "https://promptwaves.devfolio.co",
-      "source": "devfolio",
-      "score": 7,
-      "deadline": "2026-12-09",
-      "tags": [
-        "hackathon",
         "focus:off-topic"
       ],
       "ai_summary": "",
