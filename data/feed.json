@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T02:32:52Z",
+  "updated_at": "2026-12-21T15:51:08Z",
   "hunted_at": "2026-12-21T02:32:52Z",
   "items": [
     {
@@ -1326,6 +1326,27 @@
       ]
     },
     {
+      "key": "4e095bce704c",
+      "title": "Microsoft — Applied Scientist Intern - Multi-Person Tracking",
+      "company": "Microsoft",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557140133",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "Top AI company, applied‑scientist role aligns with his AI‑builder goals.",
+      "action_plan": [
+        "Week 1: Update resume with TaskFlow/Nova, highlight AI projects.",
+        "Week 2: Draft cover letter linking Microsoft AI research to his work.",
+        "Week 3: Submit application, prepare for coding interview (LeetCode).",
+        "Week 4‑5: Mock system‑design interview focusing on multi‑person tracking."
+      ]
+    },
+    {
       "key": "f21ec4f47fe8",
       "title": "DFX5 — AI Engineer Intern",
       "company": "DFX5",
@@ -1805,21 +1826,6 @@
         "Highlight relevant AI work in CV (1h)",
         "Apply (30m)"
       ]
-    },
-    {
-      "key": "107b9aaa4ffe",
-      "title": "Brand Promotion Internship",
-      "company": "Codevx",
-      "url": "https://unstop.com/internships/brand-promotion-internship-codevx-1856791",
-      "source": "unstop",
-      "score": 7,
-      "deadline": "2026-12-25",
-      "tags": [
-        "internship",
-        "focus:internship"
-      ],
-      "ai_summary": "",
-      "action_plan": []
     }
   ]
 }
