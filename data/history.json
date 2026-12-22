@@ -252547,6 +252547,84 @@
           "key": "4e095bce704c"
         }
       ]
+    },
+    {
+      "date": "2026-12-22",
+      "items": [
+        {
+          "title": "Amii — Machine Learning Resident",
+          "url": "https://amii.bamboohr.com/careers/261/",
+          "source": "internships",
+          "description": "internship | Amii | Edmonton, AB, Canada | N/A | Other",
+          "deadline": null,
+          "tags": [
+            "internship",
+            "focus:internship",
+            "eligibility:verify"
+          ],
+          "native_id": "1583afcd-ad28-41a8-9759-846dde28bf0c",
+          "score": 8,
+          "ai_score": 8,
+          "ai_summary": "ML residency at Amii offers elite signal, strong AI focus, limited slots.",
+          "action_plan": [
+            "Read Amii residency details (1h)",
+            "Prepare ML project portfolio (3h)",
+            "Draft application essay (2h)"
+          ],
+          "dimensions": {
+            "career": 8,
+            "interest": 9,
+            "prestige": 9,
+            "deadline": 3,
+            "skill": 8,
+            "time": 6,
+            "regret": true,
+            "eligible": "yes"
+          },
+          "pitch": "📍 Edmonton, Ab, Canada",
+          "facts": {
+            "company": "Amii",
+            "location": "Edmonton, AB, Canada"
+          },
+          "key": "1622ce06351d"
+        },
+        {
+          "title": "Synopsys — AI for Power and Ground Design Intern",
+          "url": "https://synopsys.avature.net/careers/JobDetail/20154",
+          "source": "internships",
+          "description": "internship | Synopsys | Sunnyvale, CA | Summer 2027 | Other",
+          "deadline": null,
+          "tags": [
+            "internship",
+            "focus:internship",
+            "eligibility:verify"
+          ],
+          "native_id": "24c0fc9e-c4e3-43da-a0da-dcc8e6f86c71",
+          "score": 8,
+          "ai_score": 7,
+          "ai_summary": "Synopsys AI for hardware design offers high prestige and niche AI skill.",
+          "action_plan": [
+            "Study Synopsys AI for power design (1h)",
+            "Highlight relevant projects (2h)",
+            "Submit application (1h)"
+          ],
+          "dimensions": {
+            "career": 7,
+            "interest": 8,
+            "prestige": 7,
+            "deadline": 2,
+            "skill": 8,
+            "time": 5,
+            "eligible": "yes"
+          },
+          "pitch": "📍 Sunnyvale, Ca",
+          "facts": {
+            "company": "Synopsys",
+            "location": "Sunnyvale, CA"
+          },
+          "key": "b268b09cff29"
+        }
+      ]
     }
   ]
 }
