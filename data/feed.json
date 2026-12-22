@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-22T01:50:49Z",
-  "hunted_at": "2026-12-21T02:32:52Z",
+  "updated_at": "2026-12-22T02:32:43Z",
+  "hunted_at": "2026-12-22T02:32:43Z",
   "items": [
     {
       "key": "91b571cb872b",
@@ -1120,6 +1120,173 @@
       ]
     },
     {
+      "key": "16f18ea0f29a",
+      "title": "AI Engineer Internship",
+      "company": "Havet.ai",
+      "url": "https://unstop.com/internships/ai-engineer-internship-havetai-1877960",
+      "source": "unstop",
+      "score": 8,
+      "deadline": "2027-01-04",
+      "tags": [
+        "internship",
+        "focus:internship"
+      ],
+      "ai_summary": "AI Engineer role with LLM/GenAI focus offers strong portfolio work",
+      "action_plan": [
+        "Day1: submit application with Nova demo",
+        "Day2: schedule interview prep",
+        "Week1: begin small LLM experiment"
+      ]
+    },
+    {
+      "key": "f2c5efc41fb3",
+      "title": "AI Intern",
+      "company": "ExtraCompass",
+      "url": "https://unstop.com/internships/ai-internship-extracompass-1878199",
+      "source": "unstop",
+      "score": 8,
+      "deadline": "2027-01-04",
+      "tags": [
+        "internship",
+        "focus:internship"
+      ],
+      "ai_summary": "Direct AI work, builds portfolio, decent signal for top AI firms.",
+      "action_plan": [
+        "Read full description (10m)",
+        "Identify relevant projects (30m)",
+        "Update resume with AI focus (45m)",
+        "Submit application (15m)"
+      ]
+    },
+    {
+      "key": "bc5fda366d2e",
+      "title": "Bessemer Trust — Software Engineer Intern",
+      "company": "Bessemer Trust",
+      "url": "https://myjobs.adp.com/bessemer/job/5001244571500",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "6d74b23a218a",
+      "title": "AMETEK — Artificial Intelligence Co-op",
+      "company": "AMETEK",
+      "url": "https://jobs.ametek.com/job/Rochester-Artificial-Intelligence-(AI)-Co-Op-NY-14605/1460518300/?ats=successfactors",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "61d1b31c17f8",
+      "title": "Entergy — Student Intern - Data Scientist/Engineering",
+      "company": "Entergy",
+      "url": "https://jobs.entergy.com/job/New-Orleans-Summer-2027,-Student-Intern-(Data-ScientistEngineering)-Loui/1460543600/?ats=successfactors",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "ef9e68490b96",
+      "title": "Echo Neurotechnologies — Machine Learning Intern",
+      "company": "Echo Neurotechnologies",
+      "url": "https://job-boards.greenhouse.io/echo/jobs/4552580009",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "76522bafe88a",
+      "title": "Motional — Research Engineer Intern - Infrastructure, ML Evaluation",
+      "company": "Motional",
+      "url": "https://motional.com/open-positions/?gh_jid=8241034003#/8241034003",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "d8e2a4adc7d2",
+      "title": "Microsoft — Research Intern - MSR AI Interaction and Learning",
+      "company": "Microsoft",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557141753",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "35155a8d1e53",
+      "title": "Element Biosciences — Software Development Intern",
+      "company": "Element Biosciences",
+      "url": "https://job-boards.greenhouse.io/elementbiosciences/jobs/6293648004",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "eebf18a46b7b",
+      "title": "Tesla — Embedded Software Engineer Intern",
+      "company": "Tesla",
+      "url": "https://www.tesla.com/careers/search/job/293546",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
       "key": "875dc5a53f88",
       "title": "Hyundai Motor Company — ADAS Perception & Machine Learning Engineering Intern",
       "company": "Hyundai Motor Company",
@@ -1625,159 +1792,6 @@
       ],
       "ai_summary": "",
       "action_plan": []
-    },
-    {
-      "key": "0cdac4081791",
-      "title": "Dashboard Dynasty (Excel+Power Bi)",
-      "company": "IPS Business School (IPSBS), Jaipur",
-      "url": "https://unstop.com/competitions/dashboard-dynasty-excelpower-bi-zephyr-2026-ips-business-school-ipsbs-jaipur-1856163",
-      "source": "unstop",
-      "score": 7,
-      "deadline": "2026-12-17",
-      "tags": [
-        "competition",
-        "focus:off-topic"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "e8202d6437fa",
-      "title": "Craft N Code (UP)",
-      "company": "International Institute of Information Technology (IIIT), Bhubaneswar",
-      "url": "https://unstop.com/hackathons/craft-n-code-up-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iiit-bhu-1730325",
-      "source": "unstop",
-      "score": 7,
-      "deadline": "2026-12-31",
-      "tags": [
-        "hackathon",
-        "focus:off-topic"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "808bcde60a21",
-      "title": "Elite Coders Winter of Code 2026 | Campus Ambassador Program",
-      "company": "Gautam Buddha University (GBU), Greater Noida",
-      "url": "https://unstop.com/quiz/elite-coders-winter-of-code-2026-campus-ambassador-program-gautam-buddha-university-gbu-greater-noida-1853956",
-      "source": "unstop",
-      "score": 7,
-      "deadline": "2026-12-20",
-      "tags": [
-        "competition",
-        "focus:off-topic"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "ca15b31ce7dc",
-      "title": "AI AGENT HACKATHON 2026",
-      "company": "Cosmicraft Labs",
-      "url": "https://unstop.com/hackathons/ai-agent-hackathon-2026-cosmicraft-labs-1852831",
-      "source": "unstop",
-      "score": 7,
-      "deadline": "2026-12-25",
-      "tags": [
-        "hackathon",
-        "focus:off-topic"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "72b7cab25bef",
-      "title": "Hackwise: The Hackathon Event | IRIS'27",
-      "company": "Indian Institute of Management (IIM), Indore",
-      "url": "https://unstop.com/hackathons/hackwise-the-hackathon-event-iris27-iris-2027-iim-indores-flagship-fest-iim-indore-1844967",
-      "source": "unstop",
-      "score": 7,
-      "deadline": "2026-12-19",
-      "tags": [
-        "hackathon",
-        "focus:off-topic"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "016dffd1a530",
-      "title": "Road Safety Hackathon 2027",
-      "company": "Indian Institute of Technology (IIT), Madras",
-      "url": "https://unstop.com/hackathons/road-safety-innovation-challenge-and-hackathon-2027-iit-madras-1849206",
-      "source": "unstop",
-      "score": 7,
-      "deadline": "2026-12-20",
-      "tags": [
-        "hackathon",
-        "focus:off-topic"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "642262a3b380",
-      "title": "UI/UX Design Challenge 2026 – Design the Future of Skillinf",
-      "company": "Skillinf",
-      "url": "https://unstop.com/hackathons/skillinf-app-design-challenge-2026-design-the-future-of-skillinf-skillinf-1849209",
-      "source": "unstop",
-      "score": 7,
-      "deadline": "2026-12-20",
-      "tags": [
-        "hackathon",
-        "focus:off-topic"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "9210241700f2",
-      "title": "MeetAndHack Hackathon",
-      "company": "BuildX",
-      "url": "https://unstop.com/hackathons/meetandhack-hackathon-buildx-1847820",
-      "source": "unstop",
-      "score": 7,
-      "deadline": "2026-12-28",
-      "tags": [
-        "hackathon",
-        "focus:off-topic"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "d7532177471d",
-      "title": "WCE Hackathon 2027",
-      "company": "Walchand College of Engineering",
-      "url": "https://unstop.com/hackathons/wce-hackathon-2027-walchand-college-of-engineering-1844833",
-      "source": "unstop",
-      "score": 7,
-      "deadline": "2026-12-22",
-      "tags": [
-        "hackathon",
-        "focus:off-topic"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "85f85791c441",
-      "title": "NandhaKishorM/sthiti — ★175",
-      "company": "",
-      "url": "https://github.com/NandhaKishorM/sthiti",
-      "source": "github",
-      "score": 7,
-      "deadline": null,
-      "tags": [
-        "github",
-        "learning",
-        "focus:off-topic"
-      ],
-      "ai_summary": "Open‑source LLM project aligns with core interests, strong portfolio value.",
-      "action_plan": [
-        "fork repo (5 m), read docs (1 h), contribute a small feature (1‑2 w)"
-      ]
     }
   ]
 }
