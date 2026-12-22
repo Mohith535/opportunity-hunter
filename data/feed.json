@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T03:50:47Z",
+  "updated_at": "2026-12-22T04:50:46Z",
   "hunted_at": "2026-12-22T02:32:43Z",
   "items": [
     {
@@ -1287,6 +1287,25 @@
       "action_plan": []
     },
     {
+      "key": "484c3ea63807",
+      "title": "Agentic AI R&D Engineer",
+      "company": "DevTechAI.Org",
+      "url": "https://unstop.com/internships/agentic-ai-rd-engineer-devtechaiorg-1880408",
+      "source": "unstop",
+      "score": 8,
+      "deadline": "2026-12-31",
+      "tags": [
+        "internship",
+        "focus:internship"
+      ],
+      "ai_summary": "Agentic AI R&D aligns with his AI‑agent focus and offers strong portfolio.",
+      "action_plan": [
+        "Study DevTechAI project stack (1h)",
+        "Tailor resume to highlight LangChain/LLM work (2h)",
+        "Submit application and prepare 15‑day learning plan (1h)"
+      ]
+    },
+    {
       "key": "875dc5a53f88",
       "title": "Hyundai Motor Company — ADAS Perception & Machine Learning Engineering Intern",
       "company": "Hyundai Motor Company",
@@ -1773,21 +1792,6 @@
       "deadline": "2026-12-31",
       "tags": [
         "competition",
-        "focus:off-topic"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "83ca5ad5a3b7",
-      "title": "Hack Sangram",
-      "company": "Department of Information Technology, Jadavpur University",
-      "url": "https://unstop.com/hackathons/hack-sangram-kernel-10-department-of-information-technology-jadavpur-university-1823424",
-      "source": "unstop",
-      "score": 7,
-      "deadline": "2026-12-15",
-      "tags": [
-        "hackathon",
         "focus:off-topic"
       ],
       "ai_summary": "",
