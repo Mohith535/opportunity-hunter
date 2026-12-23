@@ -256575,6 +256575,50 @@
           "key": "c4626654e88d"
         }
       ]
+    },
+    {
+      "date": "2026-12-23",
+      "items": [
+        {
+          "title": "Humanoid AI Research Associate",
+          "url": "https://unstop.com/internships/humanoid-ai-research-associate-world-trade-factory-1883034",
+          "source": "unstop",
+          "description": "internship | online | Remote/WFH | Eligibility: open to: students, fresher; courses: allEngineering, btech, mtech, integrated, engOthers, bca (+5 more) | Team size: 1-1 | By World Trade Factory | World Trade Factory is hiring for Hu!manoid AI Research Associate as an intern! About the company: World Trade Factory (SKXYWTF LLC, Phoenix, USA) builds AI-powered financial intelligence products and, through Devdoot and DEV 0.0, embodied AI for humanoid and small robots. Member of the NVIDIA Inception program. Fully remote team across the US and India. What you will do? Own a scoped research module on our DEV 0.0 humanoid robotics stack (perception confidence, state estimation, grasping, locomotion or motion safety), from design note to tested code Build and run experiments in MuJoCo, Isaac Sim or Gazebo and report results honestly, including failure cases Write ROS 2 / Python components b",
+          "deadline": "2027-01-06",
+          "tags": [
+            "internship",
+            "focus:internship"
+          ],
+          "native_id": "1883034",
+          "score": 10,
+          "ai_score": 7,
+          "ai_summary": "Remote AI robotics research aligns with his AI engineering & prestige goals.",
+          "action_plan": [
+            "Week1: Read the internship brief, list required skills.",
+            "Week2: Set up MuJoCo & Isaac Sim, run sample tutorials (5h).",
+            "Week3: Draft a short research proposal on perception confidence (8h).",
+            "Week4: Submit application with proposal and a demo repo (4h)."
+          ],
+          "dimensions": {
+            "career": 8,
+            "interest": 7,
+            "prestige": 6,
+            "deadline": 5,
+            "skill": 8,
+            "time": 7,
+            "regret": true,
+            "eligible": "yes"
+          },
+          "pitch": "🏠 remote",
+          "facts": {
+            "remote": true,
+            "company": "World Trade Factory",
+            "category": "internships",
+            "region": "online"
+          },
+          "key": "b8b0798e3c27"
+        }
+      ]
     }
   ]
 }
