@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-23T01:50:43Z",
-  "hunted_at": "2026-12-22T02:32:43Z",
+  "updated_at": "2026-12-23T02:32:48Z",
+  "hunted_at": "2026-12-23T02:32:48Z",
   "items": [
     {
       "key": "91b571cb872b",
@@ -82,6 +82,27 @@
         "Gather AI research papers (2d)",
         "Contact professor for recommendation (3d)",
         "Craft tailored application (2d)"
+      ]
+    },
+    {
+      "key": "4f17ba167f12",
+      "title": "Waymo — Machine Learning Intern",
+      "company": "Waymo",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8508232",
+      "source": "internships",
+      "score": 9,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "Waymo ML intern is elite, high‑impact AI work, hard‑to‑miss deadline",
+      "action_plan": [
+        "Gather Waymo intern requirements (30m)",
+        "Polish ML portfolio (3h)",
+        "Tailor resume & cover letter (2h)",
+        "Submit before deadline (1h)"
       ]
     },
     {
@@ -1246,6 +1267,193 @@
       ]
     },
     {
+      "key": "55c74341dde2",
+      "title": "Robotics and Software Engineering Intern (remote position) - Fortune 100 brand — Oakode",
+      "company": "Oakode",
+      "url": "https://himalayas.app/companies/oakode/jobs/robotics-and-software-engineering-intern-remote-position-fortune-100-brand?utm_source=api",
+      "source": "remote",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship"
+      ],
+      "ai_summary": "Robotics + software for Fortune 100 brand, high prestige, strong AI relevance",
+      "action_plan": [
+        "Week1: study project docs, set up dev env",
+        "Week2: prototype core module",
+        "Week3: integrate with robotics API",
+        "Week4: demo to mentor, iterate"
+      ]
+    },
+    {
+      "key": "7f58245d4a7e",
+      "title": "LLM Agents Can Beat Commercial EDA Tool from Scratch",
+      "company": "",
+      "url": "https://arxiv.org/abs/2612.35488v1",
+      "source": "arxiv",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "research",
+        "focus:off-topic"
+      ],
+      "ai_summary": "Shows AI agents building real tools, high portfolio impact.",
+      "action_plan": [
+        "Read paper summary (1h)",
+        "Re‑implement a simple agent‑based EDA flow (2d)",
+        "Compare results and write blog (1d)"
+      ]
+    },
+    {
+      "key": "860822edda6b",
+      "title": "Kepler Communications — Embedded Software Engineer Intern",
+      "company": "Kepler Communications",
+      "url": "https://jobs.lever.co/kepler/a21a7ac3-806d-43c8-9429-e88b4bdeb4e7/apply",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "Embedded software at a space comms firm is elite, high‑impact for AI hardware. · ⚠ verify eligibility: Eligibility not specified; may requir",
+      "action_plan": [
+        "Check visa/work‑permit requirements (1h)",
+        "Tailor resume to embedded role (2h)",
+        "Apply via company portal (15m)"
+      ]
+    },
+    {
+      "key": "795c46234e67",
+      "title": "Tesla — Software Engineer Intern - Integration Tools",
+      "company": "Tesla",
+      "url": "https://www.tesla.com/careers/search/job/293543",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "f8db4560b82a",
+      "title": "Rolls-Royce Motorcars — Digitalization Software Developer Intern",
+      "company": "Rolls-Royce Motorcars",
+      "url": "https://jobs.bmwgroup.com/job/Woodruff-Digitalization-Software-Developer-Intern-(Summer-2027)-ID-83252/1463551533/?ats=successfactors",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "9a9cd59f795d",
+      "title": "Rolls-Royce Motorcars — Software Engineer Co-op - Data/AI",
+      "company": "Rolls-Royce Motorcars",
+      "url": "https://jobs.bmwgroup.com/job/Greenville-IT-Software-Engineer-(DataAI)-Co-Op-(Summer-2027)-Sout/1463133533/?ats=successfactors",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "1cdced951f2c",
+      "title": "Seagate Technology — Embedded Software Engineer Intern",
+      "company": "Seagate Technology",
+      "url": "https://seagatecareers.com/job/Longmont-Embedded-Software-Engineer-(Bachelor's-Level,-Summer-2027-Intern)-CO-80501/1440885900/?ats=successfactors",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "725490edaba6",
+      "title": "Seagate Technology — AFM Software and Data Analytics Development Intern",
+      "company": "Seagate Technology",
+      "url": "https://seagatecareers.com/job/Bloomington-Summer-Intern-AFM-Software-and-Data-Analytics-Development-MN/1438719100/?ats=successfactors",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "cce546de8a0d",
+      "title": "Seagate Technology — Machine Learning Intern",
+      "company": "Seagate Technology",
+      "url": "https://seagatecareers.com/job/DerryLondonderry-AI-Machine-Learning-Intern/1456355900/?ats=successfactors",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "331681e1b1fa",
+      "title": "Seagate Technology — Embedded Software Engineering Intern",
+      "company": "Seagate Technology",
+      "url": "https://seagatecareers.com/job/Longmont-Embedded-Software-Engineering-Intern-CO-80501/1440878400/?ats=successfactors",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "5a75b75210f5",
+      "title": "Seagate Technology — Software Engineer Intern - Edge Engineering, Client Software",
+      "company": "Seagate Technology",
+      "url": "https://seagatecareers.com/job/Fremont-Software-Engineering-Summer-2027-Intern-Edge-Engineering-Client-Software-CA-94536/1457786400/?ats=successfactors",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
       "key": "3b1f7859ddf7",
       "title": "Atoms — AI Research Intern",
       "company": "Atoms",
@@ -1553,214 +1761,6 @@
       "deadline": "2026-12-25",
       "tags": [
         "hackathon",
-        "focus:off-topic"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "72b7cab25bef",
-      "title": "Hackwise: The Hackathon Event | IRIS'27",
-      "company": "Indian Institute of Management (IIM), Indore",
-      "url": "https://unstop.com/hackathons/hackwise-the-hackathon-event-iris27-iris-2027-iim-indores-flagship-fest-iim-indore-1844967",
-      "source": "unstop",
-      "score": 7,
-      "deadline": "2026-12-19",
-      "tags": [
-        "hackathon",
-        "focus:off-topic"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "016dffd1a530",
-      "title": "Road Safety Hackathon 2027",
-      "company": "Indian Institute of Technology (IIT), Madras",
-      "url": "https://unstop.com/hackathons/road-safety-innovation-challenge-and-hackathon-2027-iit-madras-1849206",
-      "source": "unstop",
-      "score": 7,
-      "deadline": "2026-12-20",
-      "tags": [
-        "hackathon",
-        "focus:off-topic"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "642262a3b380",
-      "title": "UI/UX Design Challenge 2026 – Design the Future of Skillinf",
-      "company": "Skillinf",
-      "url": "https://unstop.com/hackathons/skillinf-app-design-challenge-2026-design-the-future-of-skillinf-skillinf-1849209",
-      "source": "unstop",
-      "score": 7,
-      "deadline": "2026-12-20",
-      "tags": [
-        "hackathon",
-        "focus:off-topic"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "9210241700f2",
-      "title": "MeetAndHack Hackathon",
-      "company": "BuildX",
-      "url": "https://unstop.com/hackathons/meetandhack-hackathon-buildx-1847820",
-      "source": "unstop",
-      "score": 7,
-      "deadline": "2026-12-28",
-      "tags": [
-        "hackathon",
-        "focus:off-topic"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "d7532177471d",
-      "title": "WCE Hackathon 2027",
-      "company": "Walchand College of Engineering",
-      "url": "https://unstop.com/hackathons/wce-hackathon-2027-walchand-college-of-engineering-1844833",
-      "source": "unstop",
-      "score": 7,
-      "deadline": "2026-12-22",
-      "tags": [
-        "hackathon",
-        "focus:off-topic"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "85f85791c441",
-      "title": "NandhaKishorM/sthiti — ★175",
-      "company": "",
-      "url": "https://github.com/NandhaKishorM/sthiti",
-      "source": "github",
-      "score": 7,
-      "deadline": null,
-      "tags": [
-        "github",
-        "learning",
-        "focus:off-topic"
-      ],
-      "ai_summary": "Open‑source LLM project aligns with core interests, strong portfolio value.",
-      "action_plan": [
-        "fork repo (5 m), read docs (1 h), contribute a small feature (1‑2 w)"
-      ]
-    },
-    {
-      "key": "fdad52db8ade",
-      "title": "Technology Internship",
-      "company": "Xentwin Technologies LLP",
-      "url": "https://unstop.com/internships/technology-internship-xentwin-technologies-llp-1856895",
-      "source": "unstop",
-      "score": 7,
-      "deadline": "2026-12-24",
-      "tags": [
-        "internship",
-        "focus:internship"
-      ],
-      "ai_summary": "AI‑focused internship matches his goals, near deadline, strong portfolio boost.",
-      "action_plan": [
-        "Day1: Draft tailored resume highlighting LLM projects.",
-        "Day2: Write a concise cover letter linking to TaskFlow.",
-        "Day3: Submit application before 2026‑12‑24.",
-        "Week1‑2: Prepare a 5‑min demo of a generative‑AI prototype."
-      ]
-    },
-    {
-      "key": "7efd3122f1a3",
-      "title": "Royal Bank of Canada — Machine Learning Software Engineer Co-op - Machine Learning Software Engineer",
-      "company": "Royal Bank of Canada",
-      "url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-RBC-Borealis---Machine-Learning-Software-Engineer--4-8-Months_R-0000194837-1",
-      "source": "internships",
-      "score": 7,
-      "deadline": null,
-      "tags": [
-        "internship",
-        "focus:internship",
-        "eligibility:verify"
-      ],
-      "ai_summary": "ML engineer role at RBC, aligns with AI goals, good prestige · ⚠ verify eligibility: Canadian co‑op may need work permit",
-      "action_plan": [
-        "Confirm eligibility (30m)",
-        "Build ML project showcase (2d)",
-        "Apply (1h)"
-      ]
-    },
-    {
-      "key": "e7b0fd56d693",
-      "title": "Commonwealth of Massachusetts — AI Engineering Co-op Intern",
-      "company": "Commonwealth of Massachusetts",
-      "url": "https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=260007U1",
-      "source": "internships",
-      "score": 7,
-      "deadline": null,
-      "tags": [
-        "internship",
-        "focus:internship",
-        "eligibility:verify"
-      ],
-      "ai_summary": "AI Engineering co‑op at MA govt, strong AI relevance, good resume value",
-      "action_plan": [
-        "Research MA AI projects (2h)",
-        "Customize cover letter (2h)",
-        "Apply (1h)",
-        "Mock interview (3h)"
-      ]
-    },
-    {
-      "key": "f149589557a6",
-      "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
-      "company": "",
-      "url": "https://arxiv.org/abs/2612.19018v1",
-      "source": "arxiv",
-      "score": 7,
-      "deadline": null,
-      "tags": [
-        "research",
-        "focus:off-topic"
-      ],
-      "ai_summary": "Cutting‑edge LLM memory research aligns with his AI agent focus.",
-      "action_plan": [
-        "Read the arXiv paper (2h)",
-        "Implement a small prototype (1 week)",
-        "Write a blog post linking to TaskFlow (2d)"
-      ]
-    },
-    {
-      "key": "836968502485",
-      "title": "Software Engineering Intern, Android (Summer 2027) — Robinhood",
-      "company": "Robinhood",
-      "url": "https://boards.greenhouse.io/robinhood/jobs/8142961?t=gh_src=&gh_jid=8142961",
-      "source": "ats",
-      "score": 7,
-      "deadline": null,
-      "tags": [
-        "internship",
-        "focus:internship",
-        "eligibility:verify"
-      ],
-      "ai_summary": "Robinhood SE internship offers strong resume signal and building experience. · ⚠ verify eligibility: US work‑authorization not specified",
-      "action_plan": [
-        "Check visa eligibility (30m)",
-        "Tailor resume to Android dev (1h)",
-        "Submit application (15m)"
-      ]
-    },
-    {
-      "key": "a3a56c5f560c",
-      "title": "Vision Based Rover Autonomy Workshop",
-      "company": "Indian Institute of Space Science and Technology (IIST), Kerala",
-      "url": "https://unstop.com/workshops-webinars/vision-based-rover-autonomy-workshop-indian-institute-of-space-science-and-technology-iist-kerala-1825094",
-      "source": "unstop",
-      "score": 7,
-      "deadline": "2026-12-21",
-      "tags": [
-        "workshop",
         "focus:off-topic"
       ],
       "ai_summary": "",
