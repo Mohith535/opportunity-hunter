@@ -256745,6 +256745,131 @@
           "key": "e18e675f91ca"
         }
       ]
+    },
+    {
+      "date": "2026-12-23",
+      "items": [
+        {
+          "title": "Forward Deployed Ai Engineer Internship",
+          "url": "https://unstop.com/internships/forward-deployed-ai-engineer-intern-ai-agents-full-stack-automation-tecavy-1885156",
+          "source": "unstop",
+          "description": "internship | online | Location: Pune | Remote/WFH | Eligibility: open to: students, fresher | Team size: 1-1 | By Tecavy | About Tecavy Tecavy is an emerging AI technology startup building an intelligent Marketing OS that helps businesses discover new customers, capture leads, automate customer engagement, qualify prospects and convert marketing opportunities into measurable business growth. Our vision is to bring marketing intelligence, AI agents, campaign automation and customer engagement into one unified operating system. We are building practical AI solutions that solve real business problems rather than simply adding AI to existing software. About the Role We are looking for a curious, technically strong and execution-oriented Forward Deployed AI Engineer Intern who enjoys building products, solving comple",
+          "deadline": "2027-01-06",
+          "tags": [
+            "internship",
+            "focus:internship"
+          ],
+          "native_id": "1885156",
+          "score": 10,
+          "ai_score": 8,
+          "ai_summary": "Builds AI agents at a fast‑growing startup, strong portfolio boost.",
+          "action_plan": [
+            "Week 1: Update resume with TaskFlow, apply via unstop.",
+            "Week 2: Prepare a 5‑min demo of an AI agent you built.",
+            "Week 3: Attend virtual interview, ask about mentorship."
+          ],
+          "dimensions": {
+            "career": 8,
+            "interest": 9,
+            "prestige": 5,
+            "deadline": 6,
+            "skill": 8,
+            "time": 7,
+            "regret": true,
+            "eligible": "yes"
+          },
+          "pitch": "🏠 remote",
+          "facts": {
+            "remote": true,
+            "cities": [
+              "Pune"
+            ],
+            "company": "Tecavy",
+            "category": "internships",
+            "region": "online"
+          },
+          "key": "b5d158711683"
+        },
+        {
+          "title": "Artifical Inteligence Internship",
+          "url": "https://unstop.com/internships/artifical-inteligence-intern-inlighnx-global-pvt-ltd-1884992",
+          "source": "unstop",
+          "description": "internship | online | Pay: Rs 22,000-28,000/month | Remote/WFH | Eligibility: open to: students | Team size: 1-1 | By InLighnX Global Pvt. Ltd. | Role Overview We’re looking for a motivated fresher to join as an Artificial Intelligence Intern and help build, test, and document AI-powered features and automation workflows. You’ll work alongside engineers and product teammates on practical datasets, model experimentation, and LLM/API integrations. Key Responsibilities Clean, preprocess, and organize datasets for training, evaluation, and retrieval workflows. Assist in building, testing, and tuning ML models, prompts, or AI-assisted prototypes. Support API integrations (e.g., REST APIs, LLM endpoints) and basic workflow automation. Evaluate AI outputs for accuracy, consistency, latency, and edge-case failures. Maintain clear technical no",
+          "deadline": "2027-01-06",
+          "tags": [
+            "internship",
+            "focus:internship"
+          ],
+          "native_id": "1884992",
+          "score": 8,
+          "ai_score": 7,
+          "ai_summary": "Hands‑on LLM/API work, decent skill growth but lower brand signal.",
+          "action_plan": [
+            "Day 1: Tailor CV highlighting Nova and TaskFlow.",
+            "Day 2: Write a short cover letter linking to your AI projects.",
+            "Day 3: Submit application; set reminder for interview prep."
+          ],
+          "dimensions": {
+            "career": 7,
+            "interest": 8,
+            "prestige": 4,
+            "deadline": 6,
+            "skill": 7,
+            "time": 6,
+            "eligible": "yes"
+          },
+          "pitch": "💰 ₹28,000/month\n🏠 remote",
+          "facts": {
+            "pay_min": 22000,
+            "pay_max": 28000,
+            "remote": true,
+            "company": "InLighnX Global Pvt. Ltd.",
+            "category": "internships",
+            "region": "online"
+          },
+          "key": "54c8ae16203d"
+        },
+        {
+          "title": "Automation Internship",
+          "url": "https://unstop.com/internships/automation-internship-inlighnx-global-pvt-ltd-1884998",
+          "source": "unstop",
+          "description": "internship | online | Pay: Rs 18,000-26,000/month | Remote/WFH | Eligibility: open to: students; courses: btech, bca, mca1, mca, msc, bsc | Team size: 1-1 | By InLighnX Global Pvt. Ltd. | InLighnX Global Pvt. Ltd. is hiring for the role of Automation Intern We are looking for a curious, hands-on fresher to join as an AI Agent & Automation Intern. You will help design, build, and test autonomous AI workflows, tool-calling agents, and end-to-end business process automations that connect LLMs with real-world APIs, databases, and internal tools. Key Responsibilities: Agentic Workflow Development: Build multi-step AI agents using frameworks like LangGraph, CrewAI, AutoGen, or OpenAI/Anthropic tool-calling APIs. No-Code / Low-Code Automation: Design and maintain automated pipelines connecting apps, webhooks, and LLMs using n8n, Make, or Zapier. RAG & Knowledge Integration: Set up d",
+          "deadline": "2027-01-06",
+          "tags": [
+            "internship",
+            "focus:internship"
+          ],
+          "native_id": "1884998",
+          "score": 8,
+          "ai_score": 8,
+          "ai_summary": "Focus on AI agents & automation aligns with top interests and portfolio.",
+          "action_plan": [
+            "Day 1: Draft resume section on AI agent projects.",
+            "Day 2: Create a 2‑page portfolio of LangGraph/CrewAI demos.",
+            "Day 3: Submit; schedule mock interview on agent workflow design."
+          ],
+          "dimensions": {
+            "career": 8,
+            "interest": 9,
+            "prestige": 5,
+            "deadline": 6,
+            "skill": 9,
+            "time": 6,
+            "regret": true,
+            "eligible": "yes"
+          },
+          "pitch": "💰 ₹26,000/month\n🏠 remote",
+          "facts": {
+            "pay_min": 18000,
+            "pay_max": 26000,
+            "remote": true,
+            "company": "InLighnX Global Pvt. Ltd.",
+            "category": "internships",
+            "region": "online"
+          },
+          "key": "31b380bec275"
+        }
+      ]
     }
   ]
 }
