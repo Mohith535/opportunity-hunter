@@ -256663,6 +256663,88 @@
           "key": "03dea5bb2d3c"
         }
       ]
+    },
+    {
+      "date": "2026-12-23",
+      "items": [
+        {
+          "title": "Machine Learning Internship",
+          "url": "https://unstop.com/internships/machine-learning-internship-inlighnx-global-pvt-ltd-1885003",
+          "source": "unstop",
+          "description": "internship | online | Pay: Rs 20,000-28,000/month | Remote/WFH | Eligibility: open to: students, fresher; courses: btech, mtech, bca, mca, mca1, bsc (+1 more) | Team size: 1-1 | By InLighnX Global Pvt. Ltd. | InLighnX Global Pvt. Ltd. is hiring for the role of Machine Learning Intern Job Description Role Overview: We are looking for a motivated fresher to join as an Applied AI & Machine Learning Intern. Unlike pure research roles, this internship focuses on bridging machine learning, foundation models, and software engineering—taking models and AI pipelines from notebooks into real, user-facing product features. Key Responsibilities: End-to-End ML & AI Prototyping: Build, fine-tune, and benchmark classical ML models (classification, regression, recommendation) alongside modern LLM/vision pipelines. Data Pipelines & Feature Engineering: Collect, clean, label, and transform structured, text, or ima",
+          "deadline": "2027-01-06",
+          "tags": [
+            "internship",
+            "focus:internship"
+          ],
+          "native_id": "1885003",
+          "score": 10,
+          "ai_score": 7,
+          "ai_summary": "Remote ML intern matches his AI building focus and adds resume weight.",
+          "action_plan": [
+            "Read internship posting (1h)",
+            "Prepare resume highlighting ML projects (2h)",
+            "Submit application (30m)",
+            "Follow up email (15m)"
+          ],
+          "dimensions": {
+            "career": 7,
+            "interest": 9,
+            "prestige": 5,
+            "deadline": 6,
+            "skill": 8,
+            "time": 6,
+            "eligible": "yes"
+          },
+          "pitch": "💰 ₹28,000/month\n🏠 remote",
+          "facts": {
+            "pay_min": 20000,
+            "pay_max": 28000,
+            "remote": true,
+            "company": "InLighnX Global Pvt. Ltd.",
+            "category": "internships",
+            "region": "online"
+          },
+          "key": "0453a178b00c"
+        },
+        {
+          "title": "QuEra Computing — Applied AI Engineer Intern",
+          "url": "https://job-boards.greenhouse.io/queracomputinginc/jobs/5519208008",
+          "source": "internships",
+          "description": "internship | QuEra Computing | Boston, MA | N/A | Other",
+          "deadline": null,
+          "tags": [
+            "internship",
+            "focus:internship",
+            "eligibility:verify"
+          ],
+          "native_id": "a0a02532-ec0f-424b-9525-a75261511079",
+          "score": 8,
+          "ai_score": 7,
+          "ai_summary": "QuEra AI role offers high‑impact AI work and strong resume signal. · ⚠ verify eligibility: US work visa likely required for Indian student",
+          "action_plan": [
+            "Verify US visa sponsorship (30m)",
+            "Highlight quantum/AI projects in CV (1h)",
+            "Submit application (15m)"
+          ],
+          "dimensions": {
+            "career": 8,
+            "interest": 8,
+            "prestige": 7,
+            "deadline": 2,
+            "skill": 8,
+            "time": 5,
+            "eligible": "unclear",
+            "elig_note": "US work visa likely required for Indian student"
+          },
+          "pitch": "📍 Boston, Ma",
+          "facts": {
+            "company": "QuEra Computing",
+            "location": "Boston, MA"
+          },
+          "key": "e18e675f91ca"
+        }
+      ]
     }
   ]
 }
