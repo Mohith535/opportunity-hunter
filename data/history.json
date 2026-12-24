@@ -256870,6 +256870,86 @@
           "key": "31b380bec275"
         }
       ]
+    },
+    {
+      "date": "2026-12-24",
+      "items": [
+        {
+          "title": "Evolve Technology — Machine Learning Engineer Intern - Edge AI & Model Optimization",
+          "url": "https://apply.workable.com/evolv-technology/j/46D1F60503/apply",
+          "source": "internships",
+          "description": "internship | Evolve Technology | Waltham, MA | Summer 2027 | Other",
+          "deadline": null,
+          "tags": [
+            "internship",
+            "focus:internship",
+            "eligibility:verify"
+          ],
+          "native_id": "356b3ff2-59b5-4d06-a6c4-be249e8c1f65",
+          "score": 8,
+          "ai_score": 7,
+          "ai_summary": "Edge AI matches core interests and adds strong portfolio value · ⚠ verify eligibility: US internship may need CPT; eligibility uncertain",
+          "action_plan": [
+            "Verify CPT eligibility (1h)",
+            "Build a tiny edge‑AI demo (2d)",
+            "Apply with demo link (1h)"
+          ],
+          "dimensions": {
+            "career": 7,
+            "interest": 8,
+            "prestige": 7,
+            "deadline": 2,
+            "skill": 8,
+            "time": 6,
+            "regret": true,
+            "eligible": "unclear",
+            "elig_note": "US internship may need CPT; eligibility uncertain"
+          },
+          "pitch": "📍 Waltham, Ma",
+          "facts": {
+            "company": "Evolve Technology",
+            "location": "Waltham, MA"
+          },
+          "key": "46e5c17dc911"
+        },
+        {
+          "title": "Amii — Machine Learning Resident",
+          "url": "https://amii.bamboohr.com/careers/263/",
+          "source": "internships",
+          "description": "internship | Amii | Calgary, AB, Canada | N/A | Other",
+          "deadline": null,
+          "tags": [
+            "internship",
+            "focus:internship",
+            "eligibility:verify"
+          ],
+          "native_id": "b50f4d26-841a-476a-98d8-75cb0a0627d4",
+          "score": 8,
+          "ai_score": 8,
+          "ai_summary": "AMII resident is elite AI research role, high prestige and irreversibility",
+          "action_plan": [
+            "Read AMII resident criteria (1h)",
+            "Prepare research statement (2d)",
+            "Submit application (1h)"
+          ],
+          "dimensions": {
+            "career": 9,
+            "interest": 9,
+            "prestige": 9,
+            "deadline": 3,
+            "skill": 9,
+            "time": 7,
+            "regret": true,
+            "eligible": "yes"
+          },
+          "pitch": "📍 Calgary, Ab, Canada",
+          "facts": {
+            "company": "Amii",
+            "location": "Calgary, AB, Canada"
+          },
+          "key": "f986a570c0e7"
+        }
+      ]
     }
   ]
 }
