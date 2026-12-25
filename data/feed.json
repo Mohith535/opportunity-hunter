@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T16:50:47Z",
+  "updated_at": "2026-12-25T01:50:44Z",
   "hunted_at": "2026-12-24T02:33:00Z",
   "items": [
     {
@@ -1649,114 +1649,24 @@
       ]
     },
     {
-      "key": "363bb2a8b129",
-      "title": "First Orbit — Build using Kepler",
-      "company": "AI Charge labs",
-      "url": "https://unstop.com/hackathons/first-orbit-build-using-kepler-ai-charge-labs-1856637",
-      "source": "unstop",
-      "score": 7,
-      "deadline": "2026-12-29",
+      "key": "f5f8eb546d2d",
+      "title": "Amii — Machine Learning Resident",
+      "company": "Amii",
+      "url": "https://amii.bamboohr.com/careers/266/",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
       "tags": [
-        "hackathon",
-        "focus:off-topic"
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
       ],
-      "ai_summary": "AI‑model hackathon using Kepler matches his builder mindset and AI focus; deadline tight, hard to redo.",
+      "ai_summary": "Amii residency is elite ML research, strong resume signal if eligible · ⚠ verify eligibility: May require graduate/research status",
       "action_plan": [
-        "Register 12/5 (5 min)",
-        "Set up Kepler & model keys 12/6 (2 h)",
-        "Prototype core feature 12/7‑12/20 (20 h)",
-        "Submit by 12/29"
+        "1. Verify eligibility criteria (1h)",
+        "2. Gather research samples (2d)",
+        "3. Submit application (1h)"
       ]
-    },
-    {
-      "key": "4ab99a5c6564",
-      "title": "Sherlock'D : A Detective-Themed CTF Challenge",
-      "company": "R.V. College of Engineering (RVCE), Bangalore",
-      "url": "https://unstop.com/hackathons/sherlockd-a-detective-themed-capture-the-flag-challenge-rv-college-of-engineering-rvce-bangalore-1847407",
-      "source": "unstop",
-      "score": 7,
-      "deadline": "2026-12-18",
-      "tags": [
-        "hackathon",
-        "focus:off-topic"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "ab59fb267b17",
-      "title": "Web & Coding Basics",
-      "company": "NIMBLUX",
-      "url": "https://unstop.com/quiz/web-coding-basics-nimblux-1857835",
-      "source": "unstop",
-      "score": 7,
-      "deadline": "2026-12-31",
-      "tags": [
-        "competition",
-        "focus:off-topic"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "83ca5ad5a3b7",
-      "title": "Hack Sangram",
-      "company": "Department of Information Technology, Jadavpur University",
-      "url": "https://unstop.com/hackathons/hack-sangram-kernel-10-department-of-information-technology-jadavpur-university-1823424",
-      "source": "unstop",
-      "score": 7,
-      "deadline": "2026-12-15",
-      "tags": [
-        "hackathon",
-        "focus:off-topic"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "0cdac4081791",
-      "title": "Dashboard Dynasty (Excel+Power Bi)",
-      "company": "IPS Business School (IPSBS), Jaipur",
-      "url": "https://unstop.com/competitions/dashboard-dynasty-excelpower-bi-zephyr-2026-ips-business-school-ipsbs-jaipur-1856163",
-      "source": "unstop",
-      "score": 7,
-      "deadline": "2026-12-17",
-      "tags": [
-        "competition",
-        "focus:off-topic"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "e8202d6437fa",
-      "title": "Craft N Code (UP)",
-      "company": "International Institute of Information Technology (IIIT), Bhubaneswar",
-      "url": "https://unstop.com/hackathons/craft-n-code-up-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iiit-bhu-1730325",
-      "source": "unstop",
-      "score": 7,
-      "deadline": "2026-12-31",
-      "tags": [
-        "hackathon",
-        "focus:off-topic"
-      ],
-      "ai_summary": "",
-      "action_plan": []
-    },
-    {
-      "key": "808bcde60a21",
-      "title": "Elite Coders Winter of Code 2026 | Campus Ambassador Program",
-      "company": "Gautam Buddha University (GBU), Greater Noida",
-      "url": "https://unstop.com/quiz/elite-coders-winter-of-code-2026-campus-ambassador-program-gautam-buddha-university-gbu-greater-noida-1853956",
-      "source": "unstop",
-      "score": 7,
-      "deadline": "2026-12-20",
-      "tags": [
-        "competition",
-        "focus:off-topic"
-      ],
-      "ai_summary": "",
-      "action_plan": []
     },
     {
       "key": "ca15b31ce7dc",
@@ -1772,6 +1682,99 @@
       ],
       "ai_summary": "",
       "action_plan": []
+    },
+    {
+      "key": "72b7cab25bef",
+      "title": "Hackwise: The Hackathon Event | IRIS'27",
+      "company": "Indian Institute of Management (IIM), Indore",
+      "url": "https://unstop.com/hackathons/hackwise-the-hackathon-event-iris27-iris-2027-iim-indores-flagship-fest-iim-indore-1844967",
+      "source": "unstop",
+      "score": 7,
+      "deadline": "2026-12-19",
+      "tags": [
+        "hackathon",
+        "focus:off-topic"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "016dffd1a530",
+      "title": "Road Safety Hackathon 2027",
+      "company": "Indian Institute of Technology (IIT), Madras",
+      "url": "https://unstop.com/hackathons/road-safety-innovation-challenge-and-hackathon-2027-iit-madras-1849206",
+      "source": "unstop",
+      "score": 7,
+      "deadline": "2026-12-20",
+      "tags": [
+        "hackathon",
+        "focus:off-topic"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "642262a3b380",
+      "title": "UI/UX Design Challenge 2026 – Design the Future of Skillinf",
+      "company": "Skillinf",
+      "url": "https://unstop.com/hackathons/skillinf-app-design-challenge-2026-design-the-future-of-skillinf-skillinf-1849209",
+      "source": "unstop",
+      "score": 7,
+      "deadline": "2026-12-20",
+      "tags": [
+        "hackathon",
+        "focus:off-topic"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "9210241700f2",
+      "title": "MeetAndHack Hackathon",
+      "company": "BuildX",
+      "url": "https://unstop.com/hackathons/meetandhack-hackathon-buildx-1847820",
+      "source": "unstop",
+      "score": 7,
+      "deadline": "2026-12-28",
+      "tags": [
+        "hackathon",
+        "focus:off-topic"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "d7532177471d",
+      "title": "WCE Hackathon 2027",
+      "company": "Walchand College of Engineering",
+      "url": "https://unstop.com/hackathons/wce-hackathon-2027-walchand-college-of-engineering-1844833",
+      "source": "unstop",
+      "score": 7,
+      "deadline": "2026-12-22",
+      "tags": [
+        "hackathon",
+        "focus:off-topic"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "85f85791c441",
+      "title": "NandhaKishorM/sthiti — ★175",
+      "company": "",
+      "url": "https://github.com/NandhaKishorM/sthiti",
+      "source": "github",
+      "score": 7,
+      "deadline": null,
+      "tags": [
+        "github",
+        "learning",
+        "focus:off-topic"
+      ],
+      "ai_summary": "Open‑source LLM project aligns with core interests, strong portfolio value.",
+      "action_plan": [
+        "fork repo (5 m), read docs (1 h), contribute a small feature (1‑2 w)"
+      ]
     }
   ]
 }

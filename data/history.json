@@ -258957,6 +258957,48 @@
           "key": "770411f868d5"
         }
       ]
+    },
+    {
+      "date": "2026-12-25",
+      "items": [
+        {
+          "title": "Amii — Machine Learning Resident",
+          "url": "https://amii.bamboohr.com/careers/266/",
+          "source": "internships",
+          "description": "internship | Amii | Calgary, AB, Canada | N/A | Other",
+          "deadline": null,
+          "tags": [
+            "internship",
+            "focus:internship",
+            "eligibility:verify"
+          ],
+          "native_id": "a1672279-5f9a-41c8-baeb-07835fc3980d",
+          "score": 8,
+          "ai_score": 8,
+          "ai_summary": "Amii residency is elite ML research, strong resume signal if eligible · ⚠ verify eligibility: May require graduate/research status",
+          "action_plan": [
+            "1. Verify eligibility criteria (1h)",
+            "2. Gather research samples (2d)",
+            "3. Submit application (1h)"
+          ],
+          "dimensions": {
+            "career": 9,
+            "interest": 9,
+            "prestige": 8,
+            "deadline": 0,
+            "skill": 9,
+            "time": 6,
+            "eligible": "unclear",
+            "elig_note": "May require graduate/research status"
+          },
+          "pitch": "📍 Calgary, Ab, Canada",
+          "facts": {
+            "company": "Amii",
+            "location": "Calgary, AB, Canada"
+          },
+          "key": "f5f8eb546d2d"
+        }
+      ]
     }
   ]
 }
