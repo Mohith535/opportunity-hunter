@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T04:50:52Z",
+  "updated_at": "2026-12-25T11:50:39Z",
   "hunted_at": "2026-12-25T02:32:51Z",
   "items": [
     {
@@ -1763,19 +1763,24 @@
       "action_plan": []
     },
     {
-      "key": "ca15b31ce7dc",
-      "title": "AI AGENT HACKATHON 2026",
-      "company": "Cosmicraft Labs",
-      "url": "https://unstop.com/hackathons/ai-agent-hackathon-2026-cosmicraft-labs-1852831",
-      "source": "unstop",
-      "score": 7,
-      "deadline": "2026-12-25",
+      "key": "8c5db7af19ac",
+      "title": "Stanford University — Research in Energy of Computing in AI & Scientific Applications Intern",
+      "company": "Stanford University",
+      "url": "https://careersearch.stanford.edu/hcmUI/CandidateExperience/en/sites/Stanford/job/202053",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
       "tags": [
-        "hackathon",
-        "focus:off-topic"
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
       ],
-      "ai_summary": "",
-      "action_plan": []
+      "ai_summary": "Elite Stanford AI research, strong resume boost, aligns with AI agent goals",
+      "action_plan": [
+        "Week 1: Draft CV highlighting TaskFlow, Nova, AI projects",
+        "Week 2: Write concise motivation letter linking to Stanford AI focus",
+        "Week 3: Gather two professor references, submit application"
+      ]
     }
   ]
 }
