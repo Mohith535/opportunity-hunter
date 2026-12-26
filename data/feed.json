@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-25T11:50:39Z",
-  "hunted_at": "2026-12-25T02:32:51Z",
+  "updated_at": "2026-12-26T02:32:50Z",
+  "hunted_at": "2026-12-26T02:32:50Z",
   "items": [
     {
       "key": "91b571cb872b",
@@ -103,65 +103,6 @@
         "Polish ML portfolio (3h)",
         "Tailor resume & cover letter (2h)",
         "Submit before deadline (1h)"
-      ]
-    },
-    {
-      "key": "6bd163fbaf6b",
-      "title": "Moss Inference Hackathon (Bengaluru Edition): Build Sub-200ms AI Agents.",
-      "company": "HiDevs",
-      "url": "https://unstop.com/hackathons/moss-inference-hackathon-bengaluru-edition-build-sub-200ms-ai-agents-moss-inference-hackathon-blr-hidevs-1856898",
-      "source": "unstop",
-      "score": 8,
-      "deadline": "2027-01-19",
-      "tags": [
-        "hackathon",
-        "focus:off-topic"
-      ],
-      "ai_summary": "Directly matches AI agents interest, high prestige, tight deadline",
-      "action_plan": [
-        "Day0: join WhatsApp group, read specs",
-        "Day1-2: prototype sub‑200ms agent",
-        "Day3-4: optimize latency",
-        "Day5: final demo and submit"
-      ]
-    },
-    {
-      "key": "1e623f06960e",
-      "title": "AI Agent Engineer Internship",
-      "company": "GoAified",
-      "url": "https://unstop.com/internships/ai-agent-engineer-internship-goaified-1860675",
-      "source": "unstop",
-      "score": 8,
-      "deadline": "2026-12-27",
-      "tags": [
-        "internship",
-        "focus:internship"
-      ],
-      "ai_summary": "AI agent internship aligns with core goals and prestige",
-      "action_plan": [
-        "Update resume with AI projects (2 days)",
-        "Submit application (1 day)",
-        "Prepare interview mock (3 days)"
-      ]
-    },
-    {
-      "key": "880ed68d1d4d",
-      "title": "Rockwell Automation — Robotics Research Co-op - Physical AI",
-      "company": "Rockwell Automation",
-      "url": "https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Waterloo-Ontario-Canada/Co-op--Robotics-Research---Physical-AI--Summer-2027-_R26-9110",
-      "source": "internships",
-      "score": 8,
-      "deadline": null,
-      "tags": [
-        "internship",
-        "focus:internship",
-        "eligibility:verify"
-      ],
-      "ai_summary": "Robotics/Physical AI research at Rockwell, strong AI relevance, elite signal",
-      "action_plan": [
-        "Read recent Rockwell AI papers (2h)",
-        "Contact professor for referral (1h)",
-        "Submit tailored application (1h)"
       ]
     },
     {
@@ -1781,6 +1722,62 @@
         "Week 2: Write concise motivation letter linking to Stanford AI focus",
         "Week 3: Gather two professor references, submit application"
       ]
+    },
+    {
+      "key": "ad10fbfb60b4",
+      "title": "Siemens — Research Intern - Scientific Machine Learning for Physics and Simulation",
+      "company": "Siemens",
+      "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/530519",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "Top‑tier Siemens research aligns with AI/ML and offers elite signal. · ⚠ verify eligibility: US remote may need work authorization",
+      "action_plan": [
+        "Check visa/work eligibility (30m)",
+        "Contact recruiter for clarification (1h)",
+        "Prepare research statement (2h)"
+      ]
+    },
+    {
+      "key": "01844abe0249",
+      "title": "Siemens — Research Intern - Machine Learning for Electronics Design Automation",
+      "company": "Siemens",
+      "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/530520",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "Similar high‑impact research role; missing it hurts long‑term AI career. · ⚠ verify eligibility: US remote may need work authorization",
+      "action_plan": [
+        "Verify eligibility (30m)",
+        "Gather relevant ML project work (1h)",
+        "Submit application with research proposal (2h)"
+      ]
+    },
+    {
+      "key": "0ecf62a4b77c",
+      "title": "Lockheed Martin — Software Engineer Intern - Space",
+      "company": "Lockheed Martin",
+      "url": "https://lockheedmartin.eightfold.ai/careers/job/996477854794",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "",
+      "action_plan": []
     }
   ]
 }
