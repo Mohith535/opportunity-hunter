@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-27T03:50:39Z",
-  "hunted_at": "2026-12-27T02:32:25Z",
+  "updated_at": "2026-12-28T02:33:13Z",
+  "hunted_at": "2026-12-28T02:33:13Z",
   "items": [
     {
       "key": "91b571cb872b",
@@ -21,26 +21,6 @@
         "3d: Gather recommendation letters",
         "1w: Submit application",
         "Follow‑up after 2 weeks"
-      ]
-    },
-    {
-      "key": "9fefe6909f7e",
-      "title": "Microsoft — Applied Scientist Intern - Conversational Agents",
-      "company": "Microsoft",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557138158",
-      "source": "internships",
-      "score": 9,
-      "deadline": null,
-      "tags": [
-        "internship",
-        "focus:internship",
-        "eligibility:verify"
-      ],
-      "ai_summary": "Microsoft Applied Scientist intern on conversational agents aligns perfectly with goals",
-      "action_plan": [
-        "Study Microsoft AI research (2d)",
-        "Prepare system design portfolio (1w)",
-        "Submit application (1h)"
       ]
     },
     {
@@ -103,109 +83,6 @@
         "Polish ML portfolio (3h)",
         "Tailor resume & cover letter (2h)",
         "Submit before deadline (1h)"
-      ]
-    },
-    {
-      "key": "d72b1ffbbd71",
-      "title": "Amii — Machine Learning Resident",
-      "company": "Amii",
-      "url": "https://amii.bamboohr.com/careers/258/",
-      "source": "internships",
-      "score": 8,
-      "deadline": null,
-      "tags": [
-        "internship",
-        "focus:internship",
-        "eligibility:verify"
-      ],
-      "ai_summary": "AMII ML Residency offers elite research, international exposure, strong AI focus",
-      "action_plan": [
-        "Read residency description (1h)",
-        "Contact mentor for fit (2d)",
-        "Prepare research proposal (1w)",
-        "Submit application (2h)"
-      ]
-    },
-    {
-      "key": "d1f183d5f44e",
-      "title": "Microsoft — Research Intern - AI GPU Optimization for Inference",
-      "company": "Microsoft",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557138831",
-      "source": "internships",
-      "score": 8,
-      "deadline": null,
-      "tags": [
-        "internship",
-        "focus:internship",
-        "eligibility:verify"
-      ],
-      "ai_summary": "Research intern on GPU optimization, high prestige, strong AI engineering relevance",
-      "action_plan": [
-        "Read recent GPU inference papers (2d)",
-        "Create demo of optimization (1w)",
-        "Apply (1h)"
-      ]
-    },
-    {
-      "key": "759d73057b6b",
-      "title": "Meta — Research Scientist Intern - Physical Foundational Model",
-      "company": "Meta",
-      "url": "https://www.metacareers.com/jobs/2220426085498247",
-      "source": "internships",
-      "score": 8,
-      "deadline": null,
-      "tags": [
-        "internship",
-        "focus:internship",
-        "eligibility:verify"
-      ],
-      "ai_summary": "Meta research intern on foundational models, elite signal, directly matches interests.",
-      "action_plan": [
-        "Read paper on physical foundational models (1h)",
-        "Prepare research‑focused resume (2h)",
-        "Draft project summary (1h)",
-        "Apply (30m)"
-      ]
-    },
-    {
-      "key": "d0679bbf2e1d",
-      "title": "Meta — Research Science Intern - Optimization and ML",
-      "company": "Meta",
-      "url": "https://www.metacareers.com/jobs/1209043004893414",
-      "source": "internships",
-      "score": 8,
-      "deadline": null,
-      "tags": [
-        "internship",
-        "focus:internship",
-        "eligibility:verify"
-      ],
-      "ai_summary": "Meta optimization/ML research, high prestige and skill growth, aligns with ML focus.",
-      "action_plan": [
-        "Identify relevant ML projects (1h)",
-        "Update CV with optimization work (1h)",
-        "Write targeted cover letter (1h)",
-        "Submit (15m)"
-      ]
-    },
-    {
-      "key": "9a53f510bef3",
-      "title": "Artificial Intelligence Internship",
-      "company": "Xtragrad Technologie Private Limited",
-      "url": "https://unstop.com/internships/artificial-intelligence-internship-xtragrad-technologie-private-limited-1865618",
-      "source": "unstop",
-      "score": 8,
-      "deadline": "2026-12-29",
-      "tags": [
-        "internship",
-        "focus:internship"
-      ],
-      "ai_summary": "AI‑focused internship, deadline soon, good portfolio builder",
-      "action_plan": [
-        "Read internship brief (15m)",
-        "Map past AI work to tasks (1h)",
-        "Submit application (30m)",
-        "Prepare quick demo (2h)"
       ]
     },
     {
@@ -1762,6 +1639,102 @@
       "title": "STMicroelectronics — Hardware and Software Design Intern - Lab Validation & Characterization Engineering",
       "company": "STMicroelectronics",
       "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173723228",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "cbf44c598bb4",
+      "title": "STMicroelectronics — Software Algorithm Embedded Intern - Algorithm Development Engineering",
+      "company": "STMicroelectronics",
+      "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173723238",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "eeb95b5eacae",
+      "title": "STMicroelectronics — Embedded Software Sensor Algorithm Intern - Algorithm Developer Engineer",
+      "company": "STMicroelectronics",
+      "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173723240",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "1618da3b887e",
+      "title": "STMicroelectronics — Product Validation AI Engineering Intern - Validation & Characterization Engineering",
+      "company": "STMicroelectronics",
+      "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173820266",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "0b1d65bf5b04",
+      "title": "STMicroelectronics — ML&AI for Image Defect search and management Intern - Advanced R&D",
+      "company": "STMicroelectronics",
+      "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173843235",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "f7e3e893b740",
+      "title": "RevSpring — Software Co-op",
+      "company": "RevSpring",
+      "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d0798f66af0179905b7890010b&id=8a7885a8a1f5f45301a20a87aadf7526",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "13a18e153b89",
+      "title": "Americo Financial Life and Annuity — Software Development Intern",
+      "company": "Americo Financial Life and Annuity",
+      "url": "https://americo.clearcompany.com/careers/jobs/6f5dc318-050b-f2ae-129e-8cfcfe2cd202/apply",
       "source": "internships",
       "score": 8,
       "deadline": null,
