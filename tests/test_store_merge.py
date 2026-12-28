@@ -86,14 +86,17 @@ class _Resp:
         if self.status_code >= 400:
             raise store_requests.HTTPError(str(self.status_code))
 import requests as store_requests
-calls = []
+calls, urls = [], []
 def fake_get(url, timeout=None, headers=None):
+    urls.append(url)
     calls.append((url.rsplit("/", 1)[-1], (headers or {}).get("If-None-Match")))
     if (headers or {}).get("If-None-Match") == '"v1"':
         return _Resp(304)
     return _Resp(200, cloud if url.endswith("history.json") else {"items": {}}, '"v1"' if url.endswith("history.json") else "")
 _g = store_requests.get
 store_requests.get = fake_get
+os.environ.pop("GITHUB_REPOSITORY", None)
+os.environ["OH_CLOUD_REPO"] = "someone/their-fork"
 try:
     first = store.pull_cloud()
     second = store.pull_cloud()
@@ -109,6 +112,26 @@ finally:
     store_requests.get = _g
 check("7. offline: one log line, no crash, the local file untouched",
       "could not merge" in offline and len(json.loads(config.HISTORY_FILE.read_text(encoding="utf-8"))["runs"]) == 3)
+
+# 8-11 (#5): a fork merges ITS OWN cloud copy, never Mohith535's. The URL used to be hard-coded.
+check("8. the merge reads the repo it is told to, not Mohith535's",
+      urls and all("/someone/their-fork/main/data/" in u for u in urls)
+      and not any("Mohith535" in u for u in urls), urls)
+check("9. a fork's origin remote names the fork (https and ssh)",
+      store.repo_from_remote("https://github.com/someone/their-fork.git") == "someone/their-fork"
+      and store.repo_from_remote("git@github.com:someone/their-fork.git") == "someone/their-fork"
+      and store.repo_from_remote("https://gitlab.com/a/b.git") is None)
+del os.environ["OH_CLOUD_REPO"]
+_o = store._origin_url
+store._origin_url = lambda: "git@github.com:someone/their-fork.git"
+check("10. with no setting, the clone's own origin decides", store.cloud_repo() == "someone/their-fork",
+      store.cloud_repo())
+store._origin_url = lambda: ""
+n = len(urls)
+skipped = store.pull_cloud()
+store._origin_url = _o
+check("11. no GitHub repo at all: the merge is skipped and nothing is downloaded",
+      "skipped" in skipped and len(urls) == n, skipped)
 
 print("=" * 72)
 for name, ok, detail in R:

@@ -7,6 +7,9 @@ already canonicalizes URLs and prefers source-native IDs.
 """
 
 import json
+import os
+import re
+import subprocess
 from datetime import date, datetime, timezone
 
 import config
@@ -135,8 +138,40 @@ def write_feed(limit: int = 100, hunted: bool = False) -> None:
 # of the cloud's 142 runs (among them 21 Oct's Microsoft India interns, 9/10) and held 22 of its own —
 # laptop hunts sharing 10–93% of their items with that day's cloud run, so real runs, not stale copies.
 # Merging is a union, so nothing either side found is lost.
-CLOUD_RAW = "https://raw.githubusercontent.com/Mohith535/opportunity-hunter/main/data/"
+#
+# WHICH repo's copy (28 Dec 2026, #5). This was hard-coded to Mohith535/opportunity-hunter, so a fork's
+# laptop sync merged HIS history and seen items into its own, and everything he had already seen was
+# deduplicated away for them. The repo is now read, in order, from OH_CLOUD_REPO, from GITHUB_REPOSITORY
+# (set inside Actions), and from this clone's `origin` remote, because a fork's origin is the fork.
+# If none of them names a GitHub repo, there is nothing to merge from, so the merge is skipped.
 ETAG_FILE = config.DATA_DIR / ".cloud_etag"
+_REPO = re.compile(r"[\w.-]+/[\w.-]+")
+
+
+def _origin_url() -> str:
+    try:
+        return subprocess.run(["git", "-C", str(config.BASE_DIR), "remote", "get-url", "origin"],
+                              capture_output=True, text=True, timeout=10).stdout.strip()
+    except (OSError, subprocess.SubprocessError):
+        return ""
+
+
+def repo_from_remote(url: str) -> str | None:
+    """'https://github.com/a/b.git' or 'git@github.com:a/b.git' -> 'a/b'; anything else -> None."""
+    m = re.search(r"github\.com[:/]([\w.-]+/[\w.-]+?)(?:\.git)?/?$", (url or "").strip())
+    return m.group(1) if m else None
+
+
+def cloud_repo() -> str | None:
+    for value in (os.environ.get("OH_CLOUD_REPO", ""), os.environ.get("GITHUB_REPOSITORY", "")):
+        if _REPO.fullmatch(value.strip()):
+            return value.strip()
+    return repo_from_remote(_origin_url())
+
+
+def cloud_raw() -> str | None:
+    repo = cloud_repo()
+    return f"https://raw.githubusercontent.com/{repo}/main/data/" if repo else None
 
 
 def _run_sig(run: dict) -> tuple:
@@ -188,16 +223,19 @@ def pull_cloud() -> str:
     """Merge the cloud's history + seen into the laptop's copies. Downloads only when the cloud's
     history changed (ETag). One line for the log; never raises."""
     import requests  # noqa: PLC0415
+    raw = cloud_raw()
+    if not raw:
+        return "[data] no GitHub repo to merge from (set OH_CLOUD_REPO=owner/repo); skipped the merge"
     head = {"User-Agent": config.USER_AGENT}
     try:
         etag = ETAG_FILE.read_text(encoding="utf-8").strip() if ETAG_FILE.exists() else ""
-        r = requests.get(CLOUD_RAW + "history.json", timeout=60,
+        r = requests.get(raw + "history.json", timeout=60,
                          headers={**head, **({"If-None-Match": etag} if etag else {})})
         if r.status_code == 304:
             return "[data] the cloud's history has not changed"
         r.raise_for_status()
         theirs = r.json()
-        s = requests.get(CLOUD_RAW + "seen_items.json", timeout=60, headers=head)
+        s = requests.get(raw + "seen_items.json", timeout=60, headers=head)
         seen = s.json() if s.status_code == 200 else None
         before, after = merge_in(theirs, seen)
         if r.headers.get("ETag"):
