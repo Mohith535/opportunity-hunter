@@ -1,5 +1,7 @@
 # Opportunity Hunter
 
+[![tests](https://github.com/Mohith535/opportunity-hunter/actions/workflows/tests.yml/badge.svg)](https://github.com/Mohith535/opportunity-hunter/actions/workflows/tests.yml)
+
 > **Stop scrolling for opportunities. Make opportunities find you.**
 
 Every day, the best hackathons, internships, fellowships, research, and coding contests get posted across a dozen platforms — and the good ones get missed simply because nobody can check them all. **Opportunity Hunter flips that around:** it scans everything for you, filters the noise, scores what's left by relevance and urgency **with an LLM that judges against *your* profile**, and delivers only the signal — then lets you **act on it with one tap** from a chat bot that runs 24/7 in the cloud.

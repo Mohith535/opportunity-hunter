@@ -178,8 +178,16 @@ check("23. no target = no adjustment", target.apply(pool) == 0 and [i.score for 
 
 # 24 - describe() is honest about how long is left
 set_target()
+import config
+_public = config.PUBLIC_LOGS  # True on GitHub Actions, where describe() must not leak the target
+config.PUBLIC_LOGS = False
 d = target.describe()
 check("24. describe reports the window", "70d left" in d or "d left" in d, d)
+config.PUBLIC_LOGS = True
+d = target.describe()
+check("24b. on a public log (GitHub Actions) describe() hides the target",
+      d.startswith("private target active") and "d left" not in d, d)
+config.PUBLIC_LOGS = _public
 
 # ── the "software sales" false positive (same live run) ──────────────────────────────────
 from filters.scorer import score_item
