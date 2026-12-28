@@ -46,6 +46,9 @@ python tests/test_scorer.py                                         # one file
 for t in tests/test_*.py; do python "$t" > /dev/null || echo "FAILED: $t"; done   # all of them
 ```
 
+`tests/test_render.py` and `tests/test_voice.py` also need `pip install -r requirements-resume.txt`.
+GitHub Actions runs every test file on each pull request (`.github/workflows/tests.yml`).
+
 If you change logic, add a check that fails without your change.
 
 ## Pull requests
