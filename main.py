@@ -31,18 +31,21 @@ from notifiers.desktop import send_desktop
 from notifiers.ntfy import send_phone
 from sources import available_sources, get_sources
 from taskflow import integration
-from util import log, safe_fetch
+from util import fetch_status, log, report_degraded
 
 
 def _gather(source_names):
-    """Fetch from each enabled source, counting how many succeeded."""
+    """Fetch from each enabled source, counting how many succeeded, and name the ones that didn't."""
     sources = get_sources(source_names)
-    items, ok = [], 0
+    items, ok, degraded = [], 0, {}
     for name, fetch_fn in sources.items():
-        results = safe_fetch(name, fetch_fn)
-        if results:
+        results, status = fetch_status(name, fetch_fn)
+        if status == "ok":
             ok += 1
+        else:
+            degraded[name] = status
         items.extend(results)
+    report_degraded(degraded, len(sources))
     return items, ok, len(sources)
 
 
