@@ -229,7 +229,11 @@ Local-first by design. Behavioural signals from the task manager are read **only
 
 ## Contributing
 
-Adding a new source takes one file + one registry line. PRs welcome.
+Adding a new source takes one file plus one registry line. [CONTRIBUTING.md](CONTRIBUTING.md) walks through it, along with local setup and the tests. Security problems go through the private route in [SECURITY.md](SECURITY.md).
+
+## License
+
+[MIT](LICENSE)
 
 ---
 
