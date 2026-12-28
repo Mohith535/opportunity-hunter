@@ -1,0 +1,35 @@
+name: New source
+description: Suggest a site Opportunity Hunter should read.
+labels: ["enhancement"]
+body:
+  - type: input
+    id: site
+    attributes:
+      label: Site and URL
+    validations:
+      required: true
+  - type: textarea
+    id: surfaces
+    attributes:
+      label: What it would surface
+      description: Hackathons, internships, programs, contests, papers... and roughly how many a week.
+    validations:
+      required: true
+  - type: dropdown
+    id: access
+    attributes:
+      label: How it can be read
+      options:
+        - Official API
+        - RSS or Atom feed
+        - JSON the site already loads
+        - HTML only (scraping)
+        - Not sure
+    validations:
+      required: true
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: Terms
+      options:
+        - label: I checked that the site's terms allow reading it automatically.
