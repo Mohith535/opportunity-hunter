@@ -5,19 +5,21 @@
 Every day, the best hackathons, internships, fellowships, research, and coding contests get posted across a dozen platforms — and the good ones get missed simply because nobody can check them all. **Opportunity Hunter flips that around:** it scans everything for you, filters the noise, scores what's left by relevance and urgency **with an LLM that judges against *your* profile**, and delivers only the signal — then lets you **act on it with one tap** from a chat bot that runs 24/7 in the cloud.
 
 ```
-   15 SOURCES               FILTER · LLM SCORE · TUNE            DELIVER + ACT
+   14 SOURCES               FILTER · LLM SCORE · TUNE            DELIVER + ACT
  ┌───────────────┐        ┌───────────────────────────┐      ┌──────────────────────┐
  │ ArXiv         │        │  relevance filter          │  ┌─▶│ 📱 Phone digest        │
  │ GitHub        │        │        ↓                   │  │  │   ntfy · Telegram      │
  │ Hacker News   │        │  LLM score (regret-aware,  │  │  └──────────────────────┘
  │ Devpost       │ ─────▶ │  model-agnostic) + rules   │──┤  ┌──────────────────────┐
  │ Devfolio      │  ~700  │        ↓                   │  ├─▶│ 🤖 Telegram bot         │
- │ Reddit        │  items │  dedup · offload-aware tune │  │  │  tap · /ask · /coach   │
+ │ HackerEarth   │  items │  dedup · offload-aware tune │  │  │  tap · /ask · /coach   │
  │ clist · MLH   │  /run  │        ↓                   │  │  └──────────────────────┘
  │ Unstop        │        │  policy: notify / propose  │  │  ┌──────────────────────┐
  │ Programs ⭐   │        └───────────────────────────┘  └─▶│ ✅ TaskFlow (one tap)  │
  │ Internships ✓ │                                          └──────────────────────┘
  │ Company boards│
+ │ Hack2Skill    │
+ │ Remote roles  │
  └───────────────┘
 ```
 
@@ -33,17 +35,17 @@ Opportunity Hunter inverts the model. It **scans them for you, filters the noise
 
 A modular Python pipeline built around a single normalized `Opportunity` data model. Source collectors (each isolated, so one failure never takes down the run) feed a keyword relevance filter, then an **LLM scorer that ranks each item against a personal profile**, then deduplication, then a policy layer that decides what to notify and what to propose. It runs **fully autonomously in the cloud via GitHub Actions on a daily schedule** — laptop-independent, with dedup state committed back to the repo so it resumes exactly where it left off.
 
-Engineering deliberately handled real-world fragility: dead RSS feeds were swapped for JSON APIs, Reddit's datacenter-IP blocks were beaten with an RSS-first fallback, changed site markup was re-scraped resiliently, and aggregator listings are **independently verified** (dead links dropped) before they ever reach you.
+Engineering deliberately handled real-world fragility: dead RSS feeds were swapped for JSON APIs, changed site markup was re-scraped resiliently, and aggregator listings are **independently verified** (dead links dropped) before they ever reach you. When Reddit shut its feeds in November 2026, the source was retired rather than scraped against Reddit's terms.
 
 ```mermaid
 flowchart LR
-    subgraph S["🌐 15 Sources"]
+    subgraph S["🌐 14 Sources"]
         direction TB
         A1[ArXiv] & A2[GitHub] & A3[Hacker News]
-        A4[Devpost] & A5[Devfolio] & A6[Reddit]
+        A4[Devpost] & A5[Devfolio]
         A7[clist.by] & A8[MLH] & A9[Unstop]
         A10["Flagship Programs ⭐"] & A11["Internships (verified) ✓"]
-                A12[HackerEarth] & A13[Hack2Skill] & A14["Company boards"] & A15["Remote roles"]
+        A12[HackerEarth] & A13[Hack2Skill] & A14["Company boards"] & A15["Remote roles"]
     end
     S --> F["🔎 Relevance filter<br/>keyword match vs. profile"]
     F --> SC["🧠 LLM score 0–10<br/>regret-aware · model-agnostic<br/>(rule scorer as fallback)"]
@@ -148,7 +150,7 @@ When an LLM key is present, the **multi-dimensional LLM score takes over** (the 
 
 ## Status & roadmap
 
-**Phase 1 — Collect & Rank ✅ (shipped):** 15 sources live and proven in the cloud, relevance filtering, urgency scoring, deduplication, dual desktop/phone notifications, and injection-safe task-manager integration — all end to end.
+**Phase 1 — Collect & Rank ✅ (shipped):** 14 sources live and proven in the cloud, relevance filtering, urgency scoring, deduplication, dual desktop/phone notifications, and injection-safe task-manager integration — all end to end.
 
 **Phase 2 — Intelligence & Control ✅ (shipped):** model-agnostic LLM scoring (with rule-based fallback), taste-learning, offload-aware tuning + a permission gate, and a full **two-way Telegram bot** — inline-button actions, the conversational `/ask`, the `/coach` gap-analysis, ✍️ tap-to-draft, and `/report` — running always-on as a **Cloudflare Worker**.
 
@@ -156,7 +158,7 @@ When an LLM key is present, the **multi-dimensional LLM score takes over** (the 
 
 ```mermaid
 flowchart LR
-    P1["✅ Phase 1 — Collect & Rank<br/>15 sources · filter · score · dedup<br/>notify · TaskFlow · cloud automation"]
+    P1["✅ Phase 1 — Collect & Rank<br/>14 sources · filter · score · dedup<br/>notify · TaskFlow · cloud automation"]
     P2["✅ Phase 2 — Intelligence & Control<br/>model-agnostic LLM scoring · taste-learning<br/>two-way Telegram bot · /ask · /coach · ✍️ draft<br/>always-on Cloudflare Worker"]
     P3["🔜 Phase 3 — Assistant<br/>unified assistant · visual Mini App"]
     P1 --> P2 --> P3
@@ -174,18 +176,17 @@ flowchart LR
 | 3 | **Hacker News** | Top tech stories | Firebase API | Concurrent fetch |
 | 4 | **Devpost** | Global hackathons | JSON API | Real deadlines + prizes |
 | 5 | **Devfolio** | Hackathons (India-heavy) | JSON API | Real deadlines, India-focused |
-| 6 | **Reddit** | r/MachineLearning · r/developersIndia | RSS-first | Beats datacenter-IP 403s |
-| 7 | **clist.by** | Competitive-programming contests | API v4 | Free key required |
-| 8 | **MLH** | Major League Hacking events | Resilient HTML scrape | Re-scraped after markup change |
-| 9 | **Unstop** | Hackathons · internships · scholarships (India) | JSON API | India-focused |
-| 10 | **Flagship Programs** ⭐ | Curated elite programs (GSoC, Outreachy, MLH Fellowship, Amazon ML School, Google/Microsoft/NVIDIA…) | Curated watchlist + Deadline Radar | Never goes stale; LLM ranks them |
-| 11 | **Internships** ✓ | AI/ML/SWE internships aggregator | SimplifyJobs feed + independent liveness verifier | Dead links dropped before they reach you |
-| 12 | **HackerEarth** | Live and upcoming hackathons and hiring challenges | Public JSON API | No key; hiring challenges are filed as jobs, not hackathons |
-| 13 | **Hack2Skill** | Events with registration still open (many Google-backed builds in India) | Public JSON API | No key; a paid ticket is flagged on the card |
-| 14 | **Company career boards** | Intern, new-grad and research roles from the `ats_companies.json` watchlist | Public ATS JSON APIs (Greenhouse, Ashby, Lever, …) | No key or auth; student-relevant roles only |
-| 15 | **Remote roles** | Intern and entry-level remote roles open to India or worldwide | Himalayas API | No key; credited "via Himalayas", apply link unchanged |
+| 6 | **clist.by** | Competitive-programming contests | API v4 | Free key required |
+| 7 | **MLH** | Major League Hacking events | Resilient HTML scrape | Re-scraped after markup change |
+| 8 | **Unstop** | Hackathons · internships · scholarships (India) | JSON API | India-focused |
+| 9 | **Flagship Programs** ⭐ | Curated elite programs (GSoC, Outreachy, MLH Fellowship, Amazon ML School, Google/Microsoft/NVIDIA…) | Curated watchlist + Deadline Radar | Never goes stale; LLM ranks them |
+| 10 | **Internships** ✓ | AI/ML/SWE internships aggregator | SimplifyJobs feed + independent liveness verifier | Dead links dropped before they reach you |
+| 11 | **HackerEarth** | Live and upcoming hackathons and hiring challenges | Public JSON API | No key; hiring challenges are filed as jobs, not hackathons |
+| 12 | **Hack2Skill** | Events with registration still open (many Google-backed builds in India) | Public JSON API | No key; a paid ticket is flagged on the card |
+| 13 | **Company career boards** | Intern, new-grad and research roles from the `ats_companies.json` watchlist | Public ATS JSON APIs (Greenhouse, Ashby, Lever, …) | No key or auth; student-relevant roles only |
+| 14 | **Remote roles** | Intern and entry-level remote roles open to India or worldwide | Himalayas API | No key; credited "via Himalayas", apply link unchanged |
 
-One more source is registered but not in the daily set: `unstop_jobs` (Unstop internships and jobs only) runs in the hourly fresh-postings watcher, so the daily run reads the 15 sources above.
+One more source is registered but not in the daily set: `unstop_jobs` (Unstop internships and jobs only) runs in the hourly fresh-postings watcher, so the daily run reads the 14 sources above.
 
 Each source is one `fetch()` function registered in [`sources/`](sources/) and wrapped so a single failure never crashes the run — **adding a new source is one file plus one registry line.**
 
