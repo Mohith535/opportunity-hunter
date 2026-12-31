@@ -290,6 +290,15 @@ check("9i. ...and its 'pursuing a Master's or a Doctorate' rules a bachelor's st
 check("9c. ...but 'a Master's or Bachelor's degree' does not",
       text_rules("Currently pursuing a Master's or Bachelor's degree in Computer Science.", C) == []
       and text_rules("Students pursuing B.Tech or M.Tech are welcome.", C) == [])
+# Microsoft's "Product Management INTERN", India, read 31 Dec: no verdict at all, because it spells the degree out.
+check("9j. 'pursuing a Master of Business Administration (MBA)' is an MBA role",
+      text_rules("Required Qualifications (RQs):\n- Currently pursuing a Master of Business Administration (MBA)", C)
+      == [(NO, "for students pursuing an MBA")])
+check("9k. ...a Master of Science is a master's, unless a bachelor's is accepted, also on its own '- OR' line",
+      [l for l, _ in text_rules("Currently pursuing a Master of Science in Computer Science.", C)] == [NO]
+      and text_rules("Pursuing a Master of Science or Bachelor of Science in Computer Science.", C) == []
+      and text_rules("- Currently pursuing a Master of Science in Computer Science\n- OR Bachelor's Degree in Computer Science", C) == []
+      and text_rules("- Currently pursuing a Master's Degree in Computer Science\n\n- OR currently pursuing a Bachelor's Degree", C) == [])
 check("9d. EA packs read EA's own posting", "avature" in A._ATS
       and A.ats_native({"native_id": "avature:jobs.ea.com/en_US/careers:216036"}).startswith("avature:"))
 
