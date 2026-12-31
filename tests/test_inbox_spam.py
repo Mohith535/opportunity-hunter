@@ -138,6 +138,37 @@ check("3g. fee words alone don't fire (a hackathon entry fee is real); beside 'i
       scan_mod.scam_tell("Hackathon 2026", "registration fee: ₹250 per team") == ""
       and scan_mod.scam_tell("Internship selection", "pay the refundable training fee of ₹399") == "it charges a fee"
       and "Interested" in scan_mod.scam_tell("Internship", "drop \"Interested\" — comment Interested on our post"))
+# 31 Dec 2026: three of the five live Unstop internships it flagged said the OPPOSITE — "has no joining fees",
+# "No joining fee.", "No application or training fees". The same rule triages his inbox.
+check("3h. a fee that is denied is no fee",
+      all(scan_mod.scam_tell("Internship", s) == "" for s in (
+          "The internship is performance-based, has no joining fees or hidden fees.",
+          "Referral bonuses only; no fixed salary or stipend. No joining fee.",
+          "Unpaid internship (no stipend or salary). No application or training fees.",
+          "We do not charge any registration fee from interns.")))
+check("3i. ...while a fee that is asked still fires, a 'no' in an earlier sentence notwithstanding",
+      scan_mod.scam_tell("Full Stack Web Development Internship",
+                         "No experience needed. A training fee of ₹6,000 is payable by candidates.") == "it charges a fee"
+      and scan_mod.scam_tell("Industry Training & Internship Program",
+                             "Scholarship slot fees range from ₹8,000 to ₹12,000 and are non-refundable.") == "it charges a fee")
+
+# The same tell on LISTINGS (main._flag_fees): employment kinds only — a hackathon's entry fee is real.
+import main as M  # noqa: E402
+from models import Opportunity  # noqa: E402
+paid = Opportunity("Full Stack Web Development Internship", "https://u/1", "unstop",
+                   "A training fee of ₹6,000 is payable by candidates.", tags=["internship"])
+paid.score, paid.ai_score, paid.ai_summary = 8, 6, "Good stack"
+hack = Opportunity("CodeZen India 2026 - National Hackathon", "https://u/2", "unstop",
+                   "Shortlisted teams pay a registration fee of ₹199.", tags=["hackathon"])
+hack.score = 7
+fine = Opportunity("AI Engineer Internship", "https://u/3", "unstop", "No joining fee. Stipend ₹20,000.", tags=["internship"])
+fine.score, fine.ai_score = 8, 8
+n = M._flag_fees([paid, hack, fine])
+check("3j. a paid 'internship' listing drops to 2/10, is tagged fee-risk and says why on its card",
+      n == 1 and paid.score == 2 and paid.ai_score == 2 and "fee-risk" in paid.tags
+      and paid.ai_summary.startswith("⚠ Likely pay-to-work: it charges a fee"), (n, paid.score, paid.ai_score, paid.ai_summary))
+check("3k. a hackathon's entry fee and a 'no joining fee' internship are left alone",
+      hack.score == 7 and "fee-risk" not in hack.tags and fine.ai_score == 8 and "fee-risk" not in fine.tags)
 
 # 4 - the page says it out loud
 from inbox.render import _build_data, render_html  # noqa: E402

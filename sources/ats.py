@@ -54,6 +54,8 @@ _BROWSER = {"User-Agent": f"Mozilla/5.0 (compatible; {config.USER_AGENT})", "Acc
 # A board that cannot answer inside the budget is skipped and named in the log, never silently.
 BOARD_BUDGET_SEC = 25
 BOARD_MAX_BYTES = 16 * 1024 * 1024    # OpenAI's Ashby board was 13.5 MB on 21 Oct (3 s to fetch); 8 MB skipped it
+RETRY_WAIT_SEC = 8         # after a 429 that names no Retry-After
+RETRY_MAX_WAIT_SEC = 20    # a longer Retry-After is not waited for: the board is skipped and named, as before
 
 
 def _get_json(url: str, budget: float = BOARD_BUDGET_SEC, body: dict | None = None, text: bool = False):
@@ -64,8 +66,24 @@ def _get_json(url: str, budget: float = BOARD_BUDGET_SEC, body: dict | None = No
     company worth waiting for can raise its own budget (`"budget": 120` in ats_companies.json)
     without every other board paying for it."""
     hdr = _BROWSER if (body is not None or text or "careers.microsoft" in url) else _HEADERS
-    r = (requests.post(url, json=body, headers=hdr, timeout=config.REQUEST_TIMEOUT, stream=True) if body is not None
-         else requests.get(url, headers=hdr, timeout=config.REQUEST_TIMEOUT, stream=True))
+
+    def send():
+        return (requests.post(url, json=body, headers=hdr, timeout=config.REQUEST_TIMEOUT, stream=True)
+                if body is not None else requests.get(url, headers=hdr, timeout=config.REQUEST_TIMEOUT, stream=True))
+
+    r = send()
+    if r.status_code == 429:
+        # 31 Dec 2026: Adobe, Intel, NVIDIA (Workday) and Microsoft answered 429 in most cloud runs, yet not in
+        # all of them (14:50 UTC: Intel only), and never from the laptop — a limit that lifts, so wait and ask
+        # once more. Boards fetch in parallel, so the wait holds up only this one.
+        try:
+            wait = float(r.headers.get("Retry-After") or RETRY_WAIT_SEC)
+        except ValueError:                       # an HTTP-date: not worth parsing for one retry
+            wait = RETRY_WAIT_SEC
+        if wait <= RETRY_MAX_WAIT_SEC:
+            r.close()
+            time.sleep(wait)
+            r = send()
     try:
         r.raise_for_status()
         started, size, chunks = time.monotonic(), 0, []

@@ -450,6 +450,31 @@ def _fold_copies(items: list) -> tuple[list, int]:
     return out, len(items) - len(out)
 
 
+def _flag_fees(items: list) -> int:
+    """A job or internship that charges the candidate (a "training fee", "registration fee", a refundable
+    deposit) drops to 2/10, is tagged fee-risk and says why on its card. The same tells the inbox uses
+    (inbox.scan.scam_tell); a hackathon's entry fee is real, so only employment kinds are judged. Measured
+    31 Dec: 2 such listings in 9,824 — "Industry Training & Internship Program" (₹8,000–12,000, non-
+    refundable) and a Full Stack internship with a ₹6,000 training fee, which the model had scored 5/10."""
+    from filters import target as _t
+    from inbox.scan import scam_tell
+    n = 0
+    for it in items:
+        if focus.kind_of(it) not in _t.EMPLOYMENT_KINDS:
+            continue
+        why = scam_tell(it.title, it.description or "")
+        if not why:
+            continue
+        it.score = min(it.score, 2)
+        if it.ai_score >= 0:
+            it.ai_score = min(it.ai_score, 2)
+        if "fee-risk" not in it.tags:
+            it.tags.append("fee-risk")
+        it.ai_summary = (f"⚠ Likely pay-to-work: {why}" + (f" · {it.ai_summary}" if it.ai_summary else ""))[:140]
+        n += 1
+    return n
+
+
 def _drop_ineligible(items: list) -> tuple[list, dict]:
     """(items he can apply to, {category: count} of the ones he cannot). A no-op without a career
     profile: the verdict needs his graduation year and course, and in a fresh clone of this public
@@ -489,6 +514,10 @@ def _drop_ineligible(items: list) -> tuple[list, dict]:
 
 FULL_CHECK = ("msft:", "google:", "avature:", "workday:")   # boards whose listing is only a title
 FULL_CHECK_MAX = 10                                          # calls a run: these sites rate-limit
+# Greenhouse / Lever / Ashby postings — behind SimplifyJobs AND the company boards — have public JSON APIs and
+# their own budget. Measured 31 Dec: 17 of 27 such postings ruled him out in words the listing never carried.
+OPEN_ATS = ("gh", "lever", "ashby")
+OPEN_CHECK_MAX = 25
 
 
 def _check_full_postings(items: list) -> tuple[list, list]:
@@ -497,30 +526,39 @@ def _check_full_postings(items: list) -> tuple[list, list]:
     Only new items pay for this, at most FULL_CHECK_MAX calls; a failed fetch keeps the item.
     Returns (kept, dropped). The caller marks the dropped ones seen: re-read daily, the same Adobe
     roles would take the 10 calls every morning and no newer role would ever be checked."""
-    if not any(str(it.native_id or "").startswith(FULL_CHECK) for it in items):
-        return items, []
     import time
     try:
-        from resume.apply import _candidate, _profile, eligibility_of, fetch_full_jd
+        from resume.apply import _candidate, _profile, ats_native, eligibility_of, fetch_full_jd
     except ImportError:
+        return items, []
+
+    def lane(it) -> str:
+        native = str(it.native_id or "")
+        if native.startswith(FULL_CHECK):
+            return "slow"
+        return "open" if ats_native({"native_id": native, "url": it.url}).split(":", 1)[0] in OPEN_ATS else ""
+
+    lanes = {id(it): lane(it) for it in items}
+    if not any(lanes.values()):
         return items, []
     prof = _profile()
     if not prof.get("education"):
         return items, []
     cand = _candidate(prof)
-    kept, dropped, calls = [], [], 0
-    for it in items:
-        native = str(it.native_id or "")
-        if native.startswith(FULL_CHECK) and calls < FULL_CHECK_MAX:
-            if native.startswith("msft:") and calls:
-                time.sleep(3)                    # two quick calls got "Please try again later" (22 Oct)
-            calls += 1
-            full = fetch_full_jd(it.to_dict())
-            if full and eligibility_of(it.to_dict(), full, cand).level == "NO":
-                dropped.append(it)
-                continue
-        kept.append(it)
-    return kept, dropped
+    left = {"slow": FULL_CHECK_MAX, "open": OPEN_CHECK_MAX}
+    no = set()
+    for it in sorted(items, key=lambda i: i.score, reverse=True):     # the cap goes to the best first
+        ln = lanes[id(it)]
+        if not ln or left[ln] <= 0:
+            continue
+        if str(it.native_id or "").startswith("msft:") and left["slow"] < FULL_CHECK_MAX:
+            time.sleep(3)                        # two quick calls got "Please try again later" (22 Oct)
+        left[ln] -= 1
+        d = it.to_dict()
+        full = fetch_full_jd(d)
+        if full and eligibility_of(d, full, cand).level == "NO":
+            no.add(id(it))
+    return [i for i in items if id(i) not in no], [i for i in items if id(i) in no]
 
 
 # The hourly watcher (--fresh, 4 Nov): the sources whose boards say WHEN a role was posted.
@@ -655,6 +693,11 @@ def run(source_names=None, test=False, fresh=False):
     if new_items:
         from taskflow import prefs
         prefs.apply_downweight(new_items)
+
+    # 4d2. A job that charges the candidate is no job: capped after the model, so its score can't undo it.
+    fees = _flag_fees(new_items)
+    if fees:
+        log(f"[fees] {fees} listing(s) charge the candidate — capped at 2/10, tagged fee-risk")
 
     # 4d-fresh. The model has now read them: a role it scores below HIGH is no alert (4 Nov dry run: all five
     # rule-score picks came back 6/10 or lower). Not marked seen, so the daily run still ranks them.

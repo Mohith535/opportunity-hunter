@@ -95,6 +95,48 @@ try:
 finally:
     ats._get_json = real_get
 
+# ── 31 Dec 2026: Adobe, Intel and NVIDIA (Workday) answered 429 in 10 of 10 daily cloud runs, Microsoft in 7,
+# but not always in the hourly runs (14:50 UTC: only Intel) — a limit that comes and goes, not a block.
+class _Raw:
+    def __init__(self, code, body=b'{"ok": 1}', headers=None):
+        self.status_code, self._b, self.headers = code, body, headers or {}
+    def raise_for_status(self):
+        if self.status_code >= 400:
+            raise ats.requests.HTTPError(str(self.status_code), response=self)
+    def iter_content(self, n): yield self._b
+    def close(self): pass
+def scripted(*resps):
+    seq, sent = list(resps), []
+    def go(url, **k):
+        sent.append(url)
+        return seq.pop(0)
+    return go, sent
+slept = []
+_real = (ats.requests.get, ats.requests.post, ats.time.sleep)
+ats.time.sleep = slept.append
+try:
+    ats.requests.get, sent = scripted(_Raw(429, headers={"Retry-After": "3"}), _Raw(200))
+    check("6b. a board's 429 is waited out once (its Retry-After), then asked again",
+          real_get("https://x/jobs") == {"ok": 1} and slept == [3.0] and len(sent) == 2, (slept, sent))
+    slept.clear()
+    ats.requests.post, sent = scripted(_Raw(429), _Raw(429))
+    try:
+        real_get("https://x/wday/cxs/t/s/jobs", body={"limit": 20})
+        raised = False
+    except ats.requests.HTTPError:
+        raised = True
+    check("6c. one retry only, after a short default wait when no Retry-After is given; a second 429 raises",
+          raised and len(sent) == 2 and slept == [ats.RETRY_WAIT_SEC], (raised, sent, slept))
+    slept.clear()
+    ats.requests.get, sent = scripted(_Raw(429, headers={"Retry-After": "600"}))
+    try:
+        real_get("https://x/jobs")
+    except ats.requests.HTTPError:
+        pass
+    check("6d. a Retry-After longer than the cap is not waited for", slept == [] and len(sent) == 1, (slept, sent))
+finally:
+    ats.requests.get, ats.requests.post, ats.time.sleep = _real
+
 # ── eligibility from the title, where these boards state the degree
 C = Candidate()
 check("7a. 'PhD Intern' is not for a bachelor's student", [l for l, _ in title_rules("Software Engineering PhD Intern, Summer 2027", C)] == [NO])

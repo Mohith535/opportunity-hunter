@@ -148,11 +148,6 @@
     },
     {
       "platform": "ashby",
-      "slug": "deel",
-      "name": "Deel"
-    },
-    {
-      "platform": "ashby",
       "slug": "elevenlabs",
       "name": "ElevenLabs"
     },
@@ -227,8 +222,8 @@
       "name": "Binance"
     },
     {
-      "platform": "lever",
-      "slug": "kraken",
+      "platform": "ashby",
+      "slug": "kraken.com",
       "name": "Kraken"
     },
     {
