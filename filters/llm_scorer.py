@@ -26,6 +26,7 @@ from __future__ import annotations
 
 import json
 import re
+import time
 
 import requests
 
@@ -194,14 +195,32 @@ def _call(provider: dict, prompt: str, json_mode: bool = True,
         body["response_format"] = {"type": "json_object"}
     if "gpt-oss" in str(provider.get("model", "")):
         body["reasoning_effort"] = "low"        # Groq's documented knob for its gpt-oss models
-    try:
-        resp = requests.post(url, headers=headers, json=body, timeout=config.LLM_TIMEOUT)
-        resp.raise_for_status()
-    except requests.HTTPError:
-        # Some providers/models reject response_format — retry once without it.
-        body.pop("response_format", None)
-        resp = requests.post(url, headers=headers, json=body, timeout=config.LLM_TIMEOUT)
-        resp.raise_for_status()
+    body.update(provider.get("extra") or {})     # per-provider knobs, e.g. "don't think" (config.LLM_PROVIDERS)
+
+    def post():
+        return requests.post(url, headers=headers, json=body, timeout=config.LLM_TIMEOUT)
+
+    resp = post()
+    if resp.status_code == 429:
+        # Wait out a short limit (Groq's tokens-per-minute) once; a long one (its requests-per-day) sits the
+        # provider out for the run. Before 31 Dec a 429 was resent at once, which was refused again: every
+        # daily run since at least 5 Dec lost its first batch of 8 — the 8 best items by rule score.
+        try:
+            wait = float(resp.headers.get("retry-after", ""))
+        except ValueError:
+            wait = None
+        kind = _limit_kind(getattr(resp, "text", "")) or "rate limit"
+        if wait is not None and wait <= config.LLM_RETRY_MAX_WAIT:
+            log(f"[llm] {provider['name']} 429 ({kind}) — waiting {wait:g}s, then once more")
+            time.sleep(wait)
+            resp = post()
+        elif wait is not None:
+            _DEAD.add(provider["name"])
+            log(f"[llm] {provider['name']} 429 ({kind}), retry in {wait:g}s — skipped for the rest of this run")
+    elif resp.status_code in (400, 422) and "response_format" in body:
+        body.pop("response_format")              # some providers/models reject response_format
+        resp = post()
+    resp.raise_for_status()
     data = resp.json()
     choice = data["choices"][0]
     if info is not None:
@@ -220,6 +239,13 @@ REASONING_HEADROOM = 1200
 # log tried groq (404: its default model was retired), cerebras (402) and openrouter (429) again on
 # EVERY call; a dead one is now skipped for the rest of the run.
 _DEAD: set[str] = set()
+
+
+def _limit_kind(text: str) -> str:
+    """Which limit a 429 names ("tokens per minute", "requests per day"), from Groq's error message. Only
+    that phrase is logged: the message also carries the organisation id, and the cloud log is public."""
+    m = re.search(r"on (tokens|requests) per (minute|day)", text or "")
+    return f"{m.group(1)} per {m.group(2)}" if m else ""
 
 
 def _live_providers() -> list:

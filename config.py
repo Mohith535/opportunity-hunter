@@ -196,15 +196,20 @@ LLM_PROVIDERS = [
      "api_key": GROQ_API_KEY,
      "model": os.environ.get("OH_GROQ_MODEL", "openai/gpt-oss-120b")},
     # NVIDIA sits right after Groq so it catches Groq's rate-limits with a strong, reliable free model.
+    # "extra" goes into the request body. Both fallbacks are reasoning models: measured 31 Dec 2026 on a real
+    # batch, each spent all 3,000 tokens thinking and returned nothing (finish "length", 0/8 parsed) — so the
+    # chain had one working provider. With thinking off: 8/8 parsed in 13 s on each.
     {"name": "nvidia", "base_url": "https://integrate.api.nvidia.com/v1",
      "api_key": NVIDIA_API_KEY,
-     "model": os.environ.get("OH_NVIDIA_MODEL", "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning")},
+     "model": os.environ.get("OH_NVIDIA_MODEL", "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"),
+     "extra": {"chat_template_kwargs": {"enable_thinking": False}}},
     {"name": "cerebras", "base_url": "https://api.cerebras.ai/v1",
      "api_key": CEREBRAS_API_KEY,
      "model": os.environ.get("OH_CEREBRAS_MODEL", "gpt-oss-120b")},
     {"name": "openrouter", "base_url": "https://openrouter.ai/api/v1",
      "api_key": OPENROUTER_API_KEY,
-     "model": os.environ.get("OH_OPENROUTER_MODEL", "nvidia/nemotron-3.5-lightning:free")},
+     "model": os.environ.get("OH_OPENROUTER_MODEL", "nvidia/nemotron-3.5-lightning:free"),
+     "extra": {"reasoning": {"enabled": False}}},   # OpenRouter's own switch; "effort: low" still used all 3,000
 ]
 
 
@@ -216,6 +221,9 @@ def active_llm_providers() -> list:
 LLM_TIMEOUT = 60       # seconds per LLM call (longer than the 10s web default)
 LLM_BATCH_SIZE = 8     # opportunities scored per call (quota-frugal)
 LLM_MAX_ITEMS = 40     # hard cap on items scored per run (protects daily quota)
+# A 429 whose retry-after is this many seconds or fewer is waited out once (Groq's per-minute token limit,
+# 8,000 on the free tier); a longer one (its 100 requests a day, read from its headers 31 Dec) is not.
+LLM_RETRY_MAX_WAIT = 65
 
 
 # ─── INTAKE FUNNEL ───────────────────────────────────────────────────

@@ -75,6 +75,25 @@ config.HISTORY_FILE.write_text(json.dumps({"runs": [{"date": "2026-11-04", "item
 store.write_feed()
 keys = {d["key"] for d in json.loads(config.FEED_FILE.read_text(encoding="utf-8"))["items"]}
 check("5e. the feed covers the last 12 days of runs, not the last 12 runs", "hunt" in keys and len(keys) == 14, keys)
+
+# 31 Dec 2026: the bot's feed still carried DSA CHALLENGE (closed 23 Dec) and SELECT Makeathon (27 Dec), and
+# 57 of its 100 items were never read by the model: a rule 8 kept for an item the model never judged sat
+# above items it had read and scored 5–7, so unread US internships filled the bot and the Mini App.
+from datetime import datetime, timedelta, timezone
+today = datetime.now(timezone(timedelta(hours=5, minutes=30))).date()
+def dated(k, days, **kw):
+    return dict(item(k, kw.pop("score", 5)), deadline=(today + timedelta(days=days)).isoformat(), **kw)
+config.HISTORY_FILE.write_text(json.dumps({"runs": [{"date": today.isoformat(), "items": [
+    dated("closed", -1), dated("closes_today", 0), item("undated"),
+    dict(item("unread", 8), ai_score=-1), dict(item("read", 6), ai_score=6), dict(item("legacy", 7), ai_score=None)]}]}),
+    encoding="utf-8")
+store.write_feed()
+got = [d["key"] for d in json.loads(config.FEED_FILE.read_text(encoding="utf-8"))["items"]]
+check("5f. a deadline before today (IST) leaves the feed; one closing today and one with no date stay",
+      "closed" not in got and {"closes_today", "undated"} <= set(got), got)
+check("5g. an item the model read ranks above one it never read, whatever the rule score said",
+      got.index("read") < got.index("unread") and got.index("read") < got.index("legacy"), got)
+check("5h. among unread items the rule score still orders them", got.index("unread") < got.index("legacy"), got)
 for f, text in _kept.items():
     f.write_text(text, encoding="utf-8")
 
