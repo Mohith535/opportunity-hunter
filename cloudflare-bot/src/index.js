@@ -20,7 +20,8 @@
  *            GROQ_API_KEY, CEREBRAS_API_KEY, OPENROUTER_API_KEY,
  *            OWNER_CHAT_ID    only this chat is answered — the bot is public on Telegram, and it
  *                             answers with his profile, tracker and (now) edits his target
- *            BOT_API_TOKEN    bearer token for GET/PUT /target (the laptop and the daily run)
+ *            BOT_API_TOKEN    bearer token for GET/PUT /target (the laptop and the daily run), and for
+ *                             POST /relay: the hunt's Workday/Microsoft searches (src/relay.js)
  *            GH_DISPATCH_TOKEN  fine-grained PAT, opportunity-hunter only, Actions: read & write —
  *                             lets /pack start the cloud build, and the cron start the hunt and the
  *                             fresh watcher. If GitHub refuses it, he gets one message a day.
@@ -28,6 +29,7 @@
 
 import { applyCommand, formatTarget, validTarget, HELP as TARGET_HELP } from "./target.js";
 import { appUser } from "./webapp.js";
+import { relay } from "./relay.js";
 import { WorkerEntrypoint } from "cloudflare:workers";
 import { validatePacket, intakeKey, statusesFor, applicationsList, itemFromPacket, INTAKE_TTL,
          TELL_KINDS, ediKinds, toEdi } from "./intake.js";
@@ -55,6 +57,7 @@ export default class extends WorkerEntrypoint {
     if (url.pathname === "/target") return targetApi(request, env);
     if (url.pathname.startsWith("/intake/")) return intakeApi(request, env, url.pathname.slice(8));
     if (url.pathname === "/packs") return packsApi(request, env);
+    if (url.pathname === "/relay") return relayApi(request, env);
     if (url.pathname === "/tracker" || url.pathname === "/learned") return learnApi(request, env, url.pathname);
     if (url.pathname === "/app")
       return new Response(APP_HTML, { headers: { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "no-store" } });
@@ -419,6 +422,16 @@ async function learnApi(request, env, path) {
     return Response.json({ ok: true });
   }
   return new Response("method not allowed", { status: 405 });
+}
+
+// POST {url, body?} — the hunt's Workday/Microsoft searches, made from Cloudflare's network when those sites
+// answer GitHub's runners 429 (src/relay.js has the allowlist and the why).
+async function relayApi(request, env) {
+  const auth = request.headers.get("Authorization") || "";
+  if (!env.BOT_API_TOKEN || !(await sameSecret(auth, "Bearer " + env.BOT_API_TOKEN)))
+    return new Response("unauthorized", { status: 401 });
+  if (request.method !== "POST") return new Response("method not allowed", { status: 405 });
+  return relay(await request.json().catch(() => null));
 }
 
 async function sameSecret(a, b) {             // constant-time compare, so the token can't be guessed by timing
