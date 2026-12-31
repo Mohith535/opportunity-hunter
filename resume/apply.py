@@ -41,6 +41,7 @@ import re
 import sys
 from datetime import date, datetime
 from pathlib import Path
+from urllib.parse import urlencode
 
 import requests
 
@@ -144,10 +145,9 @@ def _lever_detail(slug: str, job_id: str) -> dict:
 
 def _workday_detail(slug: str, path: str) -> dict:
     """slug = "<host>/<tenant>/<site>" and path = the posting's externalPath (sources/ats.py, 21 Oct)."""
+    from sources.ats import _get_json  # noqa: PLC0415 — on a 429 it asks through the bot
     host, tenant, site = slug.split("/")
-    j = requests.get(f"https://{host}.myworkdayjobs.com/wday/cxs/{tenant}/{site}{path}",
-                     headers={**_HEADERS, "Accept": "application/json"},
-                     timeout=_FETCH_TIMEOUT).json().get("jobPostingInfo") or {}
+    j = _get_json(f"https://{host}.myworkdayjobs.com/wday/cxs/{tenant}/{site}{path}").get("jobPostingInfo") or {}
     return {
         "description": _text(j.get("jobDescription")),
         "apply_url": j.get("externalUrl", ""),
@@ -208,10 +208,9 @@ def _microsoft_detail(pid: str) -> dict:
     """Microsoft's posting (Eightfold pcsx — the path robots.txt allows; verified 22 Oct). Its "Research
     Sciences INTERN" reached him at 9/10 from the title alone; the posting says "Currently pursuing a
     Master's or a Doctorate". Microsoft rate-limits hard: one call per pack, never in a loop."""
-    from sources.ats import _BROWSER  # noqa: PLC0415 — the headers its search call already needs
-    d = requests.get("https://apply.careers.microsoft.com/api/pcsx/position_details",
-                     params={"position_id": pid, "domain": "microsoft.com", "hl": "en"},
-                     headers=_BROWSER, timeout=_FETCH_TIMEOUT).json()   # a bare bot UA came back empty
+    from sources.ats import _get_json  # noqa: PLC0415 — the headers its search needs; on a 429, through the bot
+    d = _get_json("https://apply.careers.microsoft.com/api/pcsx/position_details?"
+                  + urlencode({"position_id": pid, "domain": "microsoft.com", "hl": "en"}))
     d = d.get("data") or {}
     return {"description": _text(d.get("jobDescription"))[:12000],
             "apply_url": d.get("publicUrl", ""),

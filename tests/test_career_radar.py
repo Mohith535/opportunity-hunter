@@ -134,6 +134,83 @@ try:
     except ats.requests.HTTPError:
         pass
     check("6d. a Retry-After longer than the cap is not waited for", slept == [] and len(sent) == 1, (slept, sent))
+
+    # The retry did not rescue them on GitHub's runners (31 Dec, 15:50 UTC). The bot asks from Cloudflare instead.
+    WD, MS = "https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/x/jobs", "https://apply.careers.microsoft.com/api/pcsx/search?q=i"
+    _env = {k: os.environ.pop(k, None) for k in ("OH_WORKER_URL", "OH_WORKER_TOKEN")}
+    slept.clear()
+    ats.requests.post, sent = scripted(_Raw(429), _Raw(200))
+    check("6e. no bot configured: Workday's 429 is still waited out and asked again",
+          real_get(WD, body={"limit": 20}) == {"ok": 1} and sent == [WD, WD] and slept == [ats.RETRY_WAIT_SEC], (sent, slept))
+
+    os.environ.update(OH_WORKER_URL="https://bot.example", OH_WORKER_TOKEN="s3cret")
+    slept.clear(); ats._RELAYS.clear()
+    seen_kw = []
+    def post(url, **k):
+        seen_kw.append((url, k))
+        return _Raw(429) if url == WD else _Raw(200, b'{"total": 5}')
+    ats.requests.post = post
+    check("6f. with a bot, a 429 goes to it at once with the same url and body, and its answer is used",
+          real_get(WD, body={"limit": 20}) == {"total": 5} and slept == [] and [u for u, _ in seen_kw] == [WD, "https://bot.example/relay"]
+          and seen_kw[1][1]["json"] == {"url": WD, "body": {"limit": 20}}
+          and seen_kw[1][1]["headers"]["Authorization"] == "Bearer s3cret", seen_kw)
+    check("6g. ...the token goes to the bot only, never to the job site", "s3cret" not in str(seen_kw[0]))
+
+    slept.clear()
+    ats.requests.get, sent = scripted(_Raw(429))
+    check("6h. Microsoft's GET is relayed too, without a body",
+          real_get(MS) == {"total": 5} and seen_kw[-1][1]["json"] == {"url": MS, "body": None} and sent == [MS], seen_kw[-1])
+
+    n = len(seen_kw)
+    ats.requests.get, sent = scripted(_Raw(429), _Raw(200))
+    check("6i. any other site's 429 never reaches the bot",
+          real_get("https://api.lever.co/v0/postings/x?mode=json") == {"ok": 1} and len(seen_kw) == n and len(sent) == 2)
+
+    # A bot that fails must not read as the company failing, nor put its address in a public log.
+    slept.clear(); ats._RELAYS.clear()
+    def post_down(url, **k):
+        if url == WD:
+            return _Raw(429)
+        raise ats.requests.ConnectionError("Failed to reach https://bot.example/relay")
+    ats.requests.post = post_down
+    try:
+        real_get(WD, body={"limit": 20})
+        err = ""
+    except ats.requests.HTTPError as e:
+        err = str(e)
+    check("6j. bot down: the wait-and-retry still runs, and the error is the job site's own 429",
+          err == "429" and slept == [ats.RETRY_WAIT_SEC] and ats._RELAYS == ["ConnectionError"], (err, slept, ats._RELAYS))
+    ats.requests.post = lambda url, **k: _Raw(429) if url == WD else _Raw(401)
+    ats._RELAYS.clear()
+    try:
+        real_get(WD, body={"limit": 20})
+    except ats.requests.HTTPError as e:
+        err = str(e)
+    check("6k. a bot that refuses us (401) is recorded as that, not as Adobe answering 401",
+          err == "429" and ats._RELAYS == ["401"], (err, ats._RELAYS))
+
+    lines, _log, _load = [], ats.log, ats._load_companies
+    ats.log = lines.append
+    ats._load_companies = lambda: [{"platform": "workday", "slug": "adobe.wd5/adobe/x", "name": "Adobe"}]
+    ats.requests.post = lambda url, **k: _Raw(429) if "/wday/" in url else _Raw(200, b'{"total": 0, "jobPostings": []}')
+    ats.fetch()
+    ats.log, ats._load_companies = _log, _load
+    check("6l. the log says how the bot's answers went, as counts, with no address or token",
+          "via the bot: 1x 200" in lines[-1] and "bot.example" not in " ".join(lines) and "s3cret" not in " ".join(lines), lines)
+
+    # Reading ONE posting (packs, and the digest's full-posting check) hits the same limit.
+    ats.requests.get, sent = scripted(_Raw(429))
+    ats.requests.post = lambda url, **k: _Raw(200, b'{"jobPostingInfo": {"jobDescription": "<p>Python</p>", "location": "Bangalore"}}')
+    got = A._workday_detail("adobe.wd5/adobe/x", "/job/Bangalore/X_R1")
+    check("6m. a Workday posting refused with 429 is read through the bot", "Python" in got["description"] and got["location"] == "Bangalore", got)
+    ats.requests.get, sent = scripted(_Raw(429))
+    ats.requests.post = lambda url, **k: _Raw(200, b'{"data": {"jobDescription": "<p>Azure</p>", "locations": ["Hyderabad"]}}')
+    got = A._microsoft_detail("123")
+    check("6n. ...and so is a Microsoft posting, asked for by id", "Azure" in got["description"] and "position_id=123" in sent[0], (got, sent))
+    for k, v in _env.items():
+        os.environ.pop(k, None)
+        if v is not None:
+            os.environ[k] = v
 finally:
     ats.requests.get, ats.requests.post, ats.time.sleep = _real
 
@@ -199,9 +276,7 @@ check("9g. ...and 'Pursuing a PhD program' there rules a bachelor's student out"
 import json as _json
 _ms = _json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "fixtures", "msft_position_details.json"),
                       encoding="utf-8"))   # the real reply for "Research Sciences INTERN", 22 Oct
-class _J:
-    def json(self): return _ms
-A.requests.get = lambda *a, **k: _J()
+A.requests.get = lambda *a, **k: _Raw(200, _json.dumps(_ms).encode())
 try:
     mfull = A.fetch_full_jd({"native_id": "msft:1970393556641091", "source": "ats", "url": ""})
 finally:

@@ -28,6 +28,7 @@ import html
 import json as _json
 import re
 import time
+from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime
 from urllib.parse import urlencode
@@ -57,6 +58,31 @@ BOARD_MAX_BYTES = 16 * 1024 * 1024    # OpenAI's Ashby board was 13.5 MB on 21 O
 RETRY_WAIT_SEC = 8         # after a 429 that names no Retry-After
 RETRY_MAX_WAIT_SEC = 20    # a longer Retry-After is not waited for: the board is skipped and named, as before
 
+# The APIs that answer GitHub's runners 429 but answer Cloudflare (measured 31 Dec 2026). The bot keeps the
+# same list in cloudflare-bot/src/relay.js and refuses anything else, so change both or neither.
+_RELAYED = re.compile(r"https://([a-z0-9-]+\.wd\d+\.myworkdayjobs\.com/wday/cxs/|apply\.careers\.microsoft\.com/api/pcsx/)")
+_RELAYS: list[str] = []    # how each relayed request went, for the log
+
+
+def _ask_bot(url: str, body: dict | None):
+    """The same request, made by our own Worker from Cloudflare's network. None when this URL isn't relayed,
+    no bot is configured, or it didn't work: the caller then goes on with the site's own 429."""
+    from filters.target import _bot  # noqa: PLC0415
+    bot, token = _bot()
+    if not bot or not _RELAYED.match(url):
+        return None
+    try:
+        r = requests.post(f"{bot}/relay", json={"url": url, "body": body},
+                          headers={"Authorization": f"Bearer {token}"}, timeout=(10, 30), stream=True)
+    except requests.RequestException as e:
+        _RELAYS.append(type(e).__name__)         # the type only: its text has the bot's address, and logs are public
+        return None
+    _RELAYS.append(str(r.status_code))
+    if r.status_code == 200:
+        return r
+    r.close()
+    return None
+
 
 def _get_json(url: str, budget: float = BOARD_BUDGET_SEC, body: dict | None = None, text: bool = False):
     """GET JSON under a real wall-clock budget. Raises on timeout/oversize like any fetch error,
@@ -74,13 +100,18 @@ def _get_json(url: str, budget: float = BOARD_BUDGET_SEC, body: dict | None = No
     r = send()
     if r.status_code == 429:
         # 31 Dec 2026: Adobe, Intel, NVIDIA (Workday) and Microsoft answered 429 in most cloud runs, yet not in
-        # all of them (14:50 UTC: Intel only), and never from the laptop — a limit that lifts, so wait and ask
-        # once more. Boards fetch in parallel, so the wait holds up only this one.
+        # all of them (14:50 UTC: Intel only), and never from the laptop. Waiting alone didn't rescue them, so
+        # the bot asks from another network; for every other site, wait and ask once more. Boards fetch in
+        # parallel, so the wait holds up only this one.
         try:
             wait = float(r.headers.get("Retry-After") or RETRY_WAIT_SEC)
         except ValueError:                       # an HTTP-date: not worth parsing for one retry
             wait = RETRY_WAIT_SEC
-        if wait <= RETRY_MAX_WAIT_SEC:
+        relayed = _ask_bot(url, body)
+        if relayed is not None:
+            r.close()
+            r = relayed
+        elif wait <= RETRY_MAX_WAIT_SEC:
             r.close()
             time.sleep(wait)
             r = send()
@@ -321,6 +352,7 @@ def fetch() -> list[Opportunity]:
     if not companies:
         return []
     _ERRORS.clear()
+    _RELAYS.clear()
 
     # 8, not 24. The boards are NOT independent hosts: every Ashby board is api.ashbyhq.com, every
     # Greenhouse board boards-api.greenhouse.io. Measured 21 Oct on 73 boards: 24 workers → 27 SSL
@@ -344,7 +376,8 @@ def fetch() -> list[Opportunity]:
     log(f"[ats] {len(items)} student-relevant roles from "
         f"{len(companies) - len(dead) - len(_ERRORS)}/{len(companies)} boards"
         + (f" — no student roles today: {len(dead)}" if dead else "")
-        + (" — FAILED: " + ", ".join(f"{k} ({v})" for k, v in list(_ERRORS.items())[:8]) if _ERRORS else ""))
+        + (" — FAILED: " + ", ".join(f"{k} ({v})" for k, v in list(_ERRORS.items())[:8]) if _ERRORS else "")
+        + (" — via the bot: " + ", ".join(f"{n}x {how}" for how, n in Counter(_RELAYS).items()) if _RELAYS else ""))
     return items
 
 
