@@ -53,15 +53,24 @@ await t("Microsoft's search goes out as a GET with no body", async () => {
   assert.equal(calls[0].init.method, "GET");
   assert.equal(calls[0].init.body, undefined);
 });
-await t("a 429 is asked once more (measured from Cloudflare: 429, then 200 a moment later); twice is the answer", async () => {
+await t("a 429 is asked up to three more times, each after a longer pause; a fourth 429 is the answer", async () => {
+  const waits = [], wait = async (ms) => { waits.push(ms); };
   calls.length = 0;
-  const ok = await relay({ url: MS }, fakeFetch([429, "slow down"], [200, '{"data":{}}']), noWait);
+  const ok = await relay({ url: MS }, fakeFetch([429, "a"], [429, "b"], [429, "c"], [200, '{"data":{}}']), wait);
   assert.equal(ok.status, 200);
-  assert.equal(calls.length, 2);
+  assert.equal(calls.length, 4);
+  assert.ok(waits.length === 3 && waits[0] < waits[1] && waits[1] < waits[2], String(waits));
+  assert.ok(waits.reduce((a, b) => a + b) <= 15000, "must finish inside the hunt's 30 s read timeout");
   calls.length = 0;
-  const no = await relay({ url: MS }, fakeFetch([429, "a"], [429, "b"]), noWait);
+  const no = await relay({ url: MS }, fakeFetch([429, "a"], [429, "b"], [429, "c"], [429, "d"]), wait);
   assert.equal(no.status, 429);
-  assert.equal(calls.length, 2);
+  assert.equal(calls.length, 4);
+  calls.length = 0; waits.length = 0;
+  assert.equal((await relay({ url: MS }, fakeFetch([200, "{}"]), wait)).status, 200);
+  assert.ok(calls.length === 1 && waits.length === 0);
+  calls.length = 0;
+  assert.equal((await relay({ url: MS }, fakeFetch([404, "gone"]), wait)).status, 404);
+  assert.equal(calls.length, 1);              // only "slow down" is asked again
 });
 await t("refused targets, bad bodies and redirects never reach the network", async () => {
   calls.length = 0;
