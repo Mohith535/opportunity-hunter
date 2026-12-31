@@ -2,9 +2,10 @@
  * /relay — make ONE job-search request from Cloudflare's network, for the daily hunt on GitHub's runners.
  *
  * Measured 31 Dec 2026: Adobe, Intel and NVIDIA (Workday) answered 429 in 10 of 10 daily runs on GitHub's
- * runners, Microsoft in 7, and still did after a wait-and-retry. From the laptop all four answered, and
- * from Cloudflare (a `wrangler dev --remote` probe) NVIDIA and Adobe answered at once, Intel and Microsoft
- * on the second try. So the hunt asks directly first and, only on a 429, asks this Worker to ask for it.
+ * runners, Microsoft in 7. Probed from six runners at once: 13 of 24 direct requests were refused, and 12 of
+ * 72 relayed ones that tried twice — at random, whatever Cloudflare location made them, and never all three
+ * in a row for one company. So the hunt asks directly first, on a 429 asks this Worker, and this Worker tries
+ * a few times. (Pinning its region with placement.region was considered: location made no difference.)
  *
  * Not an open proxy: two hosts, the two public API paths their robots.txt leave open (Workday /wday/cxs,
  * Microsoft /api/pcsx), https only, no redirects followed, bounded in and out, and behind BOT_API_TOKEN.
@@ -17,7 +18,7 @@ const ALLOWED = [
 const UA = "Mozilla/5.0 (compatible; OpportunityHunter/1.0 (personal bot))";   // = sources/ats.py _BROWSER
 const MAX_BODY = 10_000;           // a Workday search body is ~100 bytes
 const MAX_ANSWER = 4_000_000;      // a search page or a posting is tens of KB
-const RETRY_MS = 1500;
+const RETRY_MS = [1500, 3000, 6000];
 
 /** The URL to fetch, or null when it is not one of the two relayed APIs. */
 export function relayTarget(raw) {
@@ -40,9 +41,10 @@ export async function relay(payload, fetchImpl = fetch, wait = (ms) => new Promi
     headers: { "User-Agent": UA, Accept: "application/json", ...(body ? { "Content-Type": "application/json" } : {}) },
   };
   let r = await fetchImpl(target.href, init);
-  if (r.status === 429) {
+  for (const ms of RETRY_MS) {
+    if (r.status !== 429) break;
     await r.body?.cancel?.();
-    await wait(RETRY_MS);
+    await wait(ms);
     r = await fetchImpl(target.href, init);
   }
   if (r.status >= 300 && r.status < 400) return new Response("upstream redirected", { status: 502 });
