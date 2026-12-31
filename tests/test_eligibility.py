@@ -297,6 +297,36 @@ try:
           "an Unstop item costs no call",
           [k.title for k in kept] == ["Software Engineering Intern — Google", "Backend Developer Internship"]
           and [d.native_id for d in deep] == ["msft:1"] and asked == ["msft:1", "google:2"], ([k.title for k in kept], deep, asked))
+
+    # 31 Dec: of 27 Greenhouse/Lever/Ashby postings behind SimplifyJobs and the company boards, 17 ruled him out
+    # in the employer's own words (US work authorisation without sponsorship, PhD only, graduation 2027-28);
+    # none of it was in the listing. Mistral AI's Applied Scientist Intern sat in his top 20 at 8/10: PhD only.
+    def _o(title, url, source, native, score):
+        o = Opportunity(title, url, source, "listing", native_id=native, tags=["internship"])
+        o.score = score
+        return o
+    simp = _o("Cologix — AI Intern", "https://job-boards.greenhouse.io/cologix/jobs/111", "internships", "uuid-1", 8)
+    lev = _o("Data Intern — Acme", "https://jobs.lever.co/acme/0a1b2c3d-0000-4000-8000-123456789abc", "ats",
+             "https://jobs.lever.co/acme/0a1b2c3d-0000-4000-8000-123456789abc", 6)
+    plain = _o("Some Internship", "https://unstop.com/x", "unstop", "999", 9)
+    m1, m2 = _o("Intern A — Microsoft", "https://x/1", "ats", "msft:1", 5), _o("Intern B — Microsoft", "https://x/2", "ats", "msft:2", 7)
+    asked.clear()
+    def _fake_full2(d):
+        asked.append(d["url"])
+        return {"description": "You must be authorized to work in the United States. We are unable to sponsor visas."
+                if "cologix" in d["url"] else "Open to students worldwide."}
+    A.fetch_full_jd, _old_max = _fake_full2, M.FULL_CHECK_MAX
+    M.FULL_CHECK_MAX = 1
+    try:
+        kept, deep = M._check_full_postings([m1, simp, plain, lev, m2])
+    finally:
+        A.fetch_full_jd, M.FULL_CHECK_MAX = _fj, _old_max
+    check("10g. a SimplifyJobs role behind a Greenhouse link is read in full; its 'unable to sponsor' hides it",
+          [d.title for d in deep] == ["Cologix — AI Intern"] and lev in kept and plain in kept, ([d.title for d in deep], asked))
+    check("10h. Greenhouse/Lever/Ashby have their own budget (Microsoft's cap of 1 still went to its best-scored "
+          "role), and nothing reorders the list",
+          asked == [simp.url, "https://x/2", lev.url] and [k.title for k in kept] == [m1.title, plain.title, lev.title, m2.title],
+          (asked, [k.title for k in kept]))
 finally:
     A._profile, A._candidate = _old_profile, _old_cand
     _cfg.HIDE_INELIGIBLE = True

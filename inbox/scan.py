@@ -73,12 +73,19 @@ _SCAM_TELLS = (
 )
 
 
+# "No joining fee", "No application or training fees", "we do not charge any registration fee": a denial in
+# the same sentence, a few words before the fee. On 31 Dec, 3 of the 5 Unstop internships flagged said exactly that.
+_DENIED = re.compile(r"\b(?:no|not|never|without|zero|nil|free of)\b[^.;:!?\n]{0,30}$", re.I)
+
+
 def scam_tell(subject: str, snippet: str = "") -> str:
     """Why this looks like a paid-training scam, or "". A fee or an "Interested" comment counts only
-    beside internship/offer words: a hackathon's ₹250 entry fee is real (filters/pitch.py says it)."""
+    beside internship/offer words: a hackathon's ₹250 entry fee is real (filters/pitch.py says it).
+    A fee the text denies ("no joining fee") is no fee."""
     text = f"{subject} {snippet}"
     for rx, why, needs_offer in _SCAM_TELLS:
-        if rx.search(text) and (not needs_offer or _INTERN_RE.search(text)):
+        asked = any(not _DENIED.search(text[max(0, m.start() - 40):m.start()]) for m in rx.finditer(text))
+        if asked and (not needs_offer or _INTERN_RE.search(text)):
             return why
     return ""
 
