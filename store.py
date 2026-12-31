@@ -10,7 +10,7 @@ import json
 import os
 import re
 import subprocess
-from datetime import date, datetime, timezone
+from datetime import date, datetime, timedelta, timezone
 
 import config
 
@@ -105,11 +105,19 @@ def write_feed(limit: int = 100, hunted: bool = False) -> None:
             key = d.get("key") or dedup_key_from_dict(d)
             by_key[key] = d                # latest wins
 
-    def _score(d: dict) -> int:
+    def _read(d: dict) -> bool:
         ai = d.get("ai_score", -1)
-        return ai if ai is not None and ai >= 0 else d.get("score", 0)
+        return ai is not None and ai >= 0
 
-    top = sorted(by_key.values(), key=_score, reverse=True)[:limit]
+    def _score(d: dict) -> int:
+        return d["ai_score"] if _read(d) else d.get("score", 0)
+
+    # 31 Dec 2026, measured on the cloud feed: 2 of its 100 items had closed (23 and 27 Dec), and 57 had never
+    # been read by the model — a rule score of 8 (the rule scorer gives nearly any "Intern" title 8+) sat above
+    # items the model had read and scored 5–7. So an item the model read ranks first, then the unread ones.
+    today = datetime.now(timezone(timedelta(hours=5, minutes=30))).date().isoformat()   # IST, no DST
+    live = [d for d in by_key.values() if not (d.get("deadline") and str(d["deadline"]) < today)]
+    top = sorted(live, key=lambda d: (_read(d), _score(d)), reverse=True)[:limit]
     feed = []
     for d in top:
         feed.append({

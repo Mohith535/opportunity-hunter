@@ -308,6 +308,31 @@
       "name": "CRED"
     },
     {
+      "platform": "greenhouse",
+      "slug": "karya",
+      "name": "Karya"
+    },
+    {
+      "platform": "greenhouse",
+      "slug": "cloudsek",
+      "name": "CloudSEK"
+    },
+    {
+      "platform": "greenhouse",
+      "slug": "gleanwork",
+      "name": "Glean"
+    },
+    {
+      "platform": "greenhouse",
+      "slug": "prodigal",
+      "name": "Prodigal"
+    },
+    {
+      "platform": "lever",
+      "slug": "dozee",
+      "name": "Dozee"
+    },
+    {
       "platform": "ashby",
       "slug": "navi",
       "name": "Navi"
