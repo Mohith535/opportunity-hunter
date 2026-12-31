@@ -1,27 +1,7 @@
 {
-  "updated_at": "2026-12-30T02:32:45Z",
-  "hunted_at": "2026-12-30T02:32:45Z",
+  "updated_at": "2026-12-31T02:32:31Z",
+  "hunted_at": "2026-12-31T02:32:31Z",
   "items": [
-    {
-      "key": "b688009c4dc5",
-      "title": "Microsoft — Research Intern - AI Systems Architecture & Codesign",
-      "company": "Microsoft",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557140508",
-      "source": "internships",
-      "score": 9,
-      "deadline": null,
-      "tags": [
-        "internship",
-        "focus:internship",
-        "eligibility:verify"
-      ],
-      "ai_summary": "Microsoft AI research aligns perfectly with goals, elite signal",
-      "action_plan": [
-        "Gather AI research papers (2d)",
-        "Contact professor for recommendation (3d)",
-        "Craft tailored application (2d)"
-      ]
-    },
     {
       "key": "4f17ba167f12",
       "title": "Waymo — Machine Learning Intern",
@@ -41,67 +21,6 @@
         "Polish ML portfolio (3h)",
         "Tailor resume & cover letter (2h)",
         "Submit before deadline (1h)"
-      ]
-    },
-    {
-      "key": "3977bef1b945",
-      "title": "Amii — Machine Learning Resident",
-      "company": "Amii",
-      "url": "https://amii.bamboohr.com/careers/260/",
-      "source": "internships",
-      "score": 8,
-      "deadline": null,
-      "tags": [
-        "internship",
-        "focus:internship",
-        "eligibility:verify"
-      ],
-      "ai_summary": "Direct ML research internship aligns with AI goals, high skill growth, no deadline.",
-      "action_plan": [
-        "Check Amii eligibility and application timeline",
-        "Prepare ML project portfolio",
-        "Submit application"
-      ]
-    },
-    {
-      "key": "57185461784a",
-      "title": "Meta — Research Scientist Intern - AI & Compute Foundation, MTIA Software",
-      "company": "Meta",
-      "url": "https://www.metacareers.com/jobs/2700681457060166",
-      "source": "internships",
-      "score": 8,
-      "deadline": null,
-      "tags": [
-        "internship",
-        "focus:internship",
-        "eligibility:verify"
-      ],
-      "ai_summary": "Meta research intern aligns with AI agents/LLMs, high‑impact signal.",
-      "action_plan": [
-        "Read Meta AI research intern description (1h)",
-        "Tailor CV with ML projects (2d)",
-        "Write concise cover letter (1d)",
-        "Submit before unknown deadline (as soon as possible)"
-      ]
-    },
-    {
-      "key": "f8e8c18e0634",
-      "title": "Exowatt — Physical Systems & AI Intern - Austin",
-      "company": "Exowatt",
-      "url": "https://jobs.lever.co/exowatt/dd76f84c-43c2-457b-b0ed-71ca14481d3e/apply",
-      "source": "internships",
-      "score": 8,
-      "deadline": null,
-      "tags": [
-        "internship",
-        "focus:internship",
-        "eligibility:verify"
-      ],
-      "ai_summary": "AI‑focused role aligns with goals; international signal high if visa possible. · ⚠ verify eligibility: US location may need work visa/reside",
-      "action_plan": [
-        "Day 1: Verify visa/remote eligibility (1 h).",
-        "Day 2: Tailor CV to physical‑systems AI (2 h).",
-        "Week 1: Submit application (30 min)."
       ]
     },
     {
@@ -1646,10 +1565,41 @@
       "action_plan": []
     },
     {
-      "key": "0d7737a2dc89",
-      "title": "Amazon — Junior Software Development Engineer Intern",
-      "company": "Amazon",
-      "url": "https://amazon.jobs/en/jobs/10628392/jr-software-development-engineer-tempe-az-jr-developer-program",
+      "key": "5cb2db52a141",
+      "title": "Moog — Software Engineer Intern",
+      "company": "Moog",
+      "url": "https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Torrance-CA/Intern--Software-Engineering_R-26-22102",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "40d840ff07f7",
+      "title": "Trojan Workers in Decentralized LLM Inference",
+      "company": "",
+      "url": "https://arxiv.org/abs/2612.47153v1",
+      "source": "arxiv",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "research",
+        "focus:off-topic"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "d1c040de8712",
+      "title": "Uber — Software Engineer Intern",
+      "company": "Uber",
+      "url": "https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/306243",
       "source": "internships",
       "score": 7,
       "deadline": null,
@@ -1658,92 +1608,111 @@
         "focus:internship",
         "eligibility:verify"
       ],
-      "ai_summary": "Top tech brand, strong resume signal, aligns with AI engineering · ⚠ verify eligibility: Amazon SDE intern usually requires 3rd year",
+      "ai_summary": "Uber is high‑profile, AI‑related engineering exposure · ⚠ verify eligibility: US work visa may be required",
       "action_plan": [
-        "Check eligibility on Amazon portal (15m)",
-        "Gather transcripts and resume (2h)",
-        "Prepare coding interview prep (1w)"
+        "Check visa eligibility (30m)",
+        "Tailor resume to Uber AI teams (2h)",
+        "Submit application (15m)"
       ]
     },
     {
-      "key": "40e1f2f769e0",
-      "title": "Amazon — Junior Software Development Engineer Intern - Jr. Developer Program",
-      "company": "Amazon",
-      "url": "https://amazon.jobs/en/jobs/10628277/jr-software-development-engineer-austin-tx-jr-developer-program",
-      "source": "internships",
+      "key": "2a76fb9e3eb5",
+      "title": "HackTheThrone Hackathon",
+      "company": "HackWithPune",
+      "url": "https://unstop.com/hackathons/hackthethrone-hackathon-hackwithpune-1874819",
+      "source": "unstop",
       "score": 7,
-      "deadline": null,
+      "deadline": "2027-01-20",
       "tags": [
-        "internship",
-        "focus:internship",
-        "eligibility:verify"
+        "hackathon",
+        "focus:off-topic"
       ],
-      "ai_summary": "Same as above, location Austin adds US exposure · ⚠ verify eligibility: Amazon SDE intern usually requires 3rd year",
+      "ai_summary": "Agentic AI hackathon aligns with core interests, deadline tight",
       "action_plan": [
-        "Verify year‑in‑program requirement (15m)",
-        "Tailor resume for Austin role (1h)",
-        "Start LeetCode practice (1w)"
+        "Form team (2h)",
+        "Sketch project idea (3h)",
+        "Register and prepare repo (1h)"
       ]
     },
     {
-      "key": "be3d58edc7be",
-      "title": "Amazon — Junior Software Development Engineer Intern",
-      "company": "Amazon",
-      "url": "https://amazon.jobs/en/jobs/10628427/jr-software-development-engineer-san-luis-obispo-ca-jr-developer-program",
-      "source": "internships",
+      "key": "5fea18a58584",
+      "title": "HACKMoR 2027",
+      "company": "Manav Rachna University (MRU), Faridabad",
+      "url": "https://unstop.com/hackathons/hackmor-2027-manav-rachna-university-faridabad-1851375",
+      "source": "unstop",
       "score": 7,
-      "deadline": null,
+      "deadline": "2027-01-07",
       "tags": [
-        "internship",
-        "focus:internship",
-        "eligibility:verify"
+        "hackathon",
+        "focus:off-topic"
       ],
-      "ai_summary": "US West Coast exposure, high prestige for future AI roles · ⚠ verify eligibility: Amazon SDE intern usually requires 3rd year",
+      "ai_summary": "National hackathon on AI themes, strong portfolio boost, deadline near",
       "action_plan": [
-        "Confirm eligibility (15m)",
-        "Update resume with relevant projects (1h)",
-        "Begin interview prep (1w)"
+        "Assemble team (2h)",
+        "Define problem statement (2h)",
+        "Develop prototype (12h)",
+        "Prepare demo (2h)"
       ]
     },
     {
-      "key": "bb2624bd46f9",
-      "title": "Amazon — Junior Software Development Engineer Intern - Jr. Developer Program",
-      "company": "Amazon",
-      "url": "https://amazon.jobs/en/jobs/10628296/jr-software-development-engineer-new-york-ny-jr-developer-program",
-      "source": "internships",
+      "key": "d6f62d97472d",
+      "title": "The AI Quiz",
+      "company": "Devengers",
+      "url": "https://unstop.com/quiz/the-ai-quiz-devengers-1863331",
+      "source": "unstop",
       "score": 7,
-      "deadline": null,
+      "deadline": "2027-01-10",
       "tags": [
-        "internship",
-        "focus:internship",
-        "eligibility:verify"
+        "competition",
+        "focus:off-topic"
       ],
-      "ai_summary": "NYC location adds international city experience · ⚠ verify eligibility: Amazon SDE intern usually requires 3rd year",
-      "action_plan": [
-        "Check year‑in‑program rule (15m)",
-        "Polish resume for NYC role (1h)",
-        "Start system design basics (1w)"
-      ]
+      "ai_summary": "",
+      "action_plan": []
     },
     {
-      "key": "38d3cd292817",
-      "title": "Amazon — Junior Software Development Engineer Intern - Jr. Developer Program",
-      "company": "Amazon",
-      "url": "https://amazon.jobs/en/jobs/10628342/jr-software-development-engineer-santa-cruz-ca-jr-developer-program",
-      "source": "internships",
+      "key": "d55b982c7a80",
+      "title": "DSA CHALLENGE 2026",
+      "company": "Sri Venkateswara College of Engineering",
+      "url": "https://unstop.com/hackathons/dsa-challenge-2026-sri-venkateswara-college-of-engineering-1874325",
+      "source": "unstop",
       "score": 7,
-      "deadline": null,
+      "deadline": "2026-12-23",
       "tags": [
-        "internship",
-        "focus:internship",
-        "eligibility:verify"
+        "hackathon",
+        "focus:off-topic"
       ],
-      "ai_summary": "Santa Cruz campus, strong brand, good for AI engineering path · ⚠ verify eligibility: Amazon SDE intern usually requires 3rd year",
-      "action_plan": [
-        "Verify eligibility (15m)",
-        "Tailor resume for Santa Cruz (1h)",
-        "Practice coding problems (1w)"
-      ]
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "9d2fe36d8389",
+      "title": "SELECT Makeathon 2027",
+      "company": "Vellore Institute of Technology (VIT), Vellore",
+      "url": "https://unstop.com/competitions/select-makeathon-2027-vit-vellore-1854225",
+      "source": "unstop",
+      "score": 7,
+      "deadline": "2026-12-27",
+      "tags": [
+        "competition",
+        "focus:off-topic"
+      ],
+      "ai_summary": "",
+      "action_plan": []
+    },
+    {
+      "key": "d390c510b0e4",
+      "title": "WEFARO AI Creator Challenge 2027 — Win a Custom Website & Brand Identity",
+      "company": "WEFARO",
+      "url": "https://unstop.com/hackathons/wefaro-ai-creator-challenge-2027-win-a-custom-website-brand-identity-wefaro-1870723",
+      "source": "unstop",
+      "score": 7,
+      "deadline": "2027-01-04",
+      "tags": [
+        "hackathon",
+        "focus:off-topic"
+      ],
+      "ai_summary": "",
+      "action_plan": []
     }
   ]
 }
