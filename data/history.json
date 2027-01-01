@@ -273054,6 +273054,2006 @@
           "key": "104107492b11"
         }
       ]
+    },
+    {
+      "date": "2027-01-01",
+      "items": [
+        {
+          "title": "Campus Ambassador Internship",
+          "url": "https://unstop.com/internships/campus-ambassador-internship-hanuman-web-studio-1907189",
+          "source": "unstop",
+          "description": "internship | online | Pay: Rs 5,000-35,000/month | Remote/WFH | Eligibility: open to: students, fresher; courses: allEngineering | Team size: 1-1 | By Hanuman Web Studio | Hanuman Web Studio is hiring for Campus Ambassador Intern About the Company Hanuman Web Studio is a web development and hospitality ERP software agency that builds digital solutions for businesses. The studio is seeking college students who are enthusiastic about digital outreach and interested in connecting prospective clients with website and ERP services. Responsibilities Represent Hanuman Web Studio within college and student communities through responsible, professional outreach. Identify businesses and potential clients that may benefit from website development or hospitality ERP solutions. Introduce relevant services, help initiate conversations, and coordinate qualified leads with th",
+          "deadline": "2027-01-14",
+          "tags": [
+            "internship",
+            "focus:internship"
+          ],
+          "native_id": "1907189",
+          "score": 10,
+          "ai_score": 3,
+          "ai_summary": "Low prestige, generic outreach role; little AI relevance.",
+          "action_plan": [
+            "Update resume (1h)",
+            "Apply via portal (30m)",
+            "Prepare short pitch (1h)"
+          ],
+          "dimensions": {
+            "career": 2,
+            "interest": 3,
+            "prestige": 2,
+            "deadline": 4,
+            "skill": 3,
+            "time": 4,
+            "eligible": "yes"
+          },
+          "pitch": "💰 ₹35,000/month\n🏠 remote",
+          "facts": {
+            "pay_min": 5000,
+            "pay_max": 35000,
+            "remote": true,
+            "company": "Hanuman Web Studio",
+            "category": "internships",
+            "region": "online"
+          },
+          "key": "ca7cf1d34c07"
+        },
+        {
+          "title": "Research Engineering Intern, AI Evaluations — Karya",
+          "url": "https://job-boards.greenhouse.io/karya/jobs/5469564008",
+          "source": "ats",
+          "description": "Karya | Bengaluru, India | via Greenhouse",
+          "deadline": null,
+          "tags": [
+            "internship",
+            "focus:internship"
+          ],
+          "native_id": "gh:karya:5469564008",
+          "score": 10,
+          "ai_score": 5,
+          "ai_summary": "AI evaluation research aligns with ML interests; modest resume boost.",
+          "action_plan": [
+            "Read Karya AI eval blog (1h)",
+            "Tailor cover letter (1h)",
+            "Submit application (30m)"
+          ],
+          "dimensions": {
+            "career": 5,
+            "interest": 7,
+            "prestige": 4,
+            "deadline": 2,
+            "skill": 6,
+            "time": 5,
+            "eligible": "yes"
+          },
+          "pitch": "📍 Bengaluru, India",
+          "facts": {
+            "company": "Karya",
+            "location": "Bengaluru, India",
+            "platform": "Greenhouse"
+          },
+          "key": "99ffdd55b73b"
+        },
+        {
+          "title": "Loocas: a skillful small looped neural network for global weather forecasting",
+          "url": "https://arxiv.org/abs/2612.49145v1",
+          "source": "arxiv",
+          "description": "A numerical weather model forecasts the atmosphere by applying the same equations again and again. Learned transformer weather models have mostly taken another path to skill: they stack more layers, each with its own weights, and have grown to hundreds of millions or billions of parameters. We ask whether a learned model can also gain depth by reuse. In every forecast step, Loocas passes the state of the atmosphere four times through the same few blocks: two Transformer blocks that connect all places on the globe, and two convolutional blocks that refine the fine detail. It predicts 69 variables on a global 1.4° grid with only 9.9 million parameters. In controlled experiments, training the loop with a fixed number of passes gives 3 to 5% lower errors than drawing the number at random. At equal size, the looped model is about 2% more accurate than one without shared weights. Letting the loop also work at full grid resolution lowers the error by a further 6% without additional parameters. One small noise layer, with 0.7% of the parameters, acts in every pass and turns the deterministic forecast into an ensemble. On WeatherBench 2 for 2020, the 50-member ensemble has a lower CRPS than the operational IFS-ENS for 96% of the evaluated variables and lead times from day 1 to 10, and its CRPS is about 5% lower on average. The deterministic forecast has a lower RMSE than IFS-HRES for all of these variables and lead times. For the Atlantic hurricanes of 2020, the ensemble's track errors are 16 to 32% smaller than those of IFS-ENS during the first three days. Loocas lies on the Pareto frontier of size, speed and skill: every model in our comparison that is more accurate is also larger and slower. It computes 50 ten-day forecasts in 23 seconds on one Nvidia A100 GPU, or in 12 seconds with our custom inference engine. Project page: https://zhanxianghua.github.io/loocas/",
+          "deadline": null,
+          "tags": [
+            "research",
+            "focus:off-topic"
+          ],
+          "native_id": "2612.49145",
+          "score": 10,
+          "ai_score": 5,
+          "ai_summary": "Interesting research but not an actionable role for a student. · ⚠ verify eligibility: Research paper, not a direct opportunity.",
+          "action_plan": [
+            "Read abstract (15m)",
+            "Decide if to contact authors (30m)"
+          ],
+          "dimensions": {
+            "career": 4,
+            "interest": 9,
+            "prestige": 5,
+            "deadline": 1,
+            "skill": 7,
+            "time": 3,
+            "eligible": "unclear",
+            "elig_note": "Research paper, not a direct opportunity."
+          },
+          "pitch": "",
+          "key": "310cf006762f"
+        },
+        {
+          "title": "Corporate Communications Internship",
+          "url": "https://unstop.com/internships/corporate-communications-internship-optimaxin-solutions-1908008",
+          "source": "unstop",
+          "description": "internship | online | Remote/WFH | Eligibility: open to: fresher, students | Team size: 1-1 | By OptiMaxin Solutions | OptiMaxin Solutions is hiring for Corporate Communications Intern About the Company OptiMaxin Solutions is developing a multi-service spiritual-commerce ecosystem that brings together astrology, sacred goods, pooja services, and learning. As a lean, fast-moving team preparing for an early-stage fundraise, the company values thoughtful communication, dependable coordination, and a respectful approach to its cultural context. This internship offers direct exposure to startup operations and close collaboration with the founder. Responsibilities Maintain organised records of investor and partner contacts, outreach status, follow-ups, and next steps. Draft and personalise professional emails and ",
+          "deadline": "2027-01-14",
+          "tags": [
+            "internship",
+            "focus:internship"
+          ],
+          "native_id": "1908008",
+          "score": 9,
+          "ai_score": 2,
+          "ai_summary": "Communications focus, no AI building; low career impact.",
+          "action_plan": [
+            "Draft brief intro (30m)",
+            "Submit application (15m)"
+          ],
+          "dimensions": {
+            "career": 2,
+            "interest": 2,
+            "prestige": 2,
+            "deadline": 4,
+            "skill": 2,
+            "time": 4,
+            "eligible": "yes"
+          },
+          "pitch": "🏠 remote",
+          "facts": {
+            "remote": true,
+            "company": "OptiMaxin Solutions",
+            "category": "internships",
+            "region": "online"
+          },
+          "key": "3aa3278f5cbf"
+        },
+        {
+          "title": "Product Strategy & Market Research Internship",
+          "url": "https://unstop.com/internships/product-strategy-market-research-internship-panda-connect-limited-1906069",
+          "source": "unstop",
+          "description": "internship | online | Pay: Rs 8,000-20,000/month | Remote/WFH | Eligibility: open to: students, fresher | Team size: 1-1 | By Panda Connect Limited | Panda Me (Panda Connect Limited) is hiring for the role of Product Strategy & Market Research Intern! About the Company Panda Me (Panda Connect Limited) is a dating and social app for Gen-Z, live on the App Store and Google Play. The company is looking for a Product Strategy & Market Research Intern to join its team remotely. About the Role The role focuses on user flow analysis, competitive benchmarking, and Gen-Z feature testing. Responsibilities of the Intern Map how Gen-Z users move through onboarding, profile setup and matching, and identify where they drop off. Benchmark Panda Me against other social and dating apps on features, tone and community mechanics. Test new feature ideas with",
+          "deadline": "2027-01-13",
+          "tags": [
+            "internship",
+            "focus:internship"
+          ],
+          "native_id": "1906069",
+          "score": 9,
+          "ai_score": 3,
+          "ai_summary": "Product research for a dating app; limited AI relevance.",
+          "action_plan": [
+            "Review product intern role (1h)",
+            "Update resume with analytics points (1h)",
+            "Apply (30m)"
+          ],
+          "dimensions": {
+            "career": 3,
+            "interest": 3,
+            "prestige": 3,
+            "deadline": 4,
+            "skill": 4,
+            "time": 5,
+            "eligible": "yes"
+          },
+          "pitch": "💰 ₹20,000/month\n🏠 remote",
+          "facts": {
+            "pay_min": 8000,
+            "pay_max": 20000,
+            "remote": true,
+            "company": "Panda Connect Limited",
+            "category": "internships",
+            "region": "online"
+          },
+          "key": "8b85e808f3d0"
+        },
+        {
+          "title": "User Experience Design Internship",
+          "url": "https://unstop.com/internships/user-experience-design-internship-panda-connect-limited-1906424",
+          "source": "unstop",
+          "description": "internship | online | Pay: Rs 8,000-20,000/month | Remote/WFH | Eligibility: open to: students, fresher; courses: mba1, mba2, bba, bSchoolOthers, bcom, mcom (+29 more) | Team size: 1-1 | By Panda Connect Limited | Panda Connect Limited is hiring for the role of User Experience Design Intern Panda Connect Limited is a Gen-Z dating and social app live on the App Store and Google Play. We are looking for a remote User Experience Design Intern to help refine our mobile experience for Indian college students. What You Will Do: Audit the onboarding and profile-creation flow to pinpoint friction and drop-offs. Propose layout, copy and visual improvements that make matching feel effortless. Run quick design feedback loops with Gen-Z users and turn findings into clear recommendations. Who Can Apply: College students, recent graduates and freshers from any stream with a sharp eye for consumer app design and cle",
+          "deadline": "2027-01-14",
+          "tags": [
+            "internship",
+            "focus:internship"
+          ],
+          "native_id": "1906424",
+          "score": 8,
+          "ai_score": 2,
+          "ai_summary": "UX design for non‑AI product; minimal impact on AI career.",
+          "action_plan": [
+            "Gather UX portfolio pieces (2h)",
+            "Tailor resume (1h)",
+            "Submit (30m)"
+          ],
+          "dimensions": {
+            "career": 2,
+            "interest": 2,
+            "prestige": 2,
+            "deadline": 4,
+            "skill": 3,
+            "time": 5,
+            "eligible": "yes"
+          },
+          "pitch": "💰 ₹20,000/month\n🏠 remote",
+          "facts": {
+            "pay_min": 8000,
+            "pay_max": 20000,
+            "remote": true,
+            "company": "Panda Connect Limited",
+            "category": "internships",
+            "region": "online"
+          },
+          "key": "2d32909e8bfd"
+        },
+        {
+          "title": "Campus Ambassador Internship",
+          "url": "https://unstop.com/internships/campus-ambassador-internship-waggle-dance-llp-1906324",
+          "source": "unstop",
+          "description": "internship | online | Pay: Rs 1,000-5,000/month | Remote/WFH | Eligibility: open to: students | Team size: 1-1 | By Waggle Dance LLP | Waggle Dance LLP is hiring for Campus Ambassador Intern About the Company Waggle Dance LLP is offering a campus ambassador opportunity to help college students discover PadhAI, a learning tool that transforms students’ own slides and notes into lessons, quizzes, and flashcards. Its AI tutor, Momo, explains learning materials aloud in English, Hinglish, and other Indian languages. This remote role is designed for a currently enrolled college student in India who can introduce the product to peers and share honest feedback. Responsibilities Demonstrate PadhAI to classmates using their own study notes and guide them through uploading a first file. Share the product with relevant class groups an",
+          "deadline": "2027-01-13",
+          "tags": [
+            "internship",
+            "focus:internship"
+          ],
+          "native_id": "1906324",
+          "score": 8,
+          "ai_score": 3,
+          "ai_summary": "Campus ambassador for AI tutoring tool; low prestige, limited skill gain.",
+          "action_plan": [
+            "Create short demo video (1h)",
+            "Apply (15m)"
+          ],
+          "dimensions": {
+            "career": 2,
+            "interest": 3,
+            "prestige": 2,
+            "deadline": 4,
+            "skill": 2,
+            "time": 4,
+            "eligible": "yes"
+          },
+          "pitch": "💰 ₹5,000/month\n🏠 remote",
+          "facts": {
+            "pay_min": 1000,
+            "pay_max": 5000,
+            "remote": true,
+            "company": "Waggle Dance LLP",
+            "category": "internships",
+            "region": "online"
+          },
+          "key": "8aec640b9857"
+        },
+        {
+          "title": "AI Engineer Internship",
+          "url": "https://unstop.com/internships/ai-engineer-internship-the-tann-mann-gaadi-1906267",
+          "source": "unstop",
+          "description": "internship | online | Remote/WFH | Eligibility: open to: students, fresher; experience: 1 year, 2 years, 3 years | Team size: 1-1 | By The Tann Mann Gaadi | The Tann Mann Gaadi is hiring for AI Engineer Intern About the Company The Tann Mann Gaadi is seeking an AI Engineer Intern to contribute to practical artificial intelligence initiatives, with a particular focus on computer vision. This internship offers an opportunity to work on applied technology problems and help move solutions from experimentation toward dependable deployment in real-world environments. Responsibilities Build, test, and refine AI and computer vision components for product and operational use cases. Support the integration of model-driven functionality with services and applications, using tools such as Spring Boot and FastAPI where appropriate. Collaborate with engineeri",
+          "deadline": "2027-01-13",
+          "tags": [
+            "internship",
+            "focus:internship",
+            "eligibility:verify"
+          ],
+          "native_id": "1906267",
+          "score": 8,
+          "ai_score": 6,
+          "ai_summary": "AI Engineer role with CV focus offers solid building experience; moderate prestige.",
+          "action_plan": [
+            "Study company tech stack (1h)",
+            "Prepare project showcase (2h)",
+            "Submit application (30m)"
+          ],
+          "dimensions": {
+            "career": 6,
+            "interest": 7,
+            "prestige": 4,
+            "deadline": 4,
+            "skill": 7,
+            "time": 6,
+            "eligible": "yes"
+          },
+          "pitch": "🏠 remote",
+          "facts": {
+            "remote": true,
+            "company": "The Tann Mann Gaadi",
+            "category": "internships",
+            "region": "online"
+          },
+          "key": "53f4ffc06c24"
+        },
+        {
+          "title": "IBM — AI Native Hardware & Software Codesign Intern",
+          "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=149488",
+          "source": "internships",
+          "description": "internship | IBM | San Jose, CA, Yorktown Heights, NY | Summer 2027 | Other",
+          "deadline": null,
+          "tags": [
+            "internship",
+            "focus:internship",
+            "eligibility:verify"
+          ],
+          "native_id": "c117fef7-3e9f-444c-9d03-3a5fe5d87163",
+          "score": 8,
+          "ai_score": 5,
+          "ai_summary": "IBM AI hardware role adds hardware‑software depth, good for AI engineering résumé",
+          "action_plan": [
+            "Research IBM AI intern page (1h)",
+            "Prepare resume focusing on hardware projects (2d)",
+            "Submit application (1d)"
+          ],
+          "dimensions": {
+            "career": 6,
+            "interest": 5,
+            "prestige": 7,
+            "deadline": 2,
+            "skill": 6,
+            "time": 5,
+            "eligible": "yes"
+          },
+          "pitch": "🏢 IBM\n📍 San Jose, Ca; Yorktown Heights, Ny",
+          "facts": {
+            "company": "IBM",
+            "location": "San Jose, CA; Yorktown Heights, NY"
+          },
+          "key": "a4ed30ec44ab"
+        },
+        {
+          "title": "Overwatch Imaging — Computer Vision Intern - Computer Vision/AI",
+          "url": "https://overwatchimaging.bamboohr.com/careers/102/",
+          "source": "internships",
+          "description": "internship | Overwatch Imaging | Hood River, OR | N/A | Other",
+          "deadline": null,
+          "tags": [
+            "internship",
+            "focus:internship",
+            "eligibility:verify"
+          ],
+          "native_id": "153b89f0-693d-4f1e-89eb-828dfb0f7f5d",
+          "score": 8,
+          "ai_score": 5,
+          "ai_summary": "Computer‑vision intern aligns with ML interests and builds portfolio pieces",
+          "action_plan": [
+            "Identify Overwatch Imaging internship details (30m)",
+            "Tailor CV with CV projects (1d)",
+            "Apply (1d)"
+          ],
+          "dimensions": {
+            "career": 5,
+            "interest": 6,
+            "prestige": 5,
+            "deadline": 2,
+            "skill": 5,
+            "time": 5,
+            "eligible": "yes"
+          },
+          "pitch": "📍 Hood River, Or",
+          "facts": {
+            "company": "Overwatch Imaging",
+            "location": "Hood River, OR"
+          },
+          "key": "fc75e84d67dc"
+        },
+        {
+          "title": "Mayo Clinic — Computational Pathology and AI Intern",
+          "url": "https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/388028",
+          "source": "internships",
+          "description": "internship | Mayo Clinic | Rochester, MN | N/A | Other",
+          "deadline": null,
+          "tags": [
+            "internship",
+            "focus:internship",
+            "eligibility:verify"
+          ],
+          "native_id": "0a849048-3b88-4b87-9328-eee279e53d5d",
+          "score": 8,
+          "ai_score": 6,
+          "ai_summary": "Mayo Clinic computational pathology offers high‑impact AI research experience",
+          "action_plan": [
+            "Read internship description (30m)",
+            "Highlight relevant ML + healthcare work (1d)",
+            "Submit application (1d)"
+          ],
+          "dimensions": {
+            "career": 7,
+            "interest": 7,
+            "prestige": 6,
+            "deadline": 2,
+            "skill": 7,
+            "time": 5,
+            "eligible": "yes"
+          },
+          "pitch": "📍 Rochester, Mn",
+          "facts": {
+            "company": "Mayo Clinic",
+            "location": "Rochester, MN"
+          },
+          "key": "624b749e7f78"
+        },
+        {
+          "title": "Great West Casualty Company — Data Science Intern",
+          "url": "https://myjobs.adp.com/greatwestcareers/cx/job-details?reqId=5001222290906",
+          "source": "internships",
+          "description": "internship | Great West Casualty Company | South Sioux City, NE, Sioux City, IA | N/A | Other",
+          "deadline": null,
+          "tags": [
+            "internship",
+            "focus:internship",
+            "eligibility:verify"
+          ],
+          "native_id": "57e1cb46-bc10-4cc6-88e0-851a4f8068de",
+          "score": 8,
+          "ai_score": 4,
+          "ai_summary": "Data science at insurance firm is lower prestige, modest relevance to AI goals",
+          "action_plan": [
+            "Gather company info (30m)",
+            "Update resume with data‑science tasks (1d)",
+            "Apply (1d)"
+          ],
+          "dimensions": {
+            "career": 4,
+            "interest": 4,
+            "prestige": 4,
+            "deadline": 2,
+            "skill": 4,
+            "time": 5,
+            "eligible": "yes"
+          },
+          "pitch": "📍 South Sioux City, Ne; Sioux City, Ia",
+          "facts": {
+            "company": "Great West Casualty Company",
+            "location": "South Sioux City, NE; Sioux City, IA"
+          },
+          "key": "b7fce0f46f53"
+        },
+        {
+          "title": "CNH Industrial — Firmware Software Intern",
+          "url": "https://join.cnh.com/job/Oak-Brook-Firmware-Software-Intern-IL-60521/1375614455/?ats=successfactors",
+          "source": "internships",
+          "description": "internship | CNH Industrial | Oak Brook, IL | Summer 2027 | Other",
+          "deadline": null,
+          "tags": [
+            "internship",
+            "focus:internship",
+            "eligibility:verify"
+          ],
+          "native_id": "28c06748-ed00-4c9c-a65b-a5818daff49f",
+          "score": 8,
+          "ai_score": 5,
+          "ai_summary": "Firmware software role adds embedded systems experience useful for AI agents",
+          "action_plan": [
+            "Check CNH intern posting (30m)",
+            "Show embedded projects in CV (1d)",
+            "Apply (1d)"
+          ],
+          "dimensions": {
+            "career": 5,
+            "interest": 5,
+            "prestige": 5,
+            "deadline": 2,
+            "skill": 5,
+            "time": 5,
+            "eligible": "yes"
+          },
+          "pitch": "📍 Oak Brook, Il",
+          "facts": {
+            "company": "CNH Industrial",
+            "location": "Oak Brook, IL"
+          },
+          "key": "40b17d928003"
+        },
+        {
+          "title": "UBS — AI & Automation Intern",
+          "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=355773",
+          "source": "internships",
+          "description": "internship | UBS | Birmingham, MI | N/A | Other",
+          "deadline": null,
+          "tags": [
+            "internship",
+            "focus:internship",
+            "eligibility:verify"
+          ],
+          "native_id": "89091744-a2ad-4c70-833c-5523ab61774e",
+          "score": 8,
+          "ai_score": 6,
+          "ai_summary": "UBS AI & automation gives exposure to enterprise AI pipelines, good resume signal",
+          "action_plan": [
+            "Read UBS internship details (30m)",
+            "Map automation projects to resume (1d)",
+            "Submit (1d)"
+          ],
+          "dimensions": {
+            "career": 6,
+            "interest": 6,
+            "prestige": 6,
+            "deadline": 2,
+            "skill": 6,
+            "time": 5,
+            "eligible": "yes"
+          },
+          "pitch": "📍 Birmingham, Mi",
+          "facts": {
+            "company": "UBS",
+            "location": "Birmingham, MI"
+          },
+          "key": "a1b38f7c9e4a"
+        },
+        {
+          "title": "Nuro — Embedded Software Engineer Intern",
+          "url": "https://nuro.ai/careersitem?gh_jid=8470421",
+          "source": "internships",
+          "description": "internship | Nuro | Mountain View, CA | Summer 2027 | Other",
+          "deadline": null,
+          "tags": [
+            "internship",
+            "focus:internship",
+            "eligibility:verify"
+          ],
+          "native_id": "04a04c63-f22f-4c1e-8a72-f5086a5cb891",
+          "score": 8,
+          "ai_score": 6,
+          "ai_summary": "Nuro embedded software aligns with AI hardware interests and high‑profile startup prestige",
+          "action_plan": [
+            "Explore Nuro intern page (30m)",
+            "Highlight robotics/embedded work (1d)",
+            "Apply (1d)"
+          ],
+          "dimensions": {
+            "career": 6,
+            "interest": 5,
+            "prestige": 7,
+            "deadline": 2,
+            "skill": 7,
+            "time": 5,
+            "eligible": "yes"
+          },
+          "pitch": "📍 Mountain View, Ca",
+          "facts": {
+            "company": "Nuro",
+            "location": "Mountain View, CA"
+          },
+          "key": "0e87d4ef6c11"
+        },
+        {
+          "title": "Empower — Data Scientist Intern",
+          "url": "https://empower.wd12.myworkdayjobs.com/empower/job/CO-Greenwood-Village/Summer-2027-Intern---Data-Scientist_R0064444",
+          "source": "internships",
+          "description": "internship | Empower | Greenwood Village, CO | Summer 2027 | Other",
+          "deadline": null,
+          "tags": [
+            "internship",
+            "focus:internship",
+            "eligibility:verify"
+          ],
+          "native_id": "f7487d0b-6f1f-4df8-ae6c-3f999309caae",
+          "score": 8,
+          "ai_score": 5,
+          "ai_summary": "Empower data science role offers practical AI modeling experience, moderate prestige",
+          "action_plan": [
+            "Review Empower internship (30m)",
+            "Tailor CV with data‑science achievements (1d)",
+            "Apply (1d)"
+          ],
+          "dimensions": {
+            "career": 5,
+            "interest": 5,
+            "prestige": 5,
+            "deadline": 2,
+            "skill": 5,
+            "time": 5,
+            "eligible": "yes"
+          },
+          "pitch": "📍 Greenwood Village, Co",
+          "facts": {
+            "company": "Empower",
+            "location": "Greenwood Village, CO"
+          },
+          "key": "b17450d41458"
+        },
+        {
+          "title": "Security Consultant Intern — CloudSEK",
+          "url": "https://job-boards.greenhouse.io/cloudsek/jobs/6115382004",
+          "source": "ats",
+          "description": "CloudSEK | Bengaluru, Karnataka, India | via Greenhouse",
+          "deadline": null,
+          "tags": [
+            "internship",
+            "focus:internship"
+          ],
+          "native_id": "gh:cloudsek:6115382004",
+          "score": 8,
+          "ai_score": 4,
+          "ai_summary": "CloudSEK interns build security tools; relevant skill growth but local, no international signal",
+          "action_plan": [
+            "Apply by end of month",
+            "Leverage TaskFlow/Nova portfolio for security focus"
+          ],
+          "dimensions": {
+            "career": 4,
+            "interest": 3,
+            "prestige": 4,
+            "deadline": 0,
+            "skill": 5,
+            "time": 6,
+            "eligible": "yes",
+            "elig_note": "student"
+          },
+          "pitch": "📍 Bengaluru, Karnataka, India",
+          "facts": {
+            "company": "CloudSEK",
+            "location": "Bengaluru, Karnataka, India",
+            "platform": "Greenhouse"
+          },
+          "key": "e800de1b8fd5"
+        },
+        {
+          "title": "Security Researcher - Intern — CloudSEK",
+          "url": "https://job-boards.greenhouse.io/cloudsek/jobs/6251277004",
+          "source": "ats",
+          "description": "CloudSEK | Bengaluru, Karnataka, India | via Greenhouse",
+          "deadline": null,
+          "tags": [
+            "internship",
+            "focus:internship"
+          ],
+          "native_id": "gh:cloudsek:6251277004",
+          "score": 8,
+          "ai_score": 4,
+          "ai_summary": "Offensive security research aligns with AI agent/agentic systems interest; builds real portfolio",
+          "action_plan": [
+            "Apply ASAP",
+            "Show Nova/TaskFlow security projects in application"
+          ],
+          "dimensions": {
+            "career": 5,
+            "interest": 4,
+            "prestige": 5,
+            "deadline": 0,
+            "skill": 6,
+            "time": 7,
+            "eligible": "yes",
+            "elig_note": "student"
+          },
+          "pitch": "📍 Bengaluru, Karnataka, India",
+          "facts": {
+            "company": "CloudSEK",
+            "location": "Bengaluru, Karnataka, India",
+            "platform": "Greenhouse"
+          },
+          "key": "82af18655726"
+        },
+        {
+          "title": "Revenue Internship",
+          "url": "https://unstop.com/internships/revenue-internship-stayvista-1907153",
+          "source": "unstop",
+          "description": "internship | online | Pay: Rs 5,000/month | Location: Mumbai | Eligibility: open to: students, fresher; courses: mba1, mba2, bba, bSchoolOthers, bcom, mcom (+29 more) | Team size: 1-1 | By StayVista | StayVista is hiring for Revenue Intern About the Company StayVista is a hospitality brand offering curated villa stays and guest experiences across India. The team works to make group getaways memorable through carefully selected homes and attentive service. This internship offers exposure to revenue operations in a growing hospitality environment, with opportunities to learn through day-to-day OTA and food and beverage support. Responsibilities Support management of OTA listings, including inventory, rates, content updates, audits and quality checks. Monitor platform performance and booking trends, and assist with preparing revenue reports and operational updates. Help manage guest reviews ",
+          "deadline": "2027-01-14",
+          "tags": [
+            "internship",
+            "focus:internship"
+          ],
+          "native_id": "1907153",
+          "score": 7,
+          "ai_score": 3,
+          "ai_summary": "Hospitality revenue ops lacks AI/ML relevance; low leverage for his goals",
+          "action_plan": [
+            "Apply before 2027 deadline",
+            "Focus on transferable ops skills"
+          ],
+          "dimensions": {
+            "career": 3,
+            "interest": 2,
+            "prestige": 3,
+            "deadline": 2,
+            "skill": 4,
+            "time": 3,
+            "eligible": "yes",
+            "elig_note": "student"
+          },
+          "pitch": "💰 ₹5,000/month\n📍 Mumbai",
+          "facts": {
+            "pay_min": 5000,
+            "pay_max": 5000,
+            "cities": [
+              "Mumbai"
+            ],
+            "company": "StayVista",
+            "category": "internships",
+            "region": "online"
+          },
+          "key": "b256eb1ae968"
+        },
+        {
+          "title": "Customer Threat Advisor - Intern (Offensive) — CloudSEK",
+          "url": "https://job-boards.greenhouse.io/cloudsek/jobs/6272366004",
+          "source": "ats",
+          "description": "CloudSEK | Bengaluru, Karnataka, India | via Greenhouse",
+          "deadline": null,
+          "tags": [
+            "internship",
+            "focus:internship"
+          ],
+          "native_id": "gh:cloudsek:6272366004",
+          "score": 7,
+          "ai_score": 5,
+          "ai_summary": "Offensive security directly enables AI agent security applications; high skill growth",
+          "action_plan": [
+            "Apply immediately",
+            "Highlight AI/ML security work from Nova"
+          ],
+          "dimensions": {
+            "career": 5,
+            "interest": 5,
+            "prestige": 5,
+            "deadline": 0,
+            "skill": 7,
+            "time": 8,
+            "eligible": "yes",
+            "elig_note": "student"
+          },
+          "pitch": "📍 Bengaluru, Karnataka, India",
+          "facts": {
+            "company": "CloudSEK",
+            "location": "Bengaluru, Karnataka, India",
+            "platform": "Greenhouse"
+          },
+          "key": "29410a70cbf2"
+        },
+        {
+          "title": "Product Specialist - Intern — CloudSEK",
+          "url": "https://job-boards.greenhouse.io/cloudsek/jobs/6272361004",
+          "source": "ats",
+          "description": "CloudSEK | Bengaluru, Karnataka, India | via Greenhouse",
+          "deadline": null,
+          "tags": [
+            "internship",
+            "focus:internship"
+          ],
+          "native_id": "gh:cloudsek:6272361004",
+          "score": 7,
+          "ai_score": 4,
+          "ai_summary": "Product role at CloudSEK offers portfolio value but limited AI/ML signal",
+          "action_plan": [
+            "Apply before roles fill",
+            "Connect to AI product experience"
+          ],
+          "dimensions": {
+            "career": 4,
+            "interest": 3,
+            "prestige": 4,
+            "deadline": 0,
+            "skill": 5,
+            "time": 6,
+            "eligible": "yes",
+            "elig_note": "student"
+          },
+          "pitch": "📍 Bengaluru, Karnataka, India",
+          "facts": {
+            "company": "CloudSEK",
+            "location": "Bengaluru, Karnataka, India",
+            "platform": "Greenhouse"
+          },
+          "key": "76e84b2750da"
+        },
+        {
+          "title": "People Ops Intern — Prodigal",
+          "url": "https://job-boards.greenhouse.io/prodigal/jobs/5284033007",
+          "source": "ats",
+          "description": "Prodigal | Mumbai | via Greenhouse",
+          "deadline": null,
+          "tags": [
+            "internship",
+            "focus:internship"
+          ],
+          "native_id": "gh:prodigal:5284033007",
+          "score": 7,
+          "ai_score": 3,
+          "ai_summary": "People Ops lacks technical AI relevance; low career/interest alignment",
+          "action_plan": [
+            "Apply if no better options",
+            "Focus on soft skills"
+          ],
+          "dimensions": {
+            "career": 3,
+            "interest": 2,
+            "prestige": 3,
+            "deadline": 0,
+            "skill": 4,
+            "time": 5,
+            "eligible": "yes",
+            "elig_note": "student"
+          },
+          "pitch": "📍 Mumbai",
+          "facts": {
+            "company": "Prodigal",
+            "location": "Mumbai",
+            "platform": "Greenhouse"
+          },
+          "key": "fcf2835cb158"
+        },
+        {
+          "title": "Learn AR with SPECS",
+          "url": "https://learn-specs.devpost.com/",
+          "source": "devpost",
+          "description": "hackathon | Online | Dec 22, 2026 - Jan 25, 2027 | prize $ 2,500 | themes: AR/VR, Machine Learning/AI, Design",
+          "deadline": "2027-01-25",
+          "tags": [
+            "hackathon",
+            "focus:off-topic"
+          ],
+          "native_id": "32423",
+          "score": 7,
+          "ai_score": 6,
+          "ai_summary": "AR hackathon with AI theme builds portfolio and AI agent skills; national competition signal",
+          "action_plan": [
+            "Register by Dec 2026",
+            "Build AR+LLM prototype using TaskFlow"
+          ],
+          "dimensions": {
+            "career": 5,
+            "interest": 8,
+            "prestige": 5,
+            "deadline": 2,
+            "skill": 7,
+            "time": 7,
+            "eligible": "yes",
+            "elig_note": "student"
+          },
+          "pitch": "",
+          "key": "45099e335015"
+        },
+        {
+          "title": "kAIzen - A GenAI Product Hackathon",
+          "url": "https://unstop.com/competitions/kaizen-a-genai-product-hackathon-texlence-2027-techno-product-management-festival-xavier-school-of-manageme-1907788",
+          "source": "unstop",
+          "description": "competition | online | Remote/WFH | Eligibility: open to: students; courses: allEngineering, btech, mtech, integrated, engOthers, bca (+18 more) | Team size: 1-3 | By Xavier School of Management (XLRI) | kAIzen is an agentic AI product hackathon hosted by TeXLence, XLRI The best products often borrow ideas that already work. In kAIzen , teams pick a useful feature, habit loop or interaction pattern from one app, adapt it to solve a real problem in a completely different one, and bring it to life as an AI-assisted prototype. Think Duolingo-style streaks for on-time bill payments in CRED, or a Spotify Wrapped for Groww. With teams competing from leading B-schools and engineering colleges across the country, this is your chance to build, pitch and win at a national level. About TeXLence: TeXLence 2027 is the largest Techno Product Management festival across Indian B-schools, organised annually ",
+          "deadline": "2027-01-08",
+          "tags": [
+            "competition",
+            "focus:off-topic"
+          ],
+          "native_id": "1907788",
+          "score": 7,
+          "ai_score": 8,
+          "ai_summary": "Elite AI hackathon (XLRI/TeXLence) creates international network, AI agent prototypes, and signals top-tier potential",
+          "action_plan": [
+            "Apply by Jan 5 2027",
+            "Form team with AI expertise",
+            "Build agentic prototype using Nova"
+          ],
+          "dimensions": {
+            "career": 9,
+            "interest": 10,
+            "prestige": 9,
+            "deadline": 2,
+            "skill": 9,
+            "time": 8,
+            "regret": true,
+            "eligible": "yes",
+            "elig_note": "student"
+          },
+          "pitch": "⏳ 7 days left",
+          "facts": {
+            "remote": true,
+            "company": "Xavier School of Management (XLRI)",
+            "category": "competitions",
+            "region": "online"
+          },
+          "key": "fcc6b164c4e3"
+        },
+        {
+          "title": "Hackathon-AI for Business Reinvention",
+          "url": "https://unstop.com/hackathons/hackathon-ai-for-business-reinvention-yukti-27-thiagarajar-school-of-management-tsm-tamil-nadu-1888883",
+          "source": "unstop",
+          "description": "hackathon | offline | Eligibility: open to: students; courses: btech, mtech, integrated, bca, bba, mba2 (+25 more) | Team size: 2-3 | Prize: cash 30000 | By Thiagarajar School of Management (TSM), Tamil Nadu | For Registration and Queries: www.yuktitsm.com Registration Fees Per Member : Rs 500 The future of business belongs to those who dare to think differently. This event brings creative minds, business enthusiasts and technology-driven thinkers together to examine how Artificial Intelligence is reshaping industries. Challenge Tracks Track 1: AI for Marketing and Customer Experience Track 2: AI for Business Operations Track 3: AI for Entrepreneurship and Small Businesses Rules & Regulations The event is an offline, laptop-based hackathon. Each team must consist of 2–3 members. Each team must bring at least one laptop. Participants must develop innovative solutions using AI and business concepts.",
+          "deadline": "2027-01-20",
+          "tags": [
+            "hackathon",
+            "focus:off-topic"
+          ],
+          "native_id": "1888883",
+          "score": 7,
+          "ai_score": 3,
+          "ai_summary": "Business‑focused hackathon, little AI relevance for his builder path",
+          "action_plan": [
+            "Read brief, form 2‑person team (1d)",
+            "Register (2h)",
+            "Sketch business use‑case (4h)",
+            "Build prototype (1‑2d)"
+          ],
+          "dimensions": {
+            "career": 2,
+            "interest": 2,
+            "prestige": 3,
+            "deadline": 7,
+            "skill": 4,
+            "time": 5,
+            "eligible": "yes"
+          },
+          "pitch": "🏆 ₹30,000 in prizes",
+          "facts": {
+            "company": "Thiagarajar School of Management (TSM), Tamil Nadu",
+            "category": "hackathons",
+            "region": "offline"
+          },
+          "key": "12204821de6c"
+        },
+        {
+          "title": "Kaggle Clash",
+          "url": "https://unstop.com/competitions/kaggle-clash-meraki-2027-indian-institute-of-information-technology-iiit-una-1907749",
+          "source": "unstop",
+          "description": "competition | offline | Eligibility: open to: students; courses: btech, integrated, diploma | Team size: 2-3 | Prize: cash 5000 | By Indian Institute of Information Technology (IIIT), Una | Kaggle Clash is a competitive machine learning event that tests how well teams can build, optimize, and explain real ML solutions. Over three rounds, participants go from theory to practice to building an AI agent of their own. It starts with a quick-fire quiz on ML fundamentals, TensorFlow, and the maths behind data science. The top teams move on to an online Kaggle contest on a structured dataset, where a hidden test set and a live leaderboard decide who has the best model. The finalists then take on an agent-building challenge, choosing between Computer Vision and NLP, and build an AI agent that solves a task and holds up on inputs it has never seen. Along the way, teams are judged on mor",
+          "deadline": "2027-01-31",
+          "tags": [
+            "competition",
+            "focus:off-topic"
+          ],
+          "native_id": "1907749",
+          "score": 7,
+          "ai_score": 7,
+          "ai_summary": "Kaggle‑style ML contest aligns with his AI/ML focus and builds portfolio",
+          "action_plan": [
+            "Form team, read rules (2h)",
+            "Quick‑fire quiz prep (4h)",
+            "Join online Kaggle round (2d)",
+            "Agent build sprint (3d)"
+          ],
+          "dimensions": {
+            "career": 7,
+            "interest": 8,
+            "prestige": 6,
+            "deadline": 6,
+            "skill": 7,
+            "time": 6,
+            "regret": true,
+            "eligible": "yes"
+          },
+          "pitch": "🏆 ₹5,000 in prizes",
+          "facts": {
+            "company": "Indian Institute of Information Technology (IIIT), Una",
+            "category": "competitions",
+            "region": "offline"
+          },
+          "key": "585919335bfa"
+        },
+        {
+          "title": "HACKATHON- BEYOND AI VERSE",
+          "url": "https://unstop.com/hackathons/hackathon-beyond-ai-verse-dnyanvilas-college-of-engineering-pune-1906840",
+          "source": "unstop",
+          "description": "hackathon | offline | Eligibility: open to: students; passout: 2027, 2028, 2029; courses: btech, bca, mca, mca1, mcm, diploma | Team size: 1-5 | By Dnyanvilas College of Engineering, Pune | Rules: Register on time with accurate details, carry your college ID and nominate a team leader. Build the project during the hackathon on the selected theme, using your own work. Acknowledge external libraries, datasets and resources. AI tools are strictly banned, including AI coding assistants and AI-generated content. Tell the organisers about special software or hardware needs at least 15 days before the event. Submit the project title, theme, problem statement, solution, architecture, technologies and presentation or demo before the deadline. Follow the schedule, get permission before leaving campus, and keep food and rest areas clean. No misconduct, unauthorised software installation o",
+          "deadline": "2027-01-05",
+          "tags": [
+            "hackathon",
+            "focus:off-topic"
+          ],
+          "native_id": "1906840",
+          "score": 7,
+          "ai_score": 4,
+          "ai_summary": "AI tools banned, low relevance to his generative‑AI goals",
+          "action_plan": [
+            "Confirm eligibility (1h)",
+            "Assemble team (1d)",
+            "Plan non‑AI solution (3h)",
+            "Develop during hack (1d)"
+          ],
+          "dimensions": {
+            "career": 3,
+            "interest": 3,
+            "prestige": 3,
+            "deadline": 8,
+            "skill": 4,
+            "time": 5,
+            "eligible": "yes"
+          },
+          "pitch": "⏳ 4 days left",
+          "facts": {
+            "company": "Dnyanvilas College of Engineering, Pune",
+            "category": "hackathons",
+            "region": "offline"
+          },
+          "key": "66ed14e993bd"
+        },
+        {
+          "title": "TERRA NOVA Powered By Starscapes",
+          "url": "https://unstop.com/competitions/terra-nova-powered-by-starscapes-manipal-university-mu-jaipur-1907635",
+          "source": "unstop",
+          "description": "competition | online | Remote/WFH | Team size: 1-4 | Prize: cash 2500 | By Manipal University (MU), Jaipur | TERRA NOVA: WORLDS BEYOND Powered by Starscapes Build a world no one has ever seen. TERRA NOVA is an online exoplanet design challenge by COSMOS – The Science Club, Manipal University Jaipur . Design your own planet beyond our Solar System, bring it to life as an explorable 3D model, and take us on a virtual tour. YOUR MISSION • Design an original exoplanet with its own identity and environment. • Build a detailed 3D Online Virtual model , inspired by the Google Earth experience, using any suitable software. • Shape its landscape: mountains, oceans, valleys, deserts, craters, ice caps and more. • Define its size, atmosphere, temperature, gravity, terrain and potential habitability. • Present",
+          "deadline": "2027-01-09",
+          "tags": [
+            "competition",
+            "focus:off-topic"
+          ],
+          "native_id": "1907635",
+          "score": 7,
+          "ai_score": 2,
+          "ai_summary": "Exoplanet design unrelated to AI engineering or resume signal",
+          "action_plan": [
+            "Read challenge brief (30m)",
+            "Sketch concept (2h)",
+            "Create 3D model (1‑2d)"
+          ],
+          "dimensions": {
+            "career": 1,
+            "interest": 1,
+            "prestige": 2,
+            "deadline": 7,
+            "skill": 3,
+            "time": 4,
+            "eligible": "yes"
+          },
+          "pitch": "🏆 ₹2,500 in prizes\n⏳ 8 days left",
+          "facts": {
+            "remote": true,
+            "company": "Manipal University (MU), Jaipur",
+            "category": "competitions",
+            "region": "online"
+          },
+          "key": "7759ea8a223d"
+        },
+        {
+          "title": "Turbo Horizon 1.0",
+          "url": "https://unstop.com/hackathons/turbo-horizon-10-kpr-institute-of-engineering-and-technology-coimbatore-1862324",
+          "source": "unstop",
+          "description": "hackathon | offline | Eligibility: open to: students; courses: allEngineering, btech, mtech, integrated, engOthers, bca (+5 more) | Team size: 2-4 | By KPR Institute of Engineering and Technology Coimbatore | Ready to innovate, code, collaborate, and compete? Get your team together and turn your ideas into impactful solutions! Hackathon Tracks: Generative AI Machine & Deep Learning Computer Vision Internet of Things (IoT) Smart Automation Cyber Security Event Details: Date: February 5 & 6 Duration: 24 hours Online Development: 18 hours - Work from anywhere, starting from your registration date. Offline Hackathon: 6 hours - At KPRIET on 06 February 2027. Venue: KPR Institute of Engineering and Technology (KPRIET) Team Size: 2-4 members Registration Fee: Rs. 300 per head Perks & Highlights: Exciting cash prizes! Certificates for all participants. Special certificates for winners. Complimentary afte",
+          "deadline": "2027-01-02",
+          "tags": [
+            "hackathon",
+            "focus:off-topic"
+          ],
+          "native_id": "1862324",
+          "score": 7,
+          "ai_score": 6,
+          "ai_summary": "Generative‑AI track matches interests; decent resume boost if won",
+          "action_plan": [
+            "Register (15m)",
+            "Pick track (1h)",
+            "Prototype core model (2d)",
+            "Finalize demo (1d)"
+          ],
+          "dimensions": {
+            "career": 6,
+            "interest": 7,
+            "prestige": 5,
+            "deadline": 7,
+            "skill": 6,
+            "time": 5,
+            "regret": true,
+            "eligible": "yes"
+          },
+          "pitch": "💸 entry fee ₹300\n⏳ closes in 1 day",
+          "facts": {
+            "company": "KPR Institute of Engineering and Technology Coimbatore",
+            "category": "hackathons",
+            "region": "offline"
+          },
+          "key": "7ca8cb090a29"
+        },
+        {
+          "title": "HackQuest",
+          "url": "https://unstop.com/quiz/hackquest-2027-rvr-jc-college-of-engineering-1906803",
+          "source": "unstop",
+          "description": "competition | offline | Eligibility: open to: students; passout: 2028, 2029; courses: btech | Team size: 2-4 | Prize: cash 4000 | By R.V.R. & J.C. College of Engineering | Round 1 is an online preliminary screening assessment designed to evaluate participants' technical knowledge, logical reasoning, analytical thinking, and problem-solving abilities. The assessment covers five domains: UI/UX Design Logical Reasoning Python in AI Java Programming Data Structures & Algorithms (DSA) Assessment Pattern: Total Questions: 25 Duration: 20 Minutes Question Type: Multiple Choice Questions (MCQs) Total Marks: 25 Marks per Question: 1 Negative Marking: No Guidelines & Rules: Participants must complete the assessment within the allotted 20 minutes. All questions are compulsory. Only one option must be selected for each question. Use of AI tools, external websites, mobile ",
+          "deadline": "2027-01-07",
+          "tags": [
+            "competition",
+            "focus:off-topic"
+          ],
+          "native_id": "1906803",
+          "score": 7,
+          "ai_score": 4,
+          "ai_summary": "General tech quiz, limited AI relevance, modest credential value",
+          "action_plan": [
+            "Sign up (10m)",
+            "Study basics (3h)",
+            "Take assessment (20m)"
+          ],
+          "dimensions": {
+            "career": 3,
+            "interest": 3,
+            "prestige": 3,
+            "deadline": 7,
+            "skill": 4,
+            "time": 5,
+            "eligible": "yes"
+          },
+          "pitch": "🏆 ₹4,000 in prizes\n⏳ 6 days left",
+          "facts": {
+            "company": "R.V.R. & J.C. College of Engineering",
+            "category": "competitions",
+            "region": "offline"
+          },
+          "key": "bce4be90c944"
+        },
+        {
+          "title": "Vibe Coding Hackathon 2027",
+          "url": "https://unstop.com/hackathons/vibe-coding-hackathon-2027-builderunionlabs-1907549",
+          "source": "unstop",
+          "description": "hackathon | online | Remote/WFH | Eligibility: open to: students; courses: allEngineering, btech, mtech, integrated, engOthers, bca (+40 more) | Team size: 1-2 | Prize: cash 60000 | By BuilderUnionLabs | Vibe Coding Hackathon 2027 is a build challenge where you create a working app by prompting AI tools. Kickoff Call: Saturday, 9 January 2027, 11:00 AM IST (online). We will explain the problem statements, rules, submission process and judging, and answer questions. The joining link will be shared with registered participants. WhatsApp Group: Join WhatsApp Groups for More Details on Hackahton: Join Now Eligibility: Open to students of all colleges, degrees and years, and to recent graduates. No prior coding experience is needed. Each participant needs a laptop and an internet connection. Team Formation: Team Size: 1 to 2 members. Solo participation is allowed. Inter-College Team Members: Allo",
+          "deadline": "2027-01-09",
+          "tags": [
+            "hackathon",
+            "focus:off-topic"
+          ],
+          "native_id": "1907549",
+          "score": 7,
+          "ai_score": 5,
+          "ai_summary": "Build‑app hack using AI tools, decent skill gain but low prestige",
+          "action_plan": [
+            "Join WhatsApp group (5m)",
+            "Attend kickoff call (1h)",
+            "Define app idea (2h)",
+            "Develop with AI prompts (2d)"
+          ],
+          "dimensions": {
+            "career": 5,
+            "interest": 6,
+            "prestige": 4,
+            "deadline": 7,
+            "skill": 5,
+            "time": 5,
+            "eligible": "yes"
+          },
+          "pitch": "🏆 ₹60,000 in prizes\n⏳ 8 days left",
+          "facts": {
+            "remote": true,
+            "company": "BuilderUnionLabs",
+            "category": "hackathons",
+            "region": "online"
+          },
+          "key": "5dcc82be048e"
+        },
+        {
+          "title": "Microsoft Research India - Internships & Fellowships",
+          "url": "https://www.microsoft.com/en-us/research/lab/microsoft-research-india/",
+          "source": "programs",
+          "description": "[WINDOW OPEN] The MSR India Research Fellow programme takes fresh graduates for 1-2 years of paid full-time research, and is one of the strongest research credentials available in India without a PhD. (Typical window: Research Fellow intake ~Jan-Mar)",
+          "deadline": "2027-01-31",
+          "tags": [
+            "research",
+            "internship",
+            "fellowship",
+            "microsoft",
+            "india",
+            "paid",
+            "in-season",
+            "focus:internship",
+            "eligibility:verify"
+          ],
+          "native_id": "msr-india-2027",
+          "score": 6,
+          "ai_score": 9,
+          "ai_summary": "Top‑tier Microsoft research fellowship, huge resume signal and skill growth · ⚠ verify eligibility: requires fresh graduate; Mohith is still",
+          "action_plan": [
+            "Verify eligibility (1h)",
+            "Prepare CV & statement (4h)",
+            "Gather references (2h)",
+            "Submit application (1d)"
+          ],
+          "dimensions": {
+            "career": 9,
+            "interest": 8,
+            "prestige": 9,
+            "deadline": 8,
+            "skill": 9,
+            "time": 7,
+            "regret": true,
+            "eligible": "unclear",
+            "elig_note": "requires fresh graduate; Mohith is still a student"
+          },
+          "pitch": "🏢 Microsoft",
+          "key": "e9fd0b953577"
+        },
+        {
+          "title": "Non Tech Execution Workshop",
+          "url": "https://unstop.com/workshops-webinars/non-tech-execution-workshop-xcifus-1892199",
+          "source": "unstop",
+          "description": "workshop | online | Remote/WFH | Eligibility: open to: students, fresher; courses: btech, bca, bba, bcom, bsc, ba (+6 more) | Team size: 1-1 | By XCIFUS | A 2-hour live, non-tech execution workshop for young student founders to launch a profitable service, D2C brand, or business without coding or capital. Date: Sunday, 10th January 2027 Time: 11:00 AM to 1:00 PM IST Venue: Online via Private Google Meet (Link shared with registered participants 2 hours before the session through registered email and Unstop dashboard) Fee: Free (₹0) Perks: Official Digital Participation Certificate About the Workshop: Do you have a business idea, or want to start a profitable service, agency, or D2C brand in college, but feel stuck because you cannot code or lack funding? Most student startups fail not because of a bad product, but because founders build before",
+          "deadline": "2027-01-10",
+          "tags": [
+            "workshop",
+            "focus:off-topic"
+          ],
+          "native_id": "1892199",
+          "score": 6,
+          "ai_score": 2,
+          "ai_summary": "Off‑topic non‑tech workshop, low AI relevance, but easy to attend.",
+          "action_plan": [
+            "Register on Unstop (5 min)",
+            "Add calendar reminder for 10 Jan (2 min)",
+            "Attend live session (2 h)"
+          ],
+          "dimensions": {
+            "career": 2,
+            "interest": 1,
+            "prestige": 2,
+            "deadline": 5,
+            "skill": 2,
+            "time": 3,
+            "eligible": "yes"
+          },
+          "pitch": "⏳ 9 days left",
+          "facts": {
+            "remote": true,
+            "company": "XCIFUS",
+            "category": "workshops",
+            "region": "online"
+          },
+          "key": "8b3937bb24d7"
+        },
+        {
+          "title": "Intern - Clinical Research — Dozee",
+          "url": "https://jobs.lever.co/dozee/0e4a7863-9405-4e89-a961-acc4a94cf7bc",
+          "source": "ats",
+          "description": "Dozee | Lake Jackson, Texas | via Lever",
+          "deadline": null,
+          "tags": [
+            "internship",
+            "focus:internship",
+            "eligibility:verify"
+          ],
+          "native_id": "lever:dozee:0e4a7863-9405-4e89-a961-acc4a94cf7bc",
+          "score": 5,
+          "ai_score": 1,
+          "ai_summary": "Unclear if a CS student can apply; low AI relevance. · ⚠ verify eligibility: Clinical research may require medical/health background not ",
+          "action_plan": [
+            "Check Dozee job posting for eligibility (5 min)",
+            "If eligible, prepare brief CV (30 min)"
+          ],
+          "dimensions": {
+            "career": 1,
+            "interest": 1,
+            "prestige": 1,
+            "deadline": 0,
+            "skill": 1,
+            "time": 2,
+            "eligible": "unclear",
+            "elig_note": "Clinical research may require medical/health background not "
+          },
+          "pitch": "📍 Lake Jackson, Texas",
+          "facts": {
+            "company": "Dozee",
+            "location": "Lake Jackson, Texas",
+            "platform": "Lever"
+          },
+          "key": "d5713595d50a"
+        },
+        {
+          "title": "AI/ML in Biotechnology",
+          "url": "https://unstop.com/workshops-webinars/aiml-in-biotechnology-iit-hyderabad-1869916",
+          "source": "unstop",
+          "description": "workshop | offline | Eligibility: open to: students; courses: allEngineering, btech, mtech, integrated, engOthers, bca (+5 more) | Team size: 1-1 | By Indian Institute of Technology (IIT), Hyderabad | Organised by Elan & nVision , a student body of IIT Hyderabad , this workshop introduces students and enthusiasts to the fundamentals of AI and Machine Learning in biotechnology, covering ML basics, biological data, protein structure prediction, drug discovery, genomics, and generative models for biology. Through engaging lectures and hands-on sessions, participants will explore how AI/ML models can analyse biological data, predict molecular properties, accelerate drug discovery, and support new research in the life sciences. What You Will Learn Understand the fundamentals of Machine Learning, Deep Learning, and Generative AI as applied to biology. Learn how to work with biological data such",
+          "deadline": "2027-01-29",
+          "tags": [
+            "workshop",
+            "focus:off-topic"
+          ],
+          "native_id": "1869916",
+          "score": 4,
+          "ai_score": 4,
+          "ai_summary": "AI/ML basics for biotech, modest relevance to AI interests, good skill boost.",
+          "action_plan": [
+            "Apply via Unstop (5 min)",
+            "Review IIT‑Hyderabad workshop agenda (10 min)",
+            "Attend offline session (4 h)"
+          ],
+          "dimensions": {
+            "career": 4,
+            "interest": 5,
+            "prestige": 3,
+            "deadline": 6,
+            "skill": 5,
+            "time": 4,
+            "eligible": "yes"
+          },
+          "pitch": "",
+          "facts": {
+            "company": "Indian Institute of Technology (IIT), Hyderabad",
+            "category": "workshops",
+            "region": "offline"
+          },
+          "key": "fd22ac7075c6"
+        },
+        {
+          "title": "Global Leadership Research Conference 2027",
+          "url": "https://unstop.com/conferences/global-leadership-research-conference-2027-glrc-2027-amity-business-school-1773358",
+          "source": "unstop",
+          "description": "conference | hybrid | Team size: 1-5 | By Amity Business School | 12th Global Leadership Research Conference (GLRC 2027) Theme: Leadership in the Age of AI Organised by: Amity Business School, Amity University Uttar Pradesh, Noida Dates: 16–17 February 2027 Venue: F-3 Block, Amity Business School, Sector 125, Noida, Uttar Pradesh, India Guidelines: Eligibility: Faculty members, research scholars, students, academicians, and industry professionals interested in management, leadership, artificial intelligence, and related disciplines are encouraged to explore participation, subject to the eligibility criteria specified in the official conference guidelines. Research Paper Tracks: Participants can submit research papers under the following four tracks: Genera",
+          "deadline": "2027-01-31",
+          "tags": [
+            "conference",
+            "focus:off-topic"
+          ],
+          "native_id": "1773358",
+          "score": 4,
+          "ai_score": 3,
+          "ai_summary": "Leadership conference with AI theme, decent resume signal, but not core building.",
+          "action_plan": [
+            "Submit abstract/paper if needed (30 min)",
+            "Book travel/hybrid attendance (1 h)",
+            "Participate in sessions (2 d)"
+          ],
+          "dimensions": {
+            "career": 3,
+            "interest": 3,
+            "prestige": 4,
+            "deadline": 5,
+            "skill": 3,
+            "time": 5,
+            "eligible": "yes"
+          },
+          "pitch": "",
+          "facts": {
+            "company": "Amity Business School",
+            "category": "conferences",
+            "region": "hybrid"
+          },
+          "key": "63636cebb1e7"
+        },
+        {
+          "title": "Business Development Internship",
+          "url": "https://unstop.com/internships/business-development-internship-hanuman-web-studio-1906955",
+          "source": "unstop",
+          "description": "internship | online | Pay: Rs 5,000-35,000/month | Remote/WFH | Eligibility: open to: fresher, students; courses: allEngineering | Team size: 1-1 | By Hanuman Web Studio | Hanuman Web Studio is hiring for Business Development Intern About the Company Hanuman Web Studio is a web development and hospitality ERP software agency supporting businesses with digital experiences and operational technology. The team is seeking a part-time Business Development & Student Growth Partner to introduce its website and ERP solutions to prospective clients and help expand its reach. This remote internship is open to college students across India and offers a performance-based monthly stipend tied to sales commission. Responsibilities Identify and connect with businesses that may benefit from website development or hospitality ERP solutions. Understand prospective clients’ need",
+          "deadline": "2027-01-14",
+          "tags": [
+            "internship",
+            "focus:internship"
+          ],
+          "native_id": "1906955",
+          "score": 3,
+          "ai_score": 2,
+          "ai_summary": "Business development role, low AI relevance, modest skill gain.",
+          "action_plan": [
+            "Apply on Unstop (5 min)",
+            "Prepare short pitch deck (30 min)",
+            "Start outreach tasks (weekly)"
+          ],
+          "dimensions": {
+            "career": 2,
+            "interest": 1,
+            "prestige": 2,
+            "deadline": 6,
+            "skill": 2,
+            "time": 4,
+            "eligible": "yes"
+          },
+          "pitch": "💰 ₹35,000/month\n🏠 remote",
+          "facts": {
+            "pay_min": 5000,
+            "pay_max": 35000,
+            "remote": true,
+            "company": "Hanuman Web Studio",
+            "category": "internships",
+            "region": "online"
+          },
+          "key": "12106a919221"
+        },
+        {
+          "title": "Founder's Office Intern (Talent) — Prodigal",
+          "url": "https://job-boards.greenhouse.io/prodigal/jobs/5334232007",
+          "source": "ats",
+          "description": "Prodigal | Mumbai | via Greenhouse",
+          "deadline": null,
+          "tags": [
+            "internship",
+            "focus:internship"
+          ],
+          "native_id": "gh:prodigal:5334232007",
+          "score": 3,
+          "ai_score": 5,
+          "ai_summary": "Founder's office role aligns with entrepreneur goal, good network, moderate urgency.",
+          "action_plan": [
+            "Submit application via Greenhouse (5 min)",
+            "Prepare one‑page founder‑office pitch (20 min)",
+            "Follow up after 1 wk"
+          ],
+          "dimensions": {
+            "career": 5,
+            "interest": 4,
+            "prestige": 5,
+            "deadline": 4,
+            "skill": 6,
+            "time": 5,
+            "eligible": "yes"
+          },
+          "pitch": "📍 Mumbai",
+          "facts": {
+            "company": "Prodigal",
+            "location": "Mumbai",
+            "platform": "Greenhouse"
+          },
+          "key": "c25761e94a4d"
+        },
+        {
+          "title": "Interesting Research from 1926",
+          "url": "https://bcmullins.github.io/research-from-1926/",
+          "source": "hackernews",
+          "description": "",
+          "deadline": null,
+          "tags": [
+            "news",
+            "focus:off-topic"
+          ],
+          "native_id": "51141396",
+          "score": 3,
+          "ai_score": 0,
+          "ai_summary": "Just a news item, not an actionable opportunity.",
+          "action_plan": [],
+          "dimensions": {
+            "career": 0,
+            "interest": 0,
+            "prestige": 0,
+            "deadline": 0,
+            "skill": 0,
+            "time": 0,
+            "eligible": "yes"
+          },
+          "pitch": "",
+          "key": "32afb774e018"
+        },
+        {
+          "title": "BIRAC BIG (Biotechnology Ignition Grant)",
+          "url": "https://birac.nic.in/big.php",
+          "source": "programs",
+          "description": "[WINDOW OPEN] Up to Rs 50 lakh over 18 months for early-stage ideas with a biotech/health/AI-for-bio angle. Open to individual entrepreneurs and startups. (Typical window: Two calls a year, ~Jan and ~Jul)",
+          "deadline": "2027-01-31",
+          "tags": [
+            "grant",
+            "government",
+            "funding",
+            "biotech",
+            "india",
+            "deeptech",
+            "in-season",
+            "focus:off-topic"
+          ],
+          "native_id": "birac-big-2027",
+          "score": 3,
+          "ai_score": 6,
+          "ai_summary": "Large biotech/AI grant, high prestige, hard‑to‑reverse deadline, strong portfolio impact.",
+          "action_plan": [
+            "Read full BIRAC BIG guidelines (15 min)",
+            "Draft project proposal outline (2 h)",
+            "Prepare budget & timeline (1 h)",
+            "Submit before 31 Jan (30 min)"
+          ],
+          "dimensions": {
+            "career": 6,
+            "interest": 5,
+            "prestige": 7,
+            "deadline": 7,
+            "skill": 6,
+            "time": 5,
+            "regret": true,
+            "eligible": "yes"
+          },
+          "pitch": "",
+          "key": "ad93ca1d7898"
+        },
+        {
+          "title": "Advanced Automotive Security Training Program",
+          "url": "https://unstop.com/workshops-webinars/advanced-automotive-security-training-program-lovely-professsional-university-1896064",
+          "source": "unstop",
+          "description": "workshop | online | Remote/WFH | Team size: 1-1 | By Lovely Professsional University | Learn how modern vehicles are attacked and defended in 4-weekend Advanced Automotive Security Training Program. An intensive technical programme exploring the engineering, cryptographic and security architectures of modern connected vehicles. The programme focuses on advanced automotive cybersecurity concepts, including ISO/SAE 21434, applied cryptography, AUTOSAR security architecture, ECU protection mechanisms, secure communication protocols, embedded security, etc. Participants will explore real-world automotive security architectures, analyse implementation-level weaknesses, understand regulatory requirements and develop structured automotive security research methodologies. Guidelines: ",
+          "deadline": "2027-01-31",
+          "tags": [
+            "workshop",
+            "focus:off-topic"
+          ],
+          "native_id": "1896064",
+          "score": 3,
+          "ai_score": -1,
+          "ai_summary": "",
+          "action_plan": [],
+          "dimensions": {},
+          "pitch": "",
+          "facts": {
+            "remote": true,
+            "company": "Lovely Professsional University",
+            "category": "workshops",
+            "region": "online"
+          },
+          "key": "a656e36c34e6"
+        },
+        {
+          "title": "Outreach Internship",
+          "url": "https://unstop.com/internships/outreach-internship-stocks-sena-1906318",
+          "source": "unstop",
+          "description": "internship | online | Pay: Rs 5,000/month | Remote/WFH | Eligibility: open to: students; courses: mba1, mba2, bba, bSchoolOthers, bcom, mcom (+29 more) | Team size: 1-1 | By Stocks Sena | Stocks Sena is hiring for Outreach Intern About the Company Stocks Sena builds financial research tools and helps people learn more about markets. The team is seeking an Outreach Intern to support its growth by connecting with investors, traders, finance creators, and relevant online communities. This remote internship offers practical exposure to community engagement and startup outreach, with a performance-based stipend of ₹5,000 per month upon meeting agreed targets. Responsibilities Identify relevant investors, traders, finance creators, and online communities across digital platforms. Conduct thoughtful, personalised outreach through LinkedIn, Reddit, X, Instagram, and YouTube. Contribu",
+          "deadline": "2027-01-13",
+          "tags": [
+            "internship",
+            "focus:internship"
+          ],
+          "native_id": "1906318",
+          "score": 2,
+          "ai_score": -1,
+          "ai_summary": "",
+          "action_plan": [],
+          "dimensions": {},
+          "pitch": "💰 ₹5,000/month\n🏠 remote",
+          "facts": {
+            "pay_min": 5000,
+            "pay_max": 5000,
+            "remote": true,
+            "company": "Stocks Sena",
+            "category": "internships",
+            "region": "online"
+          },
+          "key": "8ff2e10d573e"
+        },
+        {
+          "title": "Neo Scholars",
+          "url": "https://neo.com/scholars",
+          "source": "programs",
+          "description": "[WINDOW OPEN] USD 25,000 grant plus mentorship from senior engineers and founders, for exceptional CS students. Explicitly aimed at undergraduates. (Typical window: Applications ~Jan-Mar)",
+          "deadline": "2027-01-31",
+          "tags": [
+            "fellowship",
+            "paid",
+            "students",
+            "cs",
+            "funding",
+            "in-season",
+            "focus:off-topic"
+          ],
+          "native_id": "neo-scholars-2027",
+          "score": 2,
+          "ai_score": -1,
+          "ai_summary": "",
+          "action_plan": [],
+          "dimensions": {},
+          "pitch": "",
+          "key": "b27ba88288d0"
+        },
+        {
+          "title": "Human Resources Internship",
+          "url": "https://unstop.com/internships/human-resources-internship-bookeventz-1907522",
+          "source": "unstop",
+          "description": "internship | online | Pay: Rs 5,000-7,000/month | Location: Mumbai | Eligibility: open to: students, fresher; courses: mba1, mba2, bba, bSchoolOthers, bcom, mcom (+29 more) | Team size: 1-1 | By BookEventz | BookEventz is hiring for Human Resources Intern! Responsibilities : Design and implement Overall recruiting strategy Source and recruit candidates by using databases, social media, Job portals etc Take care of employee engagement activities in the company such as Team events, Outings etc. Requirements: Good communication and interpersonal skills Strong decision-making skills Good knowledge about different job portals Having Strong emotional intelligence and empathy Perks & Benefits: Internship Completion Certificate Flexible Working Hours In-depth subject exposure About : At Bookeventz.com, we are building India's largest chain of Trusted Event Venues with assured quality and service at best",
+          "deadline": "2027-01-14",
+          "tags": [
+            "internship",
+            "focus:internship"
+          ],
+          "native_id": "1907522",
+          "score": 1,
+          "ai_score": -1,
+          "ai_summary": "",
+          "action_plan": [],
+          "dimensions": {},
+          "pitch": "💰 ₹7,000/month\n📍 Mumbai",
+          "facts": {
+            "pay_min": 5000,
+            "pay_max": 7000,
+            "cities": [
+              "Mumbai"
+            ],
+            "company": "BookEventz",
+            "category": "internships",
+            "region": "online"
+          },
+          "key": "d3775d7a2d64"
+        },
+        {
+          "title": "Campus Outreach Internship",
+          "url": "https://unstop.com/internships/campus-outreach-internship-airkrit-1907991",
+          "source": "unstop",
+          "description": "internship | online | Pay: Rs 5,000-20,000/month | Remote/WFH | Eligibility: open to: students, fresher; courses: allEngineering, btech, mtech, integrated, engOthers, bca (+40 more) | Team size: 1-1 | By Airkrit | Airkrit is hiring for Campus Outreach Intern! About the Company: Airkrit connects motivated students and recent graduates with practical opportunities to build outreach and marketing experience. This remote internship is designed to fit alongside college commitments and welcomes applicants from all academic streams and study years. Responsibilities: Share a unique referral link or form with peers and relevant college communities. Coordinate straightforward campus outreach activities and communicate clearly with prospective participants. Monitor responses through the dedicated portal and keep outreach activity and follow-ups organized. Work toward assigned outreach targets while representing ",
+          "deadline": "2027-01-14",
+          "tags": [
+            "internship",
+            "focus:internship"
+          ],
+          "native_id": "1907991",
+          "score": 1,
+          "ai_score": -1,
+          "ai_summary": "",
+          "action_plan": [],
+          "dimensions": {},
+          "pitch": "💰 ₹20,000/month\n🏠 remote",
+          "facts": {
+            "pay_min": 5000,
+            "pay_max": 20000,
+            "remote": true,
+            "company": "Airkrit",
+            "category": "internships",
+            "region": "online"
+          },
+          "key": "9b75bbefa5c6"
+        },
+        {
+          "title": "Thiel Fellowship",
+          "url": "https://thielfellowship.org/",
+          "source": "programs",
+          "description": "[WINDOW OPEN] USD 200,000 over two years to build something instead of finishing a degree. Under 23. Extremely selective - worth tracking as a signal even if you never apply. (Typical window: Applications ~Dec-Jan)",
+          "deadline": "2027-01-31",
+          "tags": [
+            "fellowship",
+            "paid",
+            "funding",
+            "startup",
+            "under-23",
+            "in-season",
+            "focus:off-topic",
+            "eligibility:verify"
+          ],
+          "native_id": "thiel-fellowship-2027",
+          "score": 1,
+          "ai_score": -1,
+          "ai_summary": "",
+          "action_plan": [],
+          "dimensions": {},
+          "pitch": "",
+          "key": "ab134978cfe7"
+        },
+        {
+          "title": "CA Industrial Trainee — Glean",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4766971005",
+          "source": "ats",
+          "description": "Glean | Bangalore, India | via Greenhouse",
+          "deadline": null,
+          "tags": [
+            "job",
+            "focus:job"
+          ],
+          "native_id": "gh:gleanwork:4766971005",
+          "score": 0,
+          "ai_score": -1,
+          "ai_summary": "",
+          "action_plan": [],
+          "dimensions": {},
+          "pitch": "📍 Bangalore, India",
+          "facts": {
+            "company": "Glean",
+            "location": "Bangalore, India",
+            "platform": "Greenhouse"
+          },
+          "key": "a14d7b74c076"
+        },
+        {
+          "title": "Digital Marketing Internship",
+          "url": "https://unstop.com/internships/digital-marketing-internship-amaanitvam-foundation-1907535",
+          "source": "unstop",
+          "description": "internship | online | Remote/WFH | Eligibility: open to: students, fresher; courses: mba1, mba2, bba, bSchoolOthers, bcom, mcom (+29 more) | Team size: 1-1 | By Amaanitvam Foundation | Amaanitvam Foundation is actively hiring for the role of Digital Marketing Intern! About the Organization: Amaanitvam Foundation is offering this digital marketing internship. Further information about the organization’s background, mission, and areas of focus was not provided. The opportunity gives interns a chance to contribute to digital marketing activities while gaining practical experience in the role. Roles and Responsibilities: Support the planning and execution of digital marketing activities. Create and prepare engaging content for digital channels. Assist with maintaining a consistent voice and presentation across online communications. Help schedule and publish content in line wi",
+          "deadline": "2027-01-14",
+          "tags": [
+            "internship",
+            "focus:internship"
+          ],
+          "native_id": "1907535",
+          "score": 0,
+          "ai_score": -1,
+          "ai_summary": "",
+          "action_plan": [],
+          "dimensions": {},
+          "pitch": "🏠 remote",
+          "facts": {
+            "remote": true,
+            "company": "Amaanitvam Foundation",
+            "category": "internships",
+            "region": "online"
+          },
+          "key": "8d48a7dca59c"
+        },
+        {
+          "title": "Marketing & Content Creator Internship",
+          "url": "https://unstop.com/internships/marketing-content-creator-internship-rarenext-1907367",
+          "source": "unstop",
+          "description": "internship | online | Remote/WFH | Eligibility: open to: students, fresher; courses: mba1, mba2, bba, bSchoolOthers, bcom, mcom (+29 more) | Team size: 1-1 | By Rarenext | Rarenext is hiring for Marketing & Content Creator Intern! About the Company: Rarenext is seeking a creative and curious Marketing & Content Creator Intern to support its digital presence and audience engagement. This remote, unpaid internship is designed for female college students from any course who are interested in practical exposure to marketing and content creation. The internship will run for three months and is suited to candidates with 0–1 year of experience who are eager to contribute fresh ideas and learn by doing in the marketing and advertising industry. Responsibilities: Create and adapt engaging content for Instagram and LinkedIn, maintaining a clear and consistent brand voic",
+          "deadline": "2027-01-14",
+          "tags": [
+            "internship",
+            "focus:internship"
+          ],
+          "native_id": "1907367",
+          "score": 0,
+          "ai_score": -1,
+          "ai_summary": "",
+          "action_plan": [],
+          "dimensions": {},
+          "pitch": "🏠 remote",
+          "facts": {
+            "remote": true,
+            "company": "Rarenext",
+            "category": "internships",
+            "region": "online"
+          },
+          "key": "77ebcd622413"
+        },
+        {
+          "title": "Business Development (Sales) Internship",
+          "url": "https://unstop.com/internships/business-development-sales-internship-shootengineai-pvt-ltd-1906119",
+          "source": "unstop",
+          "description": "internship | online | Pay: Rs 2,000-3,000/month | Remote/WFH | Eligibility: open to: fresher, students; experience: 1 year; courses: allEngineering | Team size: 1-1 | By ShootEngineAI Pvt Ltd | ShootEngineAI Pvt Ltd is hiring for Business Development (Sales) Intern About the Company ShootEngineAI Pvt Ltd is an AI SaaS startup building solutions for businesses. The company is looking for a proactive Business Development (Sales) Intern to support customer discovery and growth through thoughtful, research-led outreach. This remote, part-time opportunity is suited to candidates interested in sales, e-commerce, and digital business development. Responsibilities Identify potential customers, including Shopify and Amazon sellers, e-commerce businesses, and digital marketing agencies. Research and qualify prospects using LinkedIn, Instagram, and other relevant online platforms. Write and s",
+          "deadline": "2027-01-13",
+          "tags": [
+            "internship",
+            "focus:internship",
+            "eligibility:verify"
+          ],
+          "native_id": "1906119",
+          "score": 0,
+          "ai_score": -1,
+          "ai_summary": "",
+          "action_plan": [],
+          "dimensions": {},
+          "pitch": "💰 ₹3,000/month\n🏠 remote",
+          "facts": {
+            "pay_min": 2000,
+            "pay_max": 3000,
+            "remote": true,
+            "company": "ShootEngineAI Pvt Ltd",
+            "category": "internships",
+            "region": "online"
+          },
+          "key": "bf4931d0edd1"
+        },
+        {
+          "title": "Management Internship – International Business Development & Sales",
+          "url": "https://unstop.com/internships/management-internship-international-business-development-sales-indovate-recruit-llp-1904170",
+          "source": "unstop",
+          "description": "internship | online | Pay: Rs 15,000/month | Location: Bangalore | Eligibility: open to: students, fresher; courses: mba1, mba2, bba, bSchoolOthers, bcom, mcom (+7 more) | Team size: 1-1 | By Indovate Recruit LLP | Indovate Recruit LLP is hiring for Management Intern – International Business Development & Sales About the Company Recruitment Consulting Firm works in recruitment consulting and human capital solutions, helping connect talent with employers across international markets. The organization brings together market intelligence, technology, and recruitment expertise to support workforce mobility and business growth. In this internship, candidates will work alongside senior management and gain practical exposure to international business development within the recruitment and human capital sector. Responsibilities Research international markets, workforce demand, industry trends, and competitors;",
+          "deadline": "2027-01-13",
+          "tags": [
+            "internship",
+            "focus:internship"
+          ],
+          "native_id": "1904170",
+          "score": 0,
+          "ai_score": -1,
+          "ai_summary": "",
+          "action_plan": [],
+          "dimensions": {},
+          "pitch": "💰 ₹15,000/month\n📍 Bangalore",
+          "facts": {
+            "pay_min": 15000,
+            "pay_max": 15000,
+            "cities": [
+              "Bangalore"
+            ],
+            "company": "Indovate Recruit LLP",
+            "category": "internships",
+            "region": "online"
+          },
+          "key": "39448ee4dfaa"
+        },
+        {
+          "title": "Social Media Internship",
+          "url": "https://unstop.com/internships/social-media-internship-shopgroww-1907470",
+          "source": "unstop",
+          "description": "internship | online | Remote/WFH | Eligibility: open to: students, fresher; courses: allEngineering, mba1, mba2, bba, bSchoolOthers, bcom (+30 more) | Team size: 1-1 | By ShopGroww | ShopGroww is hiring for Social Media Intern! About the Company: ShopGroww is seeking a Social Media Intern to support the online presence of an early-stage, AI-powered event photo and video sharing product. The platform helps event guests find images featuring them, creating an engaging opportunity to connect product storytelling with creators and photography communities. This remote internship offers practical exposure to social media management, creator outreach, and campaign coordination. Responsibilities: Support the product’s social media presence and help maintain consistent, audience-focused communication. Connect and coordinate with creators and members of the photography community. ",
+          "deadline": "2027-01-14",
+          "tags": [
+            "internship",
+            "focus:internship"
+          ],
+          "native_id": "1907470",
+          "score": 0,
+          "ai_score": -1,
+          "ai_summary": "",
+          "action_plan": [],
+          "dimensions": {},
+          "pitch": "🏠 remote",
+          "facts": {
+            "remote": true,
+            "company": "ShopGroww",
+            "category": "internships",
+            "region": "online"
+          },
+          "key": "8f5257eee22f"
+        },
+        {
+          "title": "Business Development Executive (BDE) Internship",
+          "url": "https://unstop.com/internships/business-development-executive-bde-internship-zrosbit-technology-1896142",
+          "source": "unstop",
+          "description": "internship | online | Pay: Rs 2,000-15,000/month | Remote/WFH | Eligibility: open to: fresher, students; courses: allEngineering | Team size: 1-1 | By ZrosBit Technology | ZrosBit Technology is hiring for Business Development Executive (BDE) Intern About the Company ZrosBit Technology provides website development and e-commerce services to businesses. The company is seeking motivated Business Development Executive (BDE) Interns to support its outreach and client acquisition efforts through remote work across India. Responsibilities Make daily cold calls using business datasets provided by the company. Introduce prospective clients to website development and e-commerce services. Generate leads, schedule demonstrations, and follow up with interested prospects. Work toward weekly sales and project-closure targets. Maintain daily call reports and keep lead statuse",
+          "deadline": "2027-01-13",
+          "tags": [
+            "internship",
+            "focus:internship"
+          ],
+          "native_id": "1896142",
+          "score": 0,
+          "ai_score": -1,
+          "ai_summary": "",
+          "action_plan": [],
+          "dimensions": {},
+          "pitch": "💰 ₹15,000/month\n🏠 remote",
+          "facts": {
+            "pay_min": 2000,
+            "pay_max": 15000,
+            "remote": true,
+            "company": "ZrosBit Technology",
+            "category": "internships",
+            "region": "online"
+          },
+          "key": "355ea2e7b98c"
+        },
+        {
+          "title": "Founder’s Office Internship",
+          "url": "https://unstop.com/internships/founders-office-internship-aidcore-technologies-private-limited-1908005",
+          "source": "unstop",
+          "description": "internship | online | Location: Bhopal | Eligibility: open to: students, fresher; courses: mba1, mba2, bba, bSchoolOthers, bcom, mcom (+29 more) | Team size: 1-1 | By Aidcore Technologies Private Limited | Aidcore Technologies Private Limited is hiring for Founder’s Office Intern! About Aidly: A pre-launch connected healthcare platform being developed by Aidcore Technologies Private Limited. Learning and responsibilities: Learn founder-office fundamentals through supervised market and competitor research, preparing decision briefs, tracking project milestones, documenting meetings and synthesizing weekly progress. Requirements: Students or recent graduates with research, writing, spreadsheets, organization and communication skills Able to work hybrid in Bhopal. Six-month, full-time internship: first 3 months are unpaid training. After the month-3 performance review, qualifying interns may rece",
+          "deadline": "2027-01-14",
+          "tags": [
+            "internship",
+            "focus:internship",
+            "eligibility:verify"
+          ],
+          "native_id": "1908005",
+          "score": 0,
+          "ai_score": -1,
+          "ai_summary": "",
+          "action_plan": [],
+          "dimensions": {},
+          "pitch": "📍 Bhopal",
+          "facts": {
+            "cities": [
+              "Bhopal"
+            ],
+            "company": "Aidcore Technologies Private Limited",
+            "category": "internships",
+            "region": "online"
+          },
+          "key": "177bf9d440eb"
+        },
+        {
+          "title": "Sales Internship",
+          "url": "https://unstop.com/internships/sales-internship-quickpost360-services-private-limited-1907984",
+          "source": "unstop",
+          "description": "internship | online | Pay: Rs 5,000-20,000/month | Remote/WFH | Eligibility: open to: fresher, students; courses: mba1, mba2, bba, bSchoolOthers, bcom, mcom (+29 more) | Team size: 1-1 | By Quickpost360 Services Private Limited | Quickpost is hiring for Sales Intern! About the Company: Quickpost operates in the courier aggregator industry, bringing together courier services to support shipping needs. The Sales Intern will contribute to outreach and customer acquisition in a remote setup, helping prospective customers understand the available shipping solutions and how they may support their business requirements. Responsibilities: Identify and reach out to prospective customers through suitable remote communication channels. Understand prospect requirements and clearly explain relevant courier aggregation services. Build and maintain a pipeline of leads, keeping timely and accurate records of outreach and follow-ups.",
+          "deadline": "2027-01-14",
+          "tags": [
+            "internship",
+            "focus:internship"
+          ],
+          "native_id": "1907984",
+          "score": 0,
+          "ai_score": -1,
+          "ai_summary": "",
+          "action_plan": [],
+          "dimensions": {},
+          "pitch": "💰 ₹20,000/month\n🏠 remote",
+          "facts": {
+            "pay_min": 5000,
+            "pay_max": 20000,
+            "remote": true,
+            "company": "Quickpost360 Services Private Limited",
+            "category": "internships",
+            "region": "online"
+          },
+          "key": "e8e2d12d386c"
+        },
+        {
+          "title": "Social Media Internship",
+          "url": "https://unstop.com/internships/social-media-internship-managebiz-private-limited-1906189",
+          "source": "unstop",
+          "description": "internship | online | Pay: Rs 5,000-10,000/month | Location: Pune | Eligibility: open to: students, fresher | Team size: 1-1 | By ManageBiz Private Limited | ManageBiz is hiring for the role of Social Media Intern ManageBiz is looking for 5 highly creative people to join its team in Pune. The ideal candidates should understand content, Instagram, memes and personal branding, and know how to make a business worth following. ManageBiz works with founders and business owners across India, providing opportunities to create engaging content around their stories. Responsibilities of the Candidate Catch trends early and give them a business twist. Create reels, memes, carousels and AI videos. Help founders build their personal brands. Turn real business owner struggles into relatable content. Showcase everyday life at the office through content. Plan co",
+          "deadline": "2027-01-13",
+          "tags": [
+            "internship",
+            "focus:internship"
+          ],
+          "native_id": "1906189",
+          "score": 0,
+          "ai_score": -1,
+          "ai_summary": "",
+          "action_plan": [],
+          "dimensions": {},
+          "pitch": "💰 ₹10,000/month\n📍 Pune",
+          "facts": {
+            "pay_min": 5000,
+            "pay_max": 10000,
+            "cities": [
+              "Pune"
+            ],
+            "company": "ManageBiz Private Limited",
+            "category": "internships",
+            "region": "online"
+          },
+          "key": "998deb057de5"
+        },
+        {
+          "title": "Inside Sales Internship",
+          "url": "https://unstop.com/internships/inside-sales-internship-mastermind-research-technologies-1906056",
+          "source": "unstop",
+          "description": "internship | online | Remote/WFH | Eligibility: open to: fresher, students | Team size: 1-1 | By Mastermind Research Technologies | Mastermind Research Technologies is hiring for Inside Sales Intern About the Company Mastermind Research Technologies is seeking a call-based Inside Sales Intern to support customer outreach and sales conversion. This remote internship offers candidates an opportunity to communicate with prospective customers, understand their requirements, and contribute to the organisation’s sales goals. Freshers are welcome, and applicants from undergraduate and postgraduate student groups may apply. Responsibilities Connect with potential clients through inbound and outbound calls and explain products or services clearly. Understand customer needs, handle objections, guide prospects, and work toward conv",
+          "deadline": "2027-01-13",
+          "tags": [
+            "internship",
+            "focus:internship"
+          ],
+          "native_id": "1906056",
+          "score": 0,
+          "ai_score": -1,
+          "ai_summary": "",
+          "action_plan": [],
+          "dimensions": {},
+          "pitch": "🏠 remote",
+          "facts": {
+            "remote": true,
+            "company": "Mastermind Research Technologies",
+            "category": "internships",
+            "region": "online"
+          },
+          "key": "b2ef03dace0a"
+        },
+        {
+          "title": "Business Development Associate Internship",
+          "url": "https://unstop.com/internships/business-development-associate-internship-aidcore-technologies-private-limited-1907990",
+          "source": "unstop",
+          "description": "internship | online | Location: Bhopal | Eligibility: open to: students, fresher; courses: mba1, mba2, bba, bSchoolOthers, bcom, mcom (+29 more) | Team size: 1-1 | By Aidcore Technologies Private Limited | Aidcore Technologies Private Limited is hiring for Business Development Associate Intern! About Aidly: Aidly is a pre-launch connected healthcare platform being developed by Aidcore Technologies Private Limited. Learning and responsibilities: Research local markets and prospects. Practice lead qualification. Learn how to track outreach and follow-ups in spreadsheets or a CRM. Support supervised pre-launch customer discovery. Prepare market research and weekly feedback reports. Requirements: Students and recent graduates interested in business development or startups. Communication and organizational skills. Comfortable with spreadsheets. Able to work full-time from office in Bhopal. Six-mont",
+          "deadline": "2027-01-14",
+          "tags": [
+            "internship",
+            "focus:internship",
+            "eligibility:verify"
+          ],
+          "native_id": "1907990",
+          "score": 0,
+          "ai_score": -1,
+          "ai_summary": "",
+          "action_plan": [],
+          "dimensions": {},
+          "pitch": "📍 Bhopal",
+          "facts": {
+            "cities": [
+              "Bhopal"
+            ],
+            "company": "Aidcore Technologies Private Limited",
+            "category": "internships",
+            "region": "online"
+          },
+          "key": "60ae8a50eea4"
+        },
+        {
+          "title": "SEO Analyst & Growth Internship",
+          "url": "https://unstop.com/internships/seo-analyst-growth-internship-sitesecura-1907540",
+          "source": "unstop",
+          "description": "internship | online | Remote/WFH | Eligibility: open to: students, fresher; courses: mba1, mba2, bba, bSchoolOthers, bcom, mcom (+29 more) | Team size: 1-1 | By Sitesecura | Sitesecura is hiring for SEO Analyst & Growth Intern! About SiteSecura: SiteSecura is a website security platform helping website owners, developers, businesses and agencies understand and improve their website security. We are looking for a motivated and analytical SEO Analyst & Organic Growth Intern who can help improve SiteSecura's Google search visibility, organic traffic, blog performance and overall SEO strategy. This is an opportunity to work on a real SaaS website and gain practical experience in search engine optimisation, Google Search Console, keyword research, content optimisation and website SEO. Key Responsibilities: Analyse SiteSecura's website performance using Google Search ",
+          "deadline": "2027-01-14",
+          "tags": [
+            "internship",
+            "focus:internship"
+          ],
+          "native_id": "1907540",
+          "score": 0,
+          "ai_score": -1,
+          "ai_summary": "",
+          "action_plan": [],
+          "dimensions": {},
+          "pitch": "🏠 remote",
+          "facts": {
+            "remote": true,
+            "company": "Sitesecura",
+            "category": "internships",
+            "region": "online"
+          },
+          "key": "73990dd8fa31"
+        },
+        {
+          "title": "Sales & Marketing Internship",
+          "url": "https://unstop.com/internships/sales-marketing-internship-unitech-software-solutions-1901791",
+          "source": "unstop",
+          "description": "internship | online | Pay: Rs 10,000/month | Location: Pune | Eligibility: open to: students, fresher; courses: btech, mba1, mba2, bba, bSchoolOthers, bcom (+30 more) | Team size: 1-1 | By UniTech Software Solutions | Job Description – Sales and Marketing Intern! Company: UniTech Software Solutions Location: Pune Industry: Software ( ERP Solutions for Packaging and Construction Industries) Experience Level: 0-1 Years Internship Type: Paid Internship Duration: Minimum 6 Months Working Days: 5 Days a Week Working Hours: 9:00 AM to 6:30 PM Experience: Freshers / Students can apply Joining: Immediate Company Overview: At UniTech Software Solutions, we empower the Packaging and construction industries across India with tailored ERP solutions that streamline operations and maximize efficiency. As a trusted partner, we help our clients stay ahead of the curve in a competitive market by delivering innovative, dat",
+          "deadline": "2027-01-11",
+          "tags": [
+            "internship",
+            "focus:internship"
+          ],
+          "native_id": "1901791",
+          "score": 0,
+          "ai_score": -1,
+          "ai_summary": "",
+          "action_plan": [],
+          "dimensions": {},
+          "pitch": "💰 ₹10,000/month\n📍 Pune · ⏳ 10 days left",
+          "facts": {
+            "pay_min": 10000,
+            "pay_max": 10000,
+            "cities": [
+              "Pune"
+            ],
+            "company": "UniTech Software Solutions",
+            "category": "internships",
+            "region": "online"
+          },
+          "key": "7db5d4995228"
+        }
+      ]
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-01T01:50:53Z",
-  "hunted_at": "2026-12-31T02:32:31Z",
+  "updated_at": "2027-01-01T02:31:57Z",
+  "hunted_at": "2027-01-01T02:31:57Z",
   "items": [
     {
       "key": "4f17ba167f12",
@@ -21,6 +21,33 @@
         "Polish ML portfolio (3h)",
         "Tailor resume & cover letter (2h)",
         "Submit before deadline (1h)"
+      ]
+    },
+    {
+      "key": "e9fd0b953577",
+      "title": "Microsoft Research India - Internships & Fellowships",
+      "company": "",
+      "url": "https://www.microsoft.com/en-us/research/lab/microsoft-research-india/",
+      "source": "programs",
+      "score": 9,
+      "deadline": "2027-01-31",
+      "tags": [
+        "research",
+        "internship",
+        "fellowship",
+        "microsoft",
+        "india",
+        "paid",
+        "in-season",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "Top‑tier Microsoft research fellowship, huge resume signal and skill growth · ⚠ verify eligibility: requires fresh graduate; Mohith is still",
+      "action_plan": [
+        "Verify eligibility (1h)",
+        "Prepare CV & statement (4h)",
+        "Gather references (2h)",
+        "Submit application (1d)"
       ]
     },
     {
@@ -575,62 +602,22 @@
       ]
     },
     {
-      "key": "d1c040de8712",
-      "title": "Uber — Software Engineer Intern",
-      "company": "Uber",
-      "url": "https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/306243",
-      "source": "internships",
-      "score": 7,
-      "deadline": null,
-      "tags": [
-        "internship",
-        "focus:internship",
-        "eligibility:verify"
-      ],
-      "ai_summary": "Uber is high‑profile, AI‑related engineering exposure · ⚠ verify eligibility: US work visa may be required",
-      "action_plan": [
-        "Check visa eligibility (30m)",
-        "Tailor resume to Uber AI teams (2h)",
-        "Submit application (15m)"
-      ]
-    },
-    {
-      "key": "2a76fb9e3eb5",
-      "title": "HackTheThrone Hackathon",
-      "company": "HackWithPune",
-      "url": "https://unstop.com/hackathons/hackthethrone-hackathon-hackwithpune-1874819",
+      "key": "fcc6b164c4e3",
+      "title": "kAIzen - A GenAI Product Hackathon",
+      "company": "Xavier School of Management (XLRI)",
+      "url": "https://unstop.com/competitions/kaizen-a-genai-product-hackathon-texlence-2027-techno-product-management-festival-xavier-school-of-manageme-1907788",
       "source": "unstop",
-      "score": 7,
-      "deadline": "2027-01-20",
+      "score": 8,
+      "deadline": "2027-01-08",
       "tags": [
-        "hackathon",
+        "competition",
         "focus:off-topic"
       ],
-      "ai_summary": "Agentic AI hackathon aligns with core interests, deadline tight",
+      "ai_summary": "Elite AI hackathon (XLRI/TeXLence) creates international network, AI agent prototypes, and signals top-tier potential",
       "action_plan": [
-        "Form team (2h)",
-        "Sketch project idea (3h)",
-        "Register and prepare repo (1h)"
-      ]
-    },
-    {
-      "key": "5fea18a58584",
-      "title": "HACKMoR 2027",
-      "company": "Manav Rachna University (MRU), Faridabad",
-      "url": "https://unstop.com/hackathons/hackmor-2027-manav-rachna-university-faridabad-1851375",
-      "source": "unstop",
-      "score": 7,
-      "deadline": "2027-01-07",
-      "tags": [
-        "hackathon",
-        "focus:off-topic"
-      ],
-      "ai_summary": "National hackathon on AI themes, strong portfolio boost, deadline near",
-      "action_plan": [
-        "Assemble team (2h)",
-        "Define problem statement (2h)",
-        "Develop prototype (12h)",
-        "Prepare demo (2h)"
+        "Apply by Jan 5 2027",
+        "Form team with AI expertise",
+        "Build agentic prototype using Nova"
       ]
     },
     {
@@ -1515,23 +1502,23 @@
       ]
     },
     {
-      "key": "5dfe1b2e5c2b",
-      "title": "Coderrr Hackathon 001 — ₹30,000 Cash Prize Pool",
-      "company": "Vishwakarma Institute Of Information Technology (VIIT), Pune, Maharashtra",
-      "url": "https://unstop.com/hackathons/coderrr-hackathon-001-rs30000-cash-prize-pool-vishwakarma-institute-of-information-technology-viit-pune-mahar-1874821",
+      "key": "585919335bfa",
+      "title": "Kaggle Clash",
+      "company": "Indian Institute of Information Technology (IIIT), Una",
+      "url": "https://unstop.com/competitions/kaggle-clash-meraki-2027-indian-institute-of-information-technology-iiit-una-1907749",
       "source": "unstop",
-      "score": 6,
-      "deadline": "2027-01-06",
+      "score": 7,
+      "deadline": "2027-01-31",
       "tags": [
-        "hackathon",
+        "competition",
         "focus:off-topic"
       ],
-      "ai_summary": "Hackathon offers cash prize and showcases building ability in AI/Full‑Stack",
+      "ai_summary": "Kaggle‑style ML contest aligns with his AI/ML focus and builds portfolio",
       "action_plan": [
-        "Brainstorm hack idea (2h)",
-        "Set up repo and dev environment (1h)",
-        "Build MVP (10h)",
-        "Submit (30m)"
+        "Form team, read rules (2h)",
+        "Quick‑fire quiz prep (4h)",
+        "Join online Kaggle round (2d)",
+        "Agent build sprint (3d)"
       ]
     },
     {
@@ -1980,6 +1967,26 @@
         "1d: read Open‑RMF docs",
         "2d: outline adapter prototype",
         "1w: apply with mini‑project demo"
+      ]
+    },
+    {
+      "key": "53951bbae399",
+      "title": "Woven — Software Engineer Intern - Full Stack",
+      "company": "Woven",
+      "url": "https://jobs.lever.co/woven-by-toyota/8a2a89e6-21ea-48ae-b62e-fec680b8aedd/apply",
+      "source": "internships",
+      "score": 6,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "Woven (Toyota) offers AI‑related full‑stack work, strong international signal",
+      "action_plan": [
+        "Research Woven projects, 30m",
+        "Align CV to full‑stack AI, 45m",
+        "Submit application, 15m"
       ]
     }
   ]
