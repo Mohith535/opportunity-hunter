@@ -37,7 +37,7 @@ import { WorkerEntrypoint } from "cloudflare:workers";
 import { validatePacket, intakeKey, statusesFor, applicationsList, itemFromPacket, INTAKE_TTL,
          TELL_KINDS, ediKinds, toEdi } from "./intake.js";
 import APP_HTML from "./app.html";
-import { jobsAt, WORKFLOWS, alertDue, clockAlert } from "./schedule.js";
+import { jobsAt, WORKFLOWS, alertDue, clockAlert, huntMissing } from "./schedule.js";
 import { duePlan, markFollowed, recordOutcome, followupButtons, followupText, reminderText, outcomeReply,
          reminderButtons, afterReminder, reminderEntry, outsideEntry, OUTCOMES, MAX_PER_DAY } from "./followup.js";
 
@@ -494,10 +494,23 @@ function dispatch(env, workflow, inputs) {
 }
 
 // The cron's jobs (and POST /cron {jobs}): start a workflow, or run the follow-ups here.
+// Nothing is said when the feed can't be read: that is GitHub being slow, not a missing hunt.
+async function checkHunt(env) {
+  const now = new Date(), today = now.toISOString().slice(0, 10), feed = await readFeed(env, true);
+  if (!feed || !env.OWNER_CHAT_ID || !huntMissing(feed.hunted_at, now)) return false;
+  const sent = await kvGet(env, "clock_alerts", {});
+  if (!alertDue(sent, "missing", today)) return true;
+  const r = await sendMessage(env, env.OWNER_CHAT_ID, `🩺 This morning's hunt didn't finish. The last one that did: ` +
+    `${(feed.hunted_at || "unknown").slice(0, 10)}. The run's log says why.`,
+    [[{ text: "Open the runs", url: `https://github.com/${env.OPHUNTER_REPO}/actions/workflows/daily.yml` }]]);
+  if (r.ok) await kvPut(env, "clock_alerts", { ...sent, missing: today });
+  return true;
+}
+
 async function runJobs(env, jobs) {
   const out = {};
   for (const job of jobs) {
-    if (job === "followups") { out[job] = await runDaily(env); continue; }
+    if (job === "followups") { out[job] = { ...(await runDaily(env)), hunt_missing: await checkHunt(env) }; continue; }
     const w = WORKFLOWS[job];
     if (!w) { out[job] = { ok: false, why: "unknown job" }; continue; }
     const status = env.GH_DISPATCH_TOKEN ? (await dispatch(env, w.file, w.inputs)).status : 0;
@@ -633,7 +646,8 @@ async function appApi(request, env, route, ctx) {
 }
 
 // ─── opportunity feed (from the public repo) ─────────────────────────
-async function getFeed(env, bust) {
+async function getFeed(env, bust) { return (await readFeed(env, bust))?.items || []; }
+async function readFeed(env, bust) {
   try {
     // bust=true adds a cache-buster + skips the edge cache, to dodge a stale CDN copy
     // right after a fresh digest (feed.json is pushed seconds after the digest is sent).
@@ -641,10 +655,8 @@ async function getFeed(env, bust) {
     const r = await fetch(url, {
       headers: { "User-Agent": "ophunter-bot" }, cf: { cacheTtl: bust ? 0 : 60 },
     });
-    if (!r.ok) return [];
-    const d = await r.json();
-    return d.items || [];
-  } catch (e) { return []; }
+    return r.ok ? await r.json() : null;
+  } catch (e) { return null; }
 }
 async function findItem(env, key) {
   let feed = await getFeed(env);

@@ -13,8 +13,7 @@ makes items genuinely dump-worthy (TaskFlow path).
 import html
 import json
 import re
-from datetime import date, datetime
-from urllib.parse import unquote
+from datetime import date, datetime, timedelta, timezone
 
 import requests
 
@@ -23,7 +22,8 @@ from models import Opportunity
 
 DEVPOST_API = "https://devpost.com/api/hackathons"
 DEVFOLIO_API = "https://api.devfolio.co/api/hackathons"
-DEVFOLIO_MAX = 25  # keep the soonest upcoming ones
+DEVFOLIO_PAGES = 5   # 32 open on 1 Jan 2027, 20 a page
+IST = timezone(timedelta(hours=5, minutes=30))
 # Devpost 406s the bot UA; use a browser-like UA for this source.
 _HEADERS = {
     "User-Agent": (
@@ -179,106 +179,101 @@ def fetch_hack2skill() -> list[Opportunity]:
     return items
 
 
+def _ist_date(ts) -> date | None:
+    """The calendar day in India: 18:29 UTC is 23:59 there, the last minute of a closing day."""
+    t = _parse_iso(str(ts or ""))
+    return t.astimezone(IST).date() if t else None
+
+
 def fetch_devfolio() -> list[Opportunity]:
-    """Upcoming/ongoing hackathons from Devfolio's JSON API, soonest first.
+    """Hackathons on Devfolio with registration open, from its JSON API.
 
-    The API lists ~1900 hackathons (incl. past), so we drop finished events,
-    sort by start date, and keep the nearest DEVFOLIO_MAX. `starts_at` is used as
-    the act-by deadline (register before it starts); ongoing events fall back to
-    `ends_at`.
+    The deadline is reg_ends_at, the day registration closes. Until 1 Jan 2027 the event's START was used:
+    Innerve 11.0 read "29 Jan" while registration closed on 2 Jan, and a date that far off also lost it its
+    place in the day's 40. Only page 1 was read, 20 of the 32 open that day.
     """
-    resp = requests.get(
-        DEVFOLIO_API, headers=_HEADERS, params={"filter": "all", "page": 1},
-        timeout=config.REQUEST_TIMEOUT,
-    )
-    resp.raise_for_status()
-    today = date.today()
-
-    upcoming = []
-    for h in resp.json().get("result", []):
-        starts = _parse_iso(h.get("starts_at"))
-        ends = _parse_iso(h.get("ends_at"))
-        if ends and ends.date() < today:
-            continue  # already finished
-        upcoming.append((starts, ends, h))
-    upcoming.sort(key=lambda x: x[0] or datetime.max.replace(tzinfo=x[0].tzinfo if x[0] else None))
-
     items: list[Opportunity] = []
-    for starts, ends, h in upcoming[:DEVFOLIO_MAX]:
-        if starts and starts.date() >= today:
-            deadline = starts.date()           # register before it starts
-        elif ends:
-            deadline = ends.date()             # ongoing -> submission end
-        else:
-            deadline = None
-        online = bool(h.get("is_online"))
-        location = "online" if online else ", ".join(
-            p for p in (h.get("city"), h.get("country")) if p
-        )
-        themes = ", ".join(
-            t.get("name", "") for t in (h.get("themes") or []) if t.get("name")
-        )
-        slug = h.get("slug", "")
-        description = f"hackathon | {location} | themes: {themes}"
-        items.append(
-            Opportunity(
+    now, page, pages = datetime.now(timezone.utc), 1, 1
+    while page <= min(pages, DEVFOLIO_PAGES):
+        resp = requests.get(DEVFOLIO_API, headers=_HEADERS, params={"filter": "application_open", "page": page},
+                            timeout=config.REQUEST_TIMEOUT)
+        resp.raise_for_status()
+        data = resp.json()
+        pages, page = int(data.get("pages") or 1), page + 1
+        for h in data.get("result") or []:
+            closes = _parse_iso((h.get("hackathon_setting") or {}).get("reg_ends_at"))
+            if closes and closes < now:
+                continue
+            online, slug = bool(h.get("is_online")), h.get("slug", "")
+            location = "online" if online else ", ".join(p for p in (h.get("city"), h.get("country")) if p)
+            themes = ", ".join(t.get("name", "") for t in (h.get("themes") or []) if t.get("name"))
+            starts = _ist_date(h.get("starts_at"))
+            items.append(Opportunity(
                 title=_strip(h.get("name")),
                 url=f"https://{slug}.devfolio.co" if slug else "https://devfolio.co",
                 source="devfolio",
-                description=description,
-                deadline=deadline,
+                description=f"hackathon | {location} | starts {starts} | themes: {themes}",
+                deadline=closes.astimezone(IST).date() if closes else starts,
                 native_id=h.get("uuid") or slug,
                 tags=["hackathon"],
-                raw={"is_online": online, "country": h.get("country"),
-                     "starts_at": h.get("starts_at")},
-            )
-        )
+                raw={"platform": "Devfolio", "remote": online, "location": "" if online else location},
+            ))
     return items
 
 
 # ─── MLH (Major League Hacking) ──────────────────────────────────────
-# MLH's old `div.event-wrapper` markup is gone (modern JS site). Events now link
-# out to events.mlh.io/events/{id}-{slug}, with a clean title in the link's
-# utm_content. We scrape those links resiliently; if MLH changes again, this
-# yields 0 (via safe_fetch) without breaking the run. No structured date is
-# exposed on the listing, so deadline stays None.
+# The season page carries its events as JSON in <script data-page="app"> (1 Jan 2027). Before that we matched
+# links to events.mlh.io, which the page no longer has: 0 events from pages listing 24.
 MLH_SEASON_URL = "https://mlh.io/seasons/{year}/events"
-MLH_MAX = 15
-_MLH_LINK_RE = re.compile(r'href="(https://events\.mlh\.io/events/(\d+)-[^"?]+)[^"]*"')
+_MLH_DATA_RE = re.compile(r'<script data-page="app"[^>]*>(.*?)</script>', re.S)
+_CLOSED_RE = re.compile(r"registrations?\b[\w\s'.-]{0,40}\bclosed\b", re.I)
+
+
+def _says_closed(url: str) -> bool:
+    """The event's own page says registration is closed. MLH still read "Registration Open" for two of
+    January 2027's four events in India after their sites had closed it. False when the page can't be read."""
+    try:
+        return bool(_CLOSED_RE.search(_strip(requests.get(url, headers=_HEADERS, timeout=config.REQUEST_TIMEOUT).text)))
+    except requests.RequestException:
+        return False
 
 
 def fetch_mlh() -> list[Opportunity]:
-    # Cover the season rollover by checking the current and next season pages.
-    years = sorted({date.today().year, date.today().year + 1})
-    found: dict[str, tuple[str, str]] = {}
-    for y in years:
+    """Upcoming MLH events he could attend: online anywhere, in person in India. (Most of the list is
+    weekend events on campuses in the US and Canada.) Raises when no page has the events block, so a
+    redesign shows up as a failure and not as a quiet day."""
+    found, readable = {}, False
+    for year in (date.today().year, date.today().year + 1):      # seasons roll over mid-year
         try:
-            html = requests.get(
-                MLH_SEASON_URL.format(year=y), headers=_HEADERS,
-                timeout=config.REQUEST_TIMEOUT,
-            ).text
+            resp = requests.get(MLH_SEASON_URL.format(year=year), headers=_HEADERS, timeout=config.REQUEST_TIMEOUT)
         except requests.RequestException:
             continue
-        for m in _MLH_LINK_RE.finditer(html):
-            url, eid = m.group(1), m.group(2)
-            if eid in found:
-                continue
-            cm = re.search(r"utm_content=([^&\"]+)", m.group(0))
-            title = unquote(cm.group(1).replace("+", " ")) if cm else f"MLH event {eid}"
-            found[eid] = (_strip(title), url)
+        m = _MLH_DATA_RE.search(resp.content.decode("utf-8", "replace"))
+        events = (json.loads(m.group(1)).get("props") or {}).get("upcomingEvents") if m else None
+        readable = readable or events is not None
+        found.update({e["id"]: e for e in events or [] if e.get("id") and e.get("name")})
+    if not readable:
+        raise ValueError("MLH's season page no longer has its events block")
 
     items: list[Opportunity] = []
-    for eid, (title, url) in list(found.items())[:MLH_MAX]:
-        items.append(
-            Opportunity(
-                title=title,
-                url=url,
-                source="mlh",
-                description=f"hackathon | MLH event | {title}",
-                native_id=f"mlh-{eid}",
-                tags=["hackathon"],
-            )
-        )
+    for e in found.values():
+        online = "digital" in str(e.get("formatType") or "")          # digital / physical / hybrid_physical
+        if not online and (e.get("venueAddress") or {}).get("country") != "IN":
+            continue
+        url = e.get("websiteUrl") or "https://www.mlh.com" + (e.get("url") or "/events")
+        if _says_closed(url):
+            continue
+        place = "online" if online else _strip(e.get("location"))
+        items.append(Opportunity(
+            title=_strip(e["name"]),
+            url=url,
+            source="mlh",
+            description=f"hackathon | {place} | MLH event | starts {_ist_date(e.get('startsAt'))}",
+            deadline=_ist_date(e.get("startsAt")),               # MLH states no closing date: before it starts
+            native_id=f"mlh-{e['id']}",
+            tags=["hackathon"],
+            raw={"platform": "MLH", "remote": online, "location": "" if online else place},
+        ))
     return items
 
 

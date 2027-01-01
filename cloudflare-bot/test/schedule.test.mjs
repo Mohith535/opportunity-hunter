@@ -1,7 +1,7 @@
 // Tests for src/schedule.js — run: node test/schedule.test.mjs
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-import { CRON, jobsAt, WORKFLOWS, alertDue, clockAlert } from "../src/schedule.js";
+import { CRON, jobsAt, WORKFLOWS, alertDue, clockAlert, huntMissing } from "../src/schedule.js";
 
 let n = 0;
 const t = (name, fn) => { fn(); n++; console.log("  PASS", name); };
@@ -39,6 +39,13 @@ t("a refusal alerts once a day per job, never once an hour", () => {
 t("the alert says what broke and how to fix it", () => {
   assert.match(clockAlert("hunt", 401), /this morning's hunt: GitHub said 401[\s\S]*GH_DISPATCH_TOKEN/);
   assert.match(clockAlert("fresh", 502), /fresh-postings check: GitHub said 502[\s\S]*next slot/);
+});
+t("09:00 IST: a hunt that finished today is fine; one that didn't is missing", () => {
+  const now = "2027-01-02T03:30:00Z";
+  assert.equal(huntMissing("2027-01-02T02:34:00Z", now), false);
+  assert.equal(huntMissing("2027-01-01T19:00:00Z", now), false);                  // 00:30 IST: already today there
+  assert.equal(huntMissing("2027-01-01T02:34:00Z", now), true);
+  for (const bad of [undefined, null, "", "soon"]) assert.equal(huntMissing(bad, now), true);
 });
 t("both workflows accept what the bot sends; GitHub's late schedule survives only behind daily.yml's gate", () => {
   const read = (f) => readFileSync(new URL(`../../.github/workflows/${f}`, import.meta.url), "utf8").split("\r").join("");

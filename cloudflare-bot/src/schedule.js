@@ -20,6 +20,13 @@ export const WORKFLOWS = {
   fresh: { file: "fresh.yml", inputs: {}, label: "the hourly fresh-postings check" },
 };
 
+// The hunt warns about its own sources (health.py), but one that crashed or never ran can't. At 09:00 IST the
+// feed must carry today's hunted_at; the hunt starts at 08:00 and takes about 4 minutes.
+export function huntMissing(huntedAt, now) {
+  const ist = (t) => new Date(new Date(t).getTime() + 330 * 60e3).toISOString().slice(0, 10);
+  return !huntedAt || Number.isNaN(Date.parse(huntedAt)) || ist(huntedAt) < ist(now);
+}
+
 // GitHub refused a start: one message a day per job, never one an hour.
 export function alertDue(sent, job, today) {
   return (sent || {})[job] !== today;
