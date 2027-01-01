@@ -226,6 +226,24 @@ merged, _ = carry_over(old, new)
 check("39. a rebuild from the export cannot restore the wrong graduation year",
       (merged["education"][0]["startDate"], merged["education"][0]["endDate"]) == ("2025", "2029"))
 
+# ── nothing printed over anything else, no heading left alone at a page end (1 Jan 2027) ──
+# Looking at the Karya PDF found both: "Also shipped" was printed across the tech line above it in 279 of 290
+# resumes, and "EDUCATION" closed page 2 with its content alone on page 3. Every text check had passed.
+import resume.render as RND
+faults = getattr(RND, "layout_faults", lambda pdf: ["layout_faults() does not exist"])
+def sized(n):
+    head, rest = MD.split("## Projects", 1)
+    body, tail = rest.split("\n## ", 1)
+    more = "\n\n## Campus & Community\n\n" + "\n".join(f"- **Event {i}:** something was built, explained and taken home that day." for i in range(n))
+    return head + "## Projects" + body.rstrip() + "\n\n- **Also shipped:** **Nova**, a coaching layer over my own task engine" + more + "\n\n## " + tail
+runs = {n: render(sized(n)) for n in [*range(0, 33, 3), 34, 36, 38]}
+bad = {n: faults(r.pdf) for n, r in runs.items() if faults(r.pdf)}
+check("40. at every length, no line is printed over another and no heading ends a page", not bad, str(bad)[:300])
+clash = RND.compile_pdf('#set page(height: 9cm)\n#block(below: 0em)[first line of text]\n#v(-0.9em)\nsecond line of text\n#v(1fr)\nEDUCATION')
+check("41. the gate itself sees both faults", len(faults(clash)) == 2, str(faults(clash)))
+spill = [n for n, r in runs.items() if r.pages > 2 and len(pdf_text(r.pdf)[-1].split()) < 60]
+check("42. a few lines over two pages are fitted into two, not left on a third", not spill, str({n: r.pages for n, r in runs.items()}))
+
 print("=" * 76)
 for name, ok_, detail in R:
     print(f"  {'PASS' if ok_ else 'FAIL'}  {name}" + (f"   [{detail}]" if detail and not ok_ else ""))
