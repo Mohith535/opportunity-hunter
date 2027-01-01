@@ -7,10 +7,10 @@ your PC is off**. 100% free, no credit card.
 **What it does:** reads opportunities from the public repo's `feed.json`; on a
 **Plan** tap it writes the `taskflow-sync` repo's `inbox.json` (you run
 `taskflow sync pull` to bring them in); Applied/Skip/Remind + taste live in
-Cloudflare **KV**; Draft/Coach/Ask use the Groq→Cerebras→OpenRouter chain.
+Cloudflare **KV**; Draft/Coach/Ask use Groq, then OpenRouter (`src/llm.js`).
 
-> The daily **digest** is still sent by GitHub Actions (Python). This Worker only
-> handles incoming taps/commands.
+> The daily **digest** is sent by GitHub Actions (Python). This Worker starts that run on time,
+> handles the taps and commands, and serves the app.
 
 ---
 
@@ -38,7 +38,6 @@ npx wrangler secret put TELEGRAM_BOT_TOKEN     # your @BotFather token
 npx wrangler secret put WEBHOOK_SECRET         # any random string you invent
 npx wrangler secret put TASKFLOW_SYNC_TOKEN    # GitHub PAT with repo write on taskflow-sync
 npx wrangler secret put GROQ_API_KEY
-npx wrangler secret put CEREBRAS_API_KEY
 npx wrangler secret put OPENROUTER_API_KEY
 ```
 > **TASKFLOW_SYNC_TOKEN:** create a fine-grained GitHub PAT scoped to the
@@ -70,11 +69,23 @@ on the `opportunity-hunter` repo so the 8 AM run sends the digest to Telegram:
 ## The app (Telegram Mini App)
 
 Tap the **☰ OPH** menu button in your chat with the bot (or **📱 Open OPH** under `/start` or `/target`).
-It opens a real screen inside Telegram: switches, chips and pickers for your target, a Save button, and a
-**Today** tab with a 📦 Pack button on each top job. No login — Telegram signs every launch with the bot
-token and `src/webapp.js` verifies that signature and that you are `OWNER_CHAT_ID` (tests:
-`node test/webapp.test.mjs`). The menu button is set once with Telegram's `setChatMenuButton`,
-`web_app.url = https://<worker>/app`.
+Four tabs:
+
+- **Today**: act now (9+/10, or closing within 3 days), then worth applying to, then the rest. Each row opens
+  to why it fits, whether the full posting was read, and buttons: Open, Pack, Applied, Plan, Skip, Find people,
+  Calendar, Share. Every tap can be undone.
+- **Mine**: your applications by stage (planned, waiting, interview, offer, closed) with what happens next.
+  *Send me the link* gives you a private calendar address with every deadline you planned.
+- **Search**: every opportunity ever found. The phone downloads `data/search.json` and searches it there.
+- **Target**: switches, chips and pickers for what the hunt looks for.
+
+On Sundays the bot names whatever has been waiting too long, and says nothing when nothing has.
+
+No login: Telegram signs every launch with the bot token, and `src/webapp.js` checks that signature and that
+you are `OWNER_CHAT_ID`. What the tabs show is worked out in `src/cards.js`. The menu button is set once with
+Telegram's `setChatMenuButton`, `web_app.url = https://<worker>/app`.
+
+Run the checks: `for f in test/*.mjs; do node $f; done`
 
 ## Private bot, `/target` and `/pack`
 

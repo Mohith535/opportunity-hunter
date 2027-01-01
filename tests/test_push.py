@@ -172,6 +172,11 @@ check("4d. a non-http link gets no button; a missing key is derived",
       all("url" not in b for r in kb2 for b in r) and all(":" in b["callback_data"] and len(b["callback_data"]) > 8
                                                         for b in kb2[-1]))
 
+pk_ = P.buttons(item, {"company": "Karya", "full": {}})
+check("4e. a company he can ask for a referral gets a 👥 button: an SRM search he opens himself",
+      any("linkedin.com/search/results/people" in b.get("url", "") and "Karya+SRM" in b["url"] for r in pk_ for b in r)
+      and not any("linkedin" in b.get("url", "") for r in kb2 for b in r), pk_)
+
 # ── 5. it never sends when it should not ─────────────────────────────────────────────────────
 import requests
 calls = []
@@ -360,6 +365,12 @@ _, kb = M._telegram_digest([intern, hack], [])
 cbs = [b.get("callback_data", "") for row in kb for b in row]
 check("11a. an internship gets a 📦 Pack button", f"pack:{intern.dedup_key()}" in cbs, cbs)
 check("11b. a hackathon does not", f"pack:{hack.dedup_key()}" not in cbs, cbs)
+intern.raw, hack.raw = {"checked": "2027-01-01"}, {"checked": "failed"}
+txt, _ = M._telegram_digest([intern, hack], [])
+intern.raw = hack.raw = {}
+check("11c. the digest says when the full posting was read, when it couldn't be, and nothing otherwise",
+      txt.count("Full posting read today") == 1 and txt.count("Couldn't open the full posting") == 1
+      and "posting" not in M._telegram_digest([intern, hack], [])[0], txt)
 
 print("=" * 72)
 for name, ok, detail in R:

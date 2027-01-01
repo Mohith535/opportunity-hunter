@@ -198,6 +198,9 @@ def _telegram_digest(crit, high, cap=6):
                 seg += "\n   " + _tg_escape(hook).replace("\n", " · ")
             if it.ai_summary:
                 seg += f"\n   <i>{_tg_escape(it.ai_summary)}</i>"
+            sure = str((it.raw or {}).get("checked") or "")       # says so only when it was tried
+            if sure:
+                seg += "\n   Couldn't open the full posting" if sure == "failed" else "\n   ✔ Full posting read today"
             parts.append(seg)
             key = it.dedup_key()
             row1 = []
@@ -561,6 +564,7 @@ def _check_full_postings(items: list) -> tuple[list, list]:
             no.add(id(it))
         elif full:                               # for the model, in this run only: raw is not written to history
             it.raw["role_text"] = role_text(full.get("description") or "")
+        it.raw["checked"] = date.today().isoformat() if full else "failed"     # the card says how sure it is
     return [i for i in items if id(i) not in no], [i for i in items if id(i) in no]
 
 

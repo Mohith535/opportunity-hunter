@@ -284,6 +284,7 @@ LOGS_DIR = BASE_DIR / "logs"
 SEEN_FILE = DATA_DIR / "seen_items.json"
 HISTORY_FILE = DATA_DIR / "history.json"
 FEED_FILE = DATA_DIR / "feed.json"   # compact, key-bearing feed for the cloud bot
+SEARCH_FILE = DATA_DIR / "search.json"   # every opportunity ever seen, for the app's Search tab
 RUNS_LOG = LOGS_DIR / "runs.log"
 DUMPS_LOG = LOGS_DIR / "dumps.log"
 

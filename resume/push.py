@@ -165,6 +165,9 @@ def buttons(item: dict, pack: dict) -> list:
     url = (pack.get("full") or {}).get("apply_url") or item.get("url") or ""
     if url.startswith(("http://", "https://")):
         rows.append([{"text": "🔗 Open the listing", "url": url}])
+    if pack.get("company"):           # SRM alumni there, on LinkedIn: a search he opens, never one OPH runs
+        from .outreach import links, people_to_find  # noqa: PLC0415
+        rows.append([{"text": "👥 Find people there", "url": links(people_to_find(pack["company"], "")[0][2], "")["LinkedIn"]}])
     key = item.get("key") or dedup_key_from_dict(item)
     rows.append([{"text": "✅ Applied", "callback_data": f"applied:{key}"},
                  {"text": "⏭ Skip", "callback_data": f"skip:{key}"},

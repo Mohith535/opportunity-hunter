@@ -282,6 +282,13 @@ def remote_abroad(text: str) -> str:
             return far.group(0).strip(" ,")
     return ""
 
+
+def is_abroad(location: str) -> bool:
+    """Every place it names is outside India ("Austin; New York City"). False when none is named."""
+    loc = location or ""
+    return bool((_ABROAD.search(loc) or _CODES.search(loc)) and not _INDIA.search(loc) and not _WORLD.search(loc))
+
+
 # Stated restrictions. Asking "are you authorised to work here / do you need sponsorship?" is on nearly
 # every form and is NOT a restriction by itself (career-ops draws the same line); refusing to sponsor,
 # demanding citizenship, a clearance, a local co-op or local residence is.
