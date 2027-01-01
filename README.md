@@ -154,7 +154,7 @@ When an LLM key is present, the **multi-dimensional LLM score takes over** (the 
 
 ## Status & roadmap
 
-**Phase 1 — Collect & Rank ✅ (shipped):** 14 sources live and proven in the cloud, relevance filtering, urgency scoring, deduplication, dual desktop/phone notifications, and injection-safe task-manager integration — all end to end.
+**Phase 1 — Collect & Rank ✅ (shipped):** 15 sources live and proven in the cloud, relevance filtering, urgency scoring, deduplication, dual desktop/phone notifications, and injection-safe task-manager integration — all end to end.
 
 **Phase 2 — Intelligence & Control ✅ (shipped):** model-agnostic LLM scoring (with rule-based fallback), taste-learning, offload-aware tuning + a permission gate, and a full **two-way Telegram bot** — inline-button actions, the conversational `/ask`, the `/coach` gap-analysis, ✍️ tap-to-draft, and `/report` — running always-on as a **Cloudflare Worker**.
 
@@ -162,7 +162,7 @@ When an LLM key is present, the **multi-dimensional LLM score takes over** (the 
 
 ```mermaid
 flowchart LR
-    P1["✅ Phase 1 — Collect & Rank<br/>14 sources · filter · score · dedup<br/>notify · TaskFlow · cloud automation"]
+    P1["✅ Phase 1 — Collect & Rank<br/>15 sources · filter · score · dedup<br/>notify · TaskFlow · cloud automation"]
     P2["✅ Phase 2 — Intelligence & Control<br/>model-agnostic LLM scoring · taste-learning<br/>two-way Telegram bot · /ask · /coach · ✍️ draft<br/>always-on Cloudflare Worker"]
     P3["🔜 Phase 3 — Assistant<br/>unified assistant · visual Mini App"]
     P1 --> P2 --> P3
@@ -189,8 +189,9 @@ flowchart LR
 | 12 | **Hack2Skill** | Events with registration still open (many Google-backed builds in India) | Public JSON API | No key; a paid ticket is flagged on the card |
 | 13 | **Company career boards** | Intern, new-grad and research roles from the `ats_companies.json` watchlist | Public ATS JSON APIs (Greenhouse, Ashby, Lever, …) | No key or auth; student-relevant roles only |
 | 14 | **Remote roles** | Intern and entry-level remote roles open to India or worldwide | Himalayas API | No key; credited "via Himalayas", apply link unchanged |
+| 15 | **Kaggle** | Official competitions and dated courses | Kaggle API | Free token required; shows the last day to join, not the day it ends |
 
-One more source is registered but not in the daily set: `unstop_jobs` (Unstop internships and jobs only) runs in the hourly fresh-postings watcher, so the daily run reads the 14 sources above.
+One more source is registered but not in the daily set: `unstop_jobs` (Unstop internships and jobs only) runs in the hourly fresh-postings watcher, so the daily run reads the 15 sources above.
 
 Each source is one `fetch()` function registered in [`sources/`](sources/) and wrapped so a single failure never crashes the run — **adding a new source is one file plus one registry line.**
 
@@ -223,6 +224,7 @@ python main.py --now
 - `NTFY_TOPIC` — your private ntfy.sh topic for phone push.
 - `GROQ_API_KEY` / `CEREBRAS_API_KEY` / `OPENROUTER_API_KEY` — any one enables LLM scoring (free tiers). With none set, the rule-based scorer runs.
 - `CLIST_USERNAME` / `CLIST_API_KEY` — free key for the contests source.
+- `KAGGLE_API_TOKEN`: free token for the Kaggle source ([kaggle.com/settings/api](https://www.kaggle.com/settings/api)).
 - `TELEGRAM_BOT_TOKEN` / `TELEGRAM_CHAT_ID` — for the interactive Telegram digest + bot.
 
 **Running your own copy (a fork):** this repo commits its own hunt data in `data/`. Delete `data/history.json`, `data/seen_items.json`, `data/feed.json` and `data/fresh_checked.json` before your first run (they're recreated empty), or the items already seen here will be hidden from you. The laptop sync merges the cloud copy from your repo, not this one: it reads `OH_CLOUD_REPO` (`owner/repo`) if you set it, and otherwise your clone's `origin` remote.

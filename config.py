@@ -141,6 +141,9 @@ USER_AGENT = "OpportunityHunter/1.0 (personal bot)"
 CLIST_USERNAME = os.environ.get("CLIST_USERNAME", "")
 CLIST_API_KEY = os.environ.get("CLIST_API_KEY", "")
 
+# Kaggle competitions — free token from https://www.kaggle.com/settings/api ("Generate New Token").
+KAGGLE_API_TOKEN = os.environ.get("KAGGLE_API_TOKEN", "")
+
 # GitHub API token — optional locally, auto-provided in GitHub Actions.
 # Lifts the Search API rate limit (avoids 403s from shared runner IPs).
 GITHUB_TOKEN = os.environ.get("GITHUB_TOKEN", "")

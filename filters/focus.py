@@ -71,6 +71,7 @@ _BY_TAG = {
     "hackathon": "hackathon", "internship": "internship", "job": "job",
     "scholarship": "scholarship", "competition": "contest", "quiz": "contest",
     "workshop": "meetup", "conference": "meetup",
+    "live course": "program",   # Kaggle's dated courses: something to sign up for, not reading
 }
 
 # Keyword patterns, most specific FIRST — "fellowship" must win before "program" is even tried.
