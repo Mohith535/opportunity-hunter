@@ -90,7 +90,7 @@ Interest is seasonal, and a goal outlasts a single run. Two layers, neither need
 
 - **`hunt_target.json`** — a goal that stays true for weeks: the kinds to hunt, the cities you could
   actually take (`"remote"` counts), a pay floor, and the date you need it by. Every run applies it by
-  itself. Copy `hunt_target.example.json` to start; your copy is **gitignored**. `py main.py --target`
+  itself. `python wizard.py` writes it from ten questions, or copy `hunt_target.example.json`; your copy is **gitignored**. `py main.py --target`
   shows what is active. It *ranks*, it never *hides* — a once-a-year opportunity that misses the target
   still appears, lower down.
 - **`--focus`** — `py main.py --now --focus internship` hunts one kind this week. The brief then runs in
@@ -203,6 +203,9 @@ cd opportunity-hunter
 
 # 2. Configure (copy the template, then fill in your own values)
 cp .env.example .env
+
+# 2b. Aim it at you: ten questions about your interests, cities, pay and date
+python wizard.py
 
 # 3. Install
 pip install -r requirements.txt

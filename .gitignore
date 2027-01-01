@@ -10,6 +10,8 @@ venv/
 # Personal profile override — local-only (the repo is public). The real "Mohith
 # profile" lives here or in the OH_PROFILE_JSON secret; only the .example is tracked.
 profile.local.json
+# Saved copies of any private file (wizard.py, and the career profile's own): as private as the original.
+*.backup-*.json
 
 # Logs (regenerated each run; not worth versioning)
 logs/*.log
