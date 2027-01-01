@@ -92,6 +92,7 @@ def write_feed(limit: int = 100, hunted: bool = False) -> None:
     (Cloudflare Worker) to consume — so it never has to parse the whole history or
     re-derive dedup keys. Union of recent runs, deduped by key, sorted by score.
     hunted=True only for the full hunt: it stamps hunted_at, which every other write carries over."""
+    from filters.policy import blend
     from models import dedup_key_from_dict
 
     data = _load(config.HISTORY_FILE)
@@ -110,7 +111,7 @@ def write_feed(limit: int = 100, hunted: bool = False) -> None:
         return ai is not None and ai >= 0
 
     def _score(d: dict) -> int:
-        return d["ai_score"] if _read(d) else d.get("score", 0)
+        return blend(d["ai_score"] if _read(d) else -1, d.get("score", 0))
 
     # 31 Dec 2026, measured on the cloud feed: 2 of its 100 items had closed (23 and 27 Dec), and 57 had never
     # been read by the model — a rule score of 8 (the rule scorer gives nearly any "Intern" title 8+) sat above

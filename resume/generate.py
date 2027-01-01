@@ -456,7 +456,7 @@ def _from_resume_layer(profile: dict, jd_text: str | None, role: str, report: di
     # "does he have it?" answered twice, in the role section and again in the project itself.
     proves = {}
     for _, _, ev, proj in m["rows"]:
-        if proj and ev and not ev.startswith("(skills"):
+        if proj and ev and not ev.startswith("("):
             proves[proj] = proves.get(proj, 0) + 1
     featured.sort(key=lambda p: (-(_relevance(p, jd_low) + 15 * proves.get(p.get("x_resume_name"), 0)),
                                  order[id(p)]))
@@ -489,7 +489,7 @@ def _from_resume_layer(profile: dict, jd_text: str | None, role: str, report: di
     # role section. His own verified sentences ARE the tailoring; the model is the fallback.
     if (jd_text or role) and len(m["bullets"]) < 2:
         line = _tailor_line(profile, x, featured, jd_text or "", role,
-                            [ev for _, _, ev, _ in m["rows"] if ev and not ev.startswith("(skills")])
+                            [ev for _, _, ev, _ in m["rows"] if ev and not ev.startswith("(")])
         if line:
             line, banned = drop_banned(line)
             v = verify(line, profile)

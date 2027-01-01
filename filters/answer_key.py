@@ -23,6 +23,7 @@ import sys
 from datetime import date, timedelta
 
 import config
+from filters.policy import blend
 
 SINCE_DAYS = 45
 EMPLOYMENT_SHARE = 0.7                       # his target hunts internships and jobs
@@ -192,5 +193,7 @@ if __name__ == "__main__":
         rankings = {"The ranking he was shown": {d["key"]: d["ai_score"] if d.get("ai_score", -1) >= 0 else d["score"] for d in rated},
                     "Today's rules, without the model": {d["key"]: _rules(d) for d in rated}}
         if "--llm" in sys.argv:
-            rankings["The model, asked again today"] = _model(rated)
+            ai, rules = _model(rated), rankings["Today's rules, without the model"]
+            rankings["The model, asked again today"] = ai
+            rankings["Model + rules: what he is shown"] = {k: blend(v, rules[k]) for k, v in ai.items()}
         print(report(rated, ratings, rankings))

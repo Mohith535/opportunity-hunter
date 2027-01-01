@@ -237,7 +237,9 @@ LLM_RETRY_MAX_WAIT = 65
 # history). Everything below the line is simply NOT marked seen, so it comes back
 # tomorrow — a competition ranked 80th today can rank 3rd next week as its deadline
 # closes. Nothing is lost; it is deferred.
-INTAKE_BUDGET = int(os.environ.get("OH_INTAKE_BUDGET", "60"))
+# 40 = LLM_MAX_ITEMS since 1 Jan 2027 (was 60): the 20 the model never read were shown on keywords alone and marked
+# seen, so it never got to read them. Now everything shown has been read, and the rest returns tomorrow.
+INTAKE_BUDGET = int(os.environ.get("OH_INTAKE_BUDGET", str(LLM_MAX_ITEMS)))
 
 # Drop listings whose stated rules exclude him (graduation year, "not students", experience...)
 # before the intake budget. Needs data/career_profile.json; OH_HIDE_INELIGIBLE=false to see them.

@@ -335,7 +335,7 @@ def _posts_line() -> str:
     from resume.outreach import hiring_posts
     city = next((c for c in (_t.load().get("locations") or []) if c and c.lower() != "remote"), "")
     links = " · ".join(f'<a href="{_tg_escape(u)}">{_tg_escape(lbl)}</a>' for lbl, u in hiring_posts(city.title()))
-    return f"🔎 Hiring posts, last 24 h: {links}"
+    return f"🔎 Hiring posts, last 24 h: {links}" + (f"\n{_t.date_passed()}" if _t.date_passed() else "")
 
 
 def _show_target(target) -> None:
@@ -528,6 +528,7 @@ def _check_full_postings(items: list) -> tuple[list, list]:
     roles would take the 10 calls every morning and no newer role would ever be checked."""
     import time
     try:
+        from filters.llm_scorer import role_text
         from resume.apply import _candidate, _profile, ats_native, eligibility_of, fetch_full_jd
     except ImportError:
         return items, []
@@ -558,6 +559,8 @@ def _check_full_postings(items: list) -> tuple[list, list]:
         full = fetch_full_jd(d)
         if full and eligibility_of(d, full, cand).level == "NO":
             no.add(id(it))
+        elif full:                               # for the model, in this run only: raw is not written to history
+            it.raw["role_text"] = role_text(full.get("description") or "")
     return [i for i in items if id(i) not in no], [i for i in items if id(i) in no]
 
 
@@ -685,7 +688,10 @@ def run(source_names=None, test=False, fresh=False):
 
         prof = load_profile()
         log(f"[profile] scoring against Mohith — layers: {', '.join(prof.sources)}")
-        llm_scorer.score_items(new_items, prof)
+        if llm_scorer.score_items(new_items, prof):
+            for it in new_items:      # the model was up but missed this one: keywords alone don't make it HIGH
+                if it.ai_score < 0:
+                    it.score = min(it.score, config.HIGH_SCORE - 1)
 
     # 4d. Offload-aware down-weighting — respect TaskFlow's ophunter_read permission
     # and de-prioritise categories the user repeatedly drops/offloads. No-op when the

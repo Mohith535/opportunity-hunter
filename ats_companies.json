@@ -446,6 +446,51 @@
       "query": "intern",
       "pages": 8,
       "budget": 40
+    },
+    {
+      "platform": "greenhouse",
+      "slug": "sambanovasystems",
+      "name": "SambaNova"
+    },
+    {
+      "platform": "greenhouse",
+      "slug": "towerresearchcapital",
+      "name": "Tower Research Capital"
+    },
+    {
+      "platform": "greenhouse",
+      "slug": "jumptrading",
+      "name": "Jump Trading"
+    },
+    {
+      "platform": "greenhouse",
+      "slug": "imc",
+      "name": "IMC Trading"
+    },
+    {
+      "platform": "greenhouse",
+      "slug": "drweng",
+      "name": "DRW"
+    },
+    {
+      "platform": "greenhouse",
+      "slug": "wehrtyou",
+      "name": "Hudson River Trading"
+    },
+    {
+      "platform": "greenhouse",
+      "slug": "optiverus",
+      "name": "Optiver"
+    },
+    {
+      "platform": "ashby",
+      "slug": "snowflake",
+      "name": "Snowflake"
+    },
+    {
+      "platform": "ashby",
+      "slug": "perplexity",
+      "name": "Perplexity"
     }
   ]
 }

@@ -130,6 +130,30 @@ for t in ("Developer Advocate Internship: AI Observability", "Full Stack Develop
     o = opp(t, "internship | online | Eligibility: students | stipend", tags=["internship"])
     check(f"13b. '{t[:40]}' keeps its place", score_item(o) >= 9, f"{t}={score_item(o)}")
 
+# 14 - 1 Jan 2027, his 50 answers + 3 weeks of history: 222 of the model's 374 Unstop job reads went to jobs whose
+# title names no technical role. Rule scores then: HR 10, Campus Relations 10, Content Creator 9, Medical Rep 9.
+for t in ("Human Resource Internship", "Lead Generation Internship", "Content Creator Internship",
+          "Campus Relations Internship", "Medical Representative Internship", "Community Manager Internship",
+          "Talent Management Internship", "Industrial Training Internship"):
+    o = opp(t, "internship | online | Eligibility: btech students | stipend | software company", tags=["internship"])
+    check(f"14. '{t}' names no technical role: 3 at most", score_item(o) <= 3, f"{t}={score_item(o)}")
+# ...the same rule must not sink a role he could do whose title lacks the obvious word
+for t in ("Applied Scientist Intern — Ramp", "Student Researcher, 2027 — Google", "Technology Internship",
+          "Product Management Intern — Salesforce", "Automation Internship", "CTO’s Office Internship",
+          "Bioinformatics Internship", "UX Designer Internship", "QA Internship", "Artifical Inteligence Internship",
+          "Customer Threat Advisor - Intern (Offensive) — CloudSEK"):
+    o = opp(t, "internship | online | Eligibility: students | stipend", tags=["internship"])
+    check(f"14b. '{t}' is not sunk", score_item(o) >= 6, f"{t}={score_item(o)}")
+check("14d. a hand-picked program is never capped for its name",
+      score_item(opp("Kleiner Perkins Fellows", "remote | stipend", source="programs", tags=["program", "internship"])) > 3)
+check("14c. a hackathon has no job title to read: untouched", score_item(anon) >= 5, str(score_item(anon)))
+
+from filters.policy import blend, effective_score
+check("15. his target reaches the final score: a 6 he can take in his city beats a 6 he can't", blend(6, 10) == 7 > blend(6, 4))
+check("15b. a middling job is not lifted to HIGH by keywords", blend(5, 10) == 6)
+check("15c. 'not eligible' and 'pay to work' (0-2) can't be undone", [blend(a, 10) for a in (0, 1, 2)] == [0, 1, 2])
+check("15d. no model: the rule score, as before", effective_score(tech) == tech.score and blend(-1, 8) == 8)
+
 print("=" * 70)
 for name, ok, detail in R:
     print(f"  {'PASS' if ok else 'FAIL'}  {name}" + (f"   [{detail}]" if detail and not ok else ""))

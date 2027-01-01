@@ -58,7 +58,7 @@ check("6. unscored items do not inflate the hit rate", led["x"]["hit_rate"] == 0
 # 7 - the toggle really disables the effect end to end
 from models import Opportunity
 from filters import policy
-o = Opportunity("t", "u", "reddit", "d"); o.ai_score = 7
+o = Opportunity("t", "u", "reddit", "d"); o.ai_score = o.score = 7   # the rules score every item first
 ledger._CACHE = {"reddit": {"adjust": -1.0, "judged": True, "hit_rate": 0.01, "band": "mostly noise"}}
 on = policy.effective_score(o)
 config.LEDGER_ENABLED = False
@@ -67,7 +67,7 @@ config.LEDGER_ENABLED = True
 check("7. OH_LEDGER toggle works", on == 6 and off == 7, f"on={on} off={off}")
 
 # 8 - a genuine 10 from a noisy source still reaches you (de-prioritised, not censored)
-o2 = Opportunity("t", "u", "reddit", "d"); o2.ai_score = 10
+o2 = Opportunity("t", "u", "reddit", "d"); o2.ai_score = o2.score = 10
 check("8. a true 10 from a noisy source is not buried", policy.effective_score(o2) >= 9)
 
 # 9 - score never leaves the 0-10 range

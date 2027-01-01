@@ -191,6 +191,21 @@ check("34. a private repo is never linked — a recruiter gets a 404 (nova-corte
 check("35. a repo whose visibility the profile doesn't know is not linked either (linkedin-agent: None, private)",
       "github.com/x/oph" not in unknown_md and "**OPHunter**" in unknown_md and "*Python*" in unknown_md)
 
+# ── 1 Jan 2027, read before sending: Karya's and SambaNova's packs ──
+_edu = {**PROFILE, "education": [{"studyType": "B.Tech — Computer Science Engineering (AI & ML)", "startDate": "2025", "endDate": "2029"}]}
+_jd = ("What You Bring\n**Must-Have:**\n- Currently pursuing or recently completed a Bachelor's or Master's in Computer Science, Machine "
+       "Learning or NLP.\n- Pursuing an M.S. in Computer Science or Machine Learning\n- Familiarity with model serving frameworks such as vLLM or SGLang\n"
+       "**Strong differentiators:**\n- Exposure to machine learning evaluation\nMindset:\n- Comfortable with ambiguity and messy models\n"
+       "Karya is an equal opportunity employer; considered without regard to race, gender or model.\n")
+_rows = {r[1][:20]: r for r in M.match(_jd, _edu)["rows"]}
+_deg = _rows["Currently pursuing o"]
+check("36. a degree ask is answered by his degree, not a project", "B.Tech" in _deg[2] and _deg[3] == "", str(_deg))
+check("36b. ...and never becomes a resume bullet", not any("pursuing" in b.lower() for b in M.match(_jd, _edu)["bullets"]))
+check("36c. a master's-only ask stays a gap", _rows["Pursuing an M.S. in "][2] == "", str(_rows["Pursuing an M.S. in "]))
+check("37. 'model serving frameworks such as vLLM' is not answered by a benchmark", _rows["Familiarity with mod"][3] == "")
+check("38. headings, mindset lines and the equal-opportunity paragraph are not asks",
+      len(_rows) == 4, str(list(_rows)))
+
 print("=" * 72)
 for name, ok, detail in R:
     print(f"  {'PASS' if ok else 'FAIL'}  {name}" + (f"   [{detail}]" if detail and not ok else ""))
