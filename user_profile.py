@@ -196,6 +196,10 @@ def _from_json_blob(merged: dict, blob: str, label: str) -> dict:
         log(f"[profile] {label} is not valid JSON, ignoring: {e}")
         return merged
     if isinstance(patch, dict) and patch:
+        # wizard.py writes this for somebody else. Layers merge key by key, so without it their "robotics" would
+        # be scored beside Mohith's "ai agents 10". What still equals the built-in default is emptied first.
+        if patch.pop("only_mine", False):
+            merged.update({k: type(v)() for k, v in DEFAULT_PROFILE.items() if merged.get(k) == v})
         merged = _deep_overlay(merged, patch)
         merged.setdefault("_sources", []).append(label)
     return merged
