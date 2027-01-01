@@ -158,14 +158,18 @@ def _is_skills(title: str) -> bool:
     return "skill" in title.lower()
 
 
-def to_typst(doc: Doc, page1_projects: int | None = None, skills_on_p1: bool = False) -> tuple[str, str]:
+def to_typst(doc: Doc, page1_projects: int | None = None, skills_on_p1: bool = False,
+             gap: float = 1.0) -> tuple[str, str]:
     """(typst source, the teaser line or ''). With page1_projects=k, the first k projects end page 1,
     followed by a teaser naming the rest and a weak page break.
 
     skills_on_p1 lifts the Technical Skills block onto page 1, just before the teaser. TheLadders found
     recruiters spend the 20% of first-pass time that is NOT on the six data points scanning for
     keywords — and the skills block is the most keyword-dense thing on the page. The first render
-    left a quarter of page 1 blank, and a half-empty first page reads as "not much to say"."""
+    left a quarter of page 1 blank, and a half-empty first page reads as "not much to say".
+
+    gap scales the white space between lines and blocks; render() lowers it only to save a third page."""
+    em = lambda x: f"{x * gap:.3f}em"  # noqa: E731
     fonts = "(" + ", ".join(_lit(f) for f in BODY_FONTS) + ")"
     heads = "(" + ", ".join(_lit(f) for f in HEAD_FONTS) + ")"
     title = f"{doc.name.title()} — Resume" if doc.name else "Resume"
@@ -174,10 +178,11 @@ def to_typst(doc: Doc, page1_projects: int | None = None, skills_on_p1: bool = F
         '#set page(paper: "a4", margin: (x: 2.0cm, top: 1.7cm, bottom: 1.6cm))',
         f"#set text(font: {fonts}, size: 10pt, fill: rgb({_lit(BODY)}), lang: \"en\", "
         f"ligatures: false, hyphenate: false)",
-        "#set par(justify: false, leading: 0.7em, spacing: 0.85em)",
-        "#set list(marker: [•], indent: 0.2em, body-indent: 0.55em, spacing: 0.62em)",
+        f"#set par(justify: false, leading: {em(0.7)}, spacing: {em(0.85)})",
+        f"#set list(marker: [•], indent: 0.2em, body-indent: 0.55em, spacing: {em(0.62)})",
         f"#show link: set text(fill: rgb({_lit(INK2)}))",
-        f"#let sect(t) = block(above: 1.75em, below: 0.75em, breakable: false)["
+        # sticky: a heading goes to the next page with what it heads, never alone at the bottom.
+        f"#let sect(t) = block(above: {em(1.75)}, below: {em(0.75)}, breakable: false, sticky: true)["
         f"#text(font: {heads}, size: 10.5pt, weight: \"bold\", fill: rgb({_lit(ACCENT)}), "
         f"tracking: 0.07em)[#upper(t)] #v(-0.6em) "
         f"#line(length: 100%, stroke: 0.5pt + rgb({_lit(RULE)}))]",
@@ -215,7 +220,12 @@ def to_typst(doc: Doc, page1_projects: int | None = None, skills_on_p1: bool = F
         if skills_on_p1 and page1_projects and skills and _is_skills(title_):
             continue                                   # already placed on page 1
         T.append(f"#sect({_lit(title_)})")
+        prev = None
         for b in blocks:
+            # A project block ends with no space below it, so what follows was printed across its tech line.
+            if isinstance(prev, Project) and not isinstance(b, Project):
+                T.append(f"#v({em(0.9)})")
+            prev = b
             if isinstance(b, Project):
                 head = (f"#text(size: 11.5pt, weight: \"bold\", fill: rgb({_lit(INK)}))[#{_lit(b.name)}]"
                         + (f"#text(fill: rgb({_lit(INK2)}))[#{_lit(' — ' + b.tagline)}]" if b.tagline else ""))
@@ -230,7 +240,7 @@ def to_typst(doc: Doc, page1_projects: int | None = None, skills_on_p1: bool = F
                     body.append("#list(" + ", ".join(f"[{_inline(x)}]" for x in b.bullets) + ")")
                 if b.techline:
                     body.append(f"#v(-0.15em)#text(size: 8.8pt, fill: rgb({_lit(SOFT)}))[#{_lit(b.techline)}]")
-                T.append("#block(breakable: false, above: 1.55em, below: 0em)[\n" + "\n".join(body) + "\n]")
+                T.append(f"#block(breakable: false, above: {em(1.55)}, below: 0em)[\n" + "\n".join(body) + "\n]")
                 shown += 1
                 rest = all_projects[shown:]
                 if page1_projects and shown == page1_projects and rest:
@@ -273,6 +283,27 @@ def pdf_text(pdf: bytes) -> list[str]:
     import fitz  # noqa: PLC0415
     d = fitz.open(stream=pdf, filetype="pdf")
     return [p.get_text() for p in d]
+
+
+def layout_faults(pdf: bytes) -> list[str]:
+    """What only a person looking at the page would see: text printed over text, and a heading that ends a page."""
+    import fitz  # noqa: PLC0415
+    out = []
+    for n, page in enumerate(fitz.open(stream=pdf, filetype="pdf"), 1):
+        lines = [(fitz.Rect(l["bbox"]), "".join(s["text"] for s in l["spans"]).strip())
+                 for b in page.get_text("dict")["blocks"] for l in b.get("lines", [])]
+        lines = [(r, t) for r, t in lines if t]
+        for i, (a, x) in enumerate(lines):
+            for b, y in lines[i + 1:]:
+                # 0.22 of the line height: normal lines on these pages overlap less, the real fault was 0.3-0.5.
+                if (min(a.x1, b.x1) - max(a.x0, b.x0) > 3
+                        and min(a.y1, b.y1) - max(a.y0, b.y0) > 0.22 * min(a.height, b.height)):
+                    out.append(f"page {n}: {x[:40]!r} is printed over {y[:40]!r}")
+        if lines:
+            last = max(lines, key=lambda q: q[0].y1)[1]
+            if len(last) > 5 and last.isupper():
+                out.append(f"page {n} ends on the heading {last!r}")
+    return out
 
 
 def readback(pdf: bytes, doc: Doc) -> list[str]:
@@ -338,7 +369,7 @@ def readback(pdf: bytes, doc: Doc) -> list[str]:
                 if f"{a}-{b}".lower() not in source]
     if inserted:
         problems.append(f"renderer hyphenated words across lines (breaks keyword search): {inserted[:3]}")
-    return problems
+    return problems + layout_faults(pdf)
 
 
 # ─── render with the page-1 layout ────────────────────────────────────────────────────────────────
@@ -355,6 +386,9 @@ class Rendered:
 # attention to "cluttered layouts, a lack of white space". The first version maximised page-1 content
 # and filled it to the bottom margin; he looked at it and called it congested. He was right.
 PAGE1_MAX_FILL = 0.88
+# A third page holding three lines looks like a mistake (49 of 290 resumes). White space is taken back in these
+# steps, only when that saves the page; if 0.8 is not enough the resume really is three pages and keeps its air.
+TIGHTER = (0.93, 0.86, 0.8)
 
 
 def _teaser_fill(pdf: bytes, teaser: str) -> float:
@@ -374,6 +408,7 @@ def render(md: str) -> Rendered:
     has_skills = any(_is_skills(t) for t, _ in doc.sections)
     attempts = [(k, s) for k in range(n - 1, 0, -1) for s in ((True, False) if has_skills else (False,))]
     best = fallback = None
+    layout = (None, False)
     for k, s in attempts:
         src, teaser = to_typst(doc, k, s)
         pdf = compile_pdf(src)
@@ -381,9 +416,10 @@ def render(md: str) -> Rendered:
         if not teaser or _norm(teaser)[:40] not in _norm(pages[0]):
             continue                                  # overflowed: the teaser fell onto page 2
         cand = Rendered(pdf, len(pages), k, teaser, [])
-        fallback = fallback or cand                   # densest layout that fits at all
+        if fallback is None:                          # densest layout that fits at all
+            fallback, layout = cand, (k, s)
         if _teaser_fill(pdf, teaser) <= PAGE1_MAX_FILL:
-            best = cand
+            best, layout = cand, (k, s)
             break
     # Preference: breathing room > densest fit with a teaser > plain flow with no teaser.
     best = best or fallback
@@ -391,6 +427,13 @@ def render(md: str) -> Rendered:
         src, _ = to_typst(doc, None)
         pdf = compile_pdf(src)
         best = Rendered(pdf, len(pdf_text(pdf)), None, "", [])
+    for gap in TIGHTER if best.pages == 3 else ():
+        src, teaser = to_typst(doc, *layout, gap=gap)
+        pdf = compile_pdf(src)
+        pages = pdf_text(pdf)
+        if len(pages) < 3 and _norm(teaser)[:40] in _norm(pages[0]):
+            best = Rendered(pdf, len(pages), best.page1_projects, teaser, [])
+            break
     best.problems = readback(best.pdf, doc)
     return best
 
