@@ -6,7 +6,7 @@ here by name. main.py iterates the registry; `--sources a,b` filters it; adding 
 new source later is "write the module + add one line here".
 """
 
-from . import ats, contests, github, hackathons, internships, news, programs, remote, research
+from . import ats, contests, github, hackathons, internships, kaggle, news, programs, remote, research
 
 # name -> fetch callable
 REGISTRY = {
@@ -18,6 +18,7 @@ REGISTRY = {
     "hackerearth": hackathons.fetch_hackerearth,  # HackerEarth hackathons + hiring challenges
     "hack2skill": hackathons.fetch_hack2skill,    # Hack2Skill (many Google-backed builds in India)
     "clist": contests.fetch_clist,
+    "kaggle": kaggle.fetch,            # official Kaggle competitions (free token)
     "mlh": hackathons.fetch_mlh,
     "unstop": hackathons.fetch_unstop,
     "programs": programs.fetch,        # curated flagship-programs watchlist

@@ -77,7 +77,7 @@ _CATEGORY_EMOJI = {
     "unstop": "💼",                                    # 💼 Student program / fellowship
     "internships": "🏢",                               # 🏢 Internship (aggregator, verified)
     "programs": "🎓",                                  # 🎓 Flagship program (curated)
-    "clist": "💻",                                     # 💻 Coding contest
+    "clist": "💻", "kaggle": "💻",                     # 💻 Coding contest
     "arxiv": "📄",                                     # 📄 Research paper
     "github": "🔧",                                    # 🔧 Trending repo
     "reddit": "💬", "hackernews": "💬",                # 💬 Discussion
@@ -608,7 +608,9 @@ def run(source_names=None, test=False, fresh=False):
     # level — the keyword gate was dropping 128 of 163 roles including "Data Science Intern",
     # because "intern" is in INTERESTS but "Intern" (no -ship) is not the same word.
     # Noisy sources still pass through the keyword filter as before.
-    trusted = {"programs", "ats", "remote"}   # remote: tech titles only, filtered at the source
+    # remote: tech titles only, filtered at the source. kaggle: official competitions only; "mechanical" in the
+    # text of Google's $400,000 agent contest would have hidden it.
+    trusted = {"programs", "ats", "remote", "kaggle"}
     relevant = [it for it in all_items if it.source in trusted or is_relevant(it)]
 
     # 3. Score
