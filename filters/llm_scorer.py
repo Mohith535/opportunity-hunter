@@ -262,6 +262,8 @@ REASONING_HEADROOM = 1200
 # log tried groq (404: its default model was retired), cerebras (402) and openrouter (429) again on
 # EVERY call; a dead one is now skipped for the rest of the run.
 _DEAD: set[str] = set()
+# What the last score_items() did, for health.py: {"wanted", "scored", "failed": {provider: code}}.
+LAST: dict = {"wanted": 0, "scored": 0, "failed": {}}
 
 
 def _limit_kind(text: str) -> str:
@@ -277,6 +279,7 @@ def _live_providers() -> list:
 
 def _note_failure(provider: dict, e: Exception) -> None:
     code = getattr(getattr(e, "response", None), "status_code", None)
+    LAST["failed"][provider["name"]] = str(code or type(e).__name__)
     if code in (401, 402, 403, 404) and provider["name"] not in _DEAD:
         _DEAD.add(provider["name"])
         log(f"[llm] {provider['name']} answered {code} — skipped for the rest of this run (key or model problem)")
@@ -324,6 +327,7 @@ def _score_chunk(chunk, profile) -> tuple[list[dict], str]:
             if results:
                 return results, provider["name"]
             log(f"[llm] {provider['name']} returned no parseable results, trying next.")
+            LAST["failed"][provider["name"]] = "no answer"
         except Exception as e:
             log(f"[llm] {provider['name']} failed: {e}")
             _note_failure(provider, e)
@@ -333,6 +337,7 @@ def _score_chunk(chunk, profile) -> tuple[list[dict], str]:
 
 def score_items(items, profile) -> int:
     """LLM-score `items` in place. Returns how many were successfully scored."""
+    LAST.update(wanted=0, scored=0, failed={})
     if not items or not config.USE_LLM_SCORING:
         return 0
     providers = config.active_llm_providers()
@@ -344,6 +349,7 @@ def score_items(items, profile) -> int:
     # call; the rest keep their rule score. Protects the daily free quota.
     targets = sorted(items, key=lambda it: it.score, reverse=True)[:config.LLM_MAX_ITEMS]
 
+    LAST["wanted"] = len(targets)
     scored, used = 0, set()
     for chunk in _chunks(targets, config.LLM_BATCH_SIZE):
         results, provider_name = _score_chunk(chunk, profile)
@@ -356,6 +362,7 @@ def score_items(items, profile) -> int:
             if r and _apply(it, r):
                 scored += 1
 
+    LAST["scored"] = scored
     log(f"[llm] scored {scored}/{len(targets)} items via {', '.join(sorted(used)) or 'none'}.")
     return scored
 

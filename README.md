@@ -177,9 +177,9 @@ flowchart LR
 | 2 | **GitHub** | Trending AI/ML repos (recent + high-star) | REST Search API | Token lifts rate limit |
 | 3 | **Hacker News** | Top tech stories | Firebase API | Concurrent fetch |
 | 4 | **Devpost** | Global hackathons | JSON API | Real deadlines + prizes |
-| 5 | **Devfolio** | Hackathons (India-heavy) | JSON API | Real deadlines, India-focused |
+| 5 | **Devfolio** | Every hackathon with registration open (India-heavy) | JSON API | Shows the day registration closes, not the day the event starts |
 | 6 | **clist.by** | Competitive-programming contests | API v4 | Free key required |
-| 7 | **MLH** | Major League Hacking events | Resilient HTML scrape | Re-scraped after markup change |
+| 7 | **MLH** | Major League Hacking events: online, or in person in India | JSON inside the season page | The event's own site is checked; closed registrations are dropped |
 | 8 | **Unstop** | Hackathons · internships · scholarships (India) | JSON API | India-focused |
 | 9 | **Flagship Programs** ⭐ | Curated elite programs (GSoC, Outreachy, MLH Fellowship, Amazon ML School, Google/Microsoft/NVIDIA…) | Curated watchlist + Deadline Radar | Never goes stale; LLM ranks them |
 | 10 | **Internships** ✓ | AI/ML/SWE internships aggregator | SimplifyJobs feed + independent liveness verifier | Dead links dropped before they reach you |

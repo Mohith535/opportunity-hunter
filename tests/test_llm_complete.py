@@ -156,6 +156,16 @@ try:
         check("14. the fallbacks are asked not to think (measured 31 Dec: 8/8 parsed with it, 0/8 without)",
               got[0][1].get("chat_template_kwargs") == {"enable_thinking": False}
               and got[1][1].get("reasoning") == {"enabled": False}, [b for _, b in got])
+        from models import Opportunity as _Op
+        from types import SimpleNamespace as _NS
+        L._DEAD.clear()
+        config.active_llm_providers = lambda: PROVIDERS
+        ok2 = '{"results": [{"i": 0, "score": 7}, {"i": 1, "score": 3}]}'
+        L.requests.post, got = script(_H(402), _H(200, ok2))
+        L.score_items([_Op(f"Job {i}", "https://x", "ats") for i in range(2)], _NS(name="M", to_prompt_block=lambda: "p"))
+        check("14b. the run keeps what health.py needs: how many were read, and who failed with which code",
+              L.LAST["wanted"] == 2 and L.LAST["scored"] == 2 and list(L.LAST["failed"].values()) == ["402"], L.LAST)
+        L._DEAD.clear()
         check("15. the 429's limit is named in the log without the organisation id",
               L._limit_kind(msg) == "tokens per minute" and "org_secret" not in L._limit_kind(msg))
     finally:

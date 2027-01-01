@@ -13,6 +13,7 @@ CLI:
 """
 
 import argparse
+import os
 import sys
 import html
 import textwrap
@@ -34,8 +35,9 @@ from taskflow import integration
 from util import fetch_status, log, report_degraded
 
 
-def _gather(source_names):
-    """Fetch from each enabled source, counting how many succeeded, and name the ones that didn't."""
+def _gather(source_names, counts=None):
+    """Fetch from each enabled source, counting how many succeeded, and name the ones that didn't.
+    `counts` is filled with {source: items found, or None when it failed} for health.py."""
     sources = get_sources(source_names)
     items, ok, degraded = [], 0, {}
     for name, fetch_fn in sources.items():
@@ -44,6 +46,8 @@ def _gather(source_names):
             ok += 1
         else:
             degraded[name] = status
+        if counts is not None:
+            counts[name] = None if status == "error" else len(results)
         items.extend(results)
     report_degraded(degraded, len(sources))
     return items, ok, len(sources)
@@ -423,18 +427,20 @@ def _fold_copies(items: list) -> tuple[list, int]:
     SimplifyJobs AND its own Greenhouse board), or twice from one (West Monroe x3): 20 of 481 job items
     in 14 runs (21 Oct), each eating an intake slot. Folded only when company, exact title AND place
     match — TikTok's five "ML Engineer Intern" postings are different teams and stay apart. The
-    company's own board (source "ats") is kept over an aggregator; then the higher score."""
+    company's own board (source "ats") is kept over an aggregator; then the higher score.
+    A hackathon on both MLH and Devfolio has no company: the title alone matches, and Devfolio is kept,
+    because it states the day registration closes."""
     import re as _re
     def key(it):
         raw = getattr(it, "raw", None) or {}
         co = str(raw.get("company") or "").strip().lower()
-        if not co:
+        if not co and it.source not in ("mlh", "devfolio"):
             return None
         # The boards write "Software Engineer Intern — Cloudflare", SimplifyJobs "Cloudflare — Software
         # Engineer Intern": the company is dropped from whichever side carries it.
         parts = [p for p in _re.split(r"\s+—\s+", it.title or "") if p.strip().lower() != co]
         title = _re.sub(r"[^a-z0-9]+", " ", " ".join(parts).lower()).strip()
-        where = _re.sub(r"[^a-z0-9]+", " ", str(raw.get("location") or "").lower()).strip()
+        where = _re.sub(r"[^a-z0-9]+", " ", str(raw.get("location") or "").lower()).strip() if co else ""
         return co, title, where
     best: dict = {}
     order = []
@@ -447,7 +453,7 @@ def _fold_copies(items: list) -> tuple[list, int]:
         if cur is None:
             best[k] = it
             order.append(k)
-        elif (it.source == "ats", it.score) > (cur.source == "ats", cur.score):
+        elif (it.source in ("ats", "devfolio"), it.score) > (cur.source in ("ats", "devfolio"), cur.score):
             best[k] = it
     out = [best[x] if isinstance(x, tuple) else x for x in order]
     return out, len(items) - len(out)
@@ -590,7 +596,8 @@ def run(source_names=None, test=False, fresh=False):
         log(f"[target] {synced}")
 
     # 1. Gather
-    all_items, sources_ok, sources_total = _gather(source_names)
+    counts = {}
+    all_items, sources_ok, sources_total = _gather(source_names, counts)
 
     # 2. Relevance filter. Pre-vetted sources bypass the keyword gate and go straight to the
     # scorer, which then ranks them. "programs" is a hand-picked watchlist; "ats" reads career
@@ -746,6 +753,10 @@ def run(source_names=None, test=False, fresh=False):
     # A dry run must not persist state, or a later real run would treat
     # everything as already-seen and show nothing.
     # The hourly watcher writes only when it alerted (or settled a ⛔), so a quiet hour commits nothing.
+    if not test and not fresh:
+        moved = store.refresh_deadlines(all_items)
+        if moved:
+            log(f"[deadlines] {moved} saved listing(s) moved to the date their source gives today")
     if not test and (not fresh or new_items or deep):
         store.save_seen(seen)
         if new_items:  # don't record empty runs (keeps --recap meaningful)
@@ -757,6 +768,9 @@ def run(source_names=None, test=False, fresh=False):
         _notify_fresh(new_items, test)
     else:
         _notify(new_items, test)
+        # Only the cloud's full morning hunt: a laptop or one-source run says nothing about its health.
+        if not test and not source_names and os.environ.get("GITHUB_ACTIONS"):
+            _record_health(len(all_items), len(relevant), sum(hidden.values()), len(new_items), high_priority, counts)
 
     # 7. Brief
     stats = {
@@ -771,6 +785,19 @@ def run(source_names=None, test=False, fresh=False):
     daily_brief.render(new_items, stats, dumped_keys)
     log(f"=== run finished: {len(all_items)} scanned, {len(relevant)} relevant, "
         f"{len(new_items)} new, {dumps} dumped ===")
+
+
+def _record_health(scanned, could_apply, hidden, kept, high, counts):
+    import health
+    from filters import llm_scorer
+    from sources import ats
+    try:
+        health.record({"date": date.today().isoformat(), "scanned": scanned, "could_apply": could_apply, "hidden": hidden,
+                       "kept": kept, "high": high, "sources": counts,
+                       "boards": {"total": len(ats._load_companies()), "failed": dict(ats._ERRORS)}, "ai": dict(llm_scorer.LAST)},
+                      send=lambda text: telegram.tell("health", text))
+    except Exception as e:  # noqa: BLE001 — watching the hunt must never break it
+        log(f"[health] not recorded: {type(e).__name__}", level="WARN")
 
 
 def recap():

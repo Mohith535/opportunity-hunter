@@ -88,6 +88,24 @@ def append_history(items: list) -> None:
     _save(config.HISTORY_FILE, {"runs": runs})
 
 
+def refresh_deadlines(items: list) -> int:
+    """An organiser extends a deadline and the listing keeps its id, so it is never "new" again: on 1 Jan 2027
+    seven saved listings read as closed and were open. What a source says today replaces the saved date.
+    Returns how many listings moved."""
+    from models import dedup_key_from_dict
+    live = {it.dedup_key(): it.deadline.isoformat() for it in items if it.deadline}
+    data, moved = _load(config.HISTORY_FILE), set()
+    for run in data.get("runs", []):
+        for d in run.get("items", []):
+            key = d.get("key") or dedup_key_from_dict(d)
+            if key in live and d.get("deadline") != live[key]:
+                d["deadline"] = live[key]
+                moved.add(key)
+    if moved:
+        _save(config.HISTORY_FILE, data)
+    return len(moved)
+
+
 def _card(d: dict) -> dict:
     """What a card in the app shows beyond the title: kind, place, abroad or not, the hook, and whether the
     full posting was read ("2027-01-01", "failed", or "" for never tried)."""
