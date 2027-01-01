@@ -1,0 +1,32 @@
+name: stats page
+
+# Publishes site/ to GitHub Pages when the page itself changes. The numbers are not built in: the page reads
+# data/health.json from main when it is opened, so the daily data commits never need a deploy.
+on:
+  push:
+    branches: [main]
+    paths: ["site/**", ".github/workflows/pages.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.d.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+      - id: d
+        uses: actions/deploy-pages@v5
