@@ -30,6 +30,7 @@
 import { applyCommand, formatTarget, validTarget, HELP as TARGET_HELP } from "./target.js";
 import { appUser } from "./webapp.js";
 import { relay } from "./relay.js";
+import { badSet, forApp, getRate, putRate } from "./rate.js";
 import { WorkerEntrypoint } from "cloudflare:workers";
 import { validatePacket, intakeKey, statusesFor, applicationsList, itemFromPacket, INTAKE_TTL,
          TELL_KINDS, ediKinds, toEdi } from "./intake.js";
@@ -58,7 +59,7 @@ export default class extends WorkerEntrypoint {
     if (url.pathname.startsWith("/intake/")) return intakeApi(request, env, url.pathname.slice(8));
     if (url.pathname === "/packs") return packsApi(request, env);
     if (url.pathname === "/relay") return relayApi(request, env);
-    if (url.pathname === "/tracker" || url.pathname === "/learned") return learnApi(request, env, url.pathname);
+    if (["/tracker", "/learned", "/rate"].includes(url.pathname)) return learnApi(request, env, url.pathname);
     if (url.pathname === "/app")
       return new Response(APP_HTML, { headers: { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "no-store" } });
     if (url.pathname.startsWith("/app/api/")) return appApi(request, env, url.pathname.slice(9));
@@ -413,6 +414,13 @@ async function learnApi(request, env, path) {
                  updated_at: e.updated_at || "", tags: e.tags || [], outcome: e.outcome || "" };
     return Response.json(out);
   }
+  if (path === "/rate" && request.method === "GET") return Response.json(await getRate(env.BOT_KV));
+  if (path === "/rate" && request.method === "PUT") {
+    const items = ((await request.json().catch(() => null)) || {}).items, bad = badSet(items);
+    if (bad) return new Response(bad, { status: 400 });
+    await kvPut(env, "rate_set", items);
+    return Response.json({ ok: true, items: items.length });
+  }
   if (path === "/learned" && request.method === "PUT") {
     const body = await request.json().catch(() => null);
     if (!body || typeof body.likes !== "object" || typeof body.avoids !== "object" || JSON.stringify(body).length > 20000)
@@ -558,6 +566,11 @@ async function appApi(request, env, route) {
     const when = new Date().toISOString();
     await kvPut(env, "target", { target: body.target, updated_at: when, source: "phone" });
     return json({ ok: true, updated_at: when });
+  }
+  if (route === "rate" && request.method === "GET") return json(forApp(await getRate(env.BOT_KV)));
+  if (route === "rate" && request.method === "POST") {
+    const bad = await putRate(env.BOT_KV, await request.json().catch(() => null), new Date().toISOString().slice(0, 10));
+    return bad ? json({ error: bad }, 400) : json({ ok: true });
   }
   if (route === "pack" && request.method === "POST") {
     const body = await request.json().catch(() => ({}));
