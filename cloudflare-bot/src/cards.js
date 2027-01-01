@@ -6,7 +6,7 @@ import { appliedOn, daysBetween, recordOutcome, FOLLOW_DAYS, OUTCOMES } from "./
 
 const MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 const ISO = /^\d{4}-\d{2}-\d{2}$/;
-const JOBS = ["internship", "job", "fellowship"];           // the kinds a referral and a resume pack are for
+export const JOBS = ["internship", "job", "fellowship"];           // the kinds a referral and a resume pack are for
 const esc = (s) => String(s || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 const cut = (s, n) => (s.length > n ? s.slice(0, n - 1).trimEnd() + "…" : s);
 
@@ -29,6 +29,10 @@ export function when(deadline, today) {
 
 const shortCompany = (c) => String(c || "").replace(/[\s,]+(private|pvt\.?)?\s*(limited|ltd\.?|llp|inc\.?)$/i, "").trim();
 
+/** The button that builds something for this kind: a resume pack, a prep sheet (resume/prep.py KINDS), or nothing. */
+export const buildLabel = (kind) => JOBS.includes(kind) ? "📦 Pack"
+  : ["hackathon", "contest", "program", "scholarship", "grant", "startup", "ambassador"].includes(kind) ? "🗺 Prep" : "";
+
 /** The LinkedIn connection note: 200 characters is its limit. A pack's outreach.md has the one tailored to the job. */
 export function connectNote(company, title, today) {
   const year = ["1st", "2nd", "3rd", "4th"][Math.min(3, Number(today.slice(0, 4)) - 2026 + (Number(today.slice(5, 7)) >= 7 ? 1 : 0))];
@@ -47,7 +51,7 @@ export function card(it, today) {
   const line = [hook, due && `closes ${short(it.deadline)}`].filter(Boolean).join(" · ");   // a date: a friend may read it later
   const c = { key: it.key, title, company: title.includes(company) ? "" : company, kind: it.kind || "", place: it.place || "", abroad: !!it.abroad,
     score: it.score || 0, url: it.url || "", source: it.source || "", deadline: it.deadline || "", when: due, hook, why: it.ai_summary || "",
-    fresh: it.found === today, job, people: "", note: "", cal: "",
+    fresh: it.found === today, job, build: buildLabel(it.kind), people: "", note: "", cal: "",
     trust: ISO.test(it.checked || "") ? `✔ Full posting read on ${short(it.checked)}`
       : it.checked === "failed" ? "Couldn't open the full posting" : "From the listing only",
     check: !verify ? "" : it.abroad ? "Abroad: check they take students from India" : "Its rules aren't stated: check you can apply" };

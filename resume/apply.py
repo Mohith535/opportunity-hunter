@@ -272,7 +272,44 @@ def _unstop_detail(oid: str) -> dict:
         "pay_note": pay,
         "closes": reg.get("end_regn_dt") or c.get("end_date"),
         "unstop": {"regnRequirements": reg, "filters": c.get("filters") or []},
+        "event": {"team": [reg.get("min_team_size") or 1, reg.get("max_team_size") or 1], "starts": None,
+                  "prizes": _unstop_prizes(c.get("prizes") or []),
+                  "rounds": [(d.get("title") or "A round", d.get("start_date"), d.get("end_date"))
+                             for r in c.get("rounds") or [] for d in (r.get("details") or [])[:1]]},
     }
+
+
+def _unstop_prizes(rows: list) -> list[str]:
+    """A pre-placement interview or internship first, whatever its rank: that is the prize that becomes a job."""
+    from .prep import money  # noqa: PLC0415
+    out = []
+    for p in rows:
+        what = [money(p["cash"], p.get("currencyCode") or "INR") if p.get("cash") else "",
+                "pre-placement internship" if p.get("pre_placement_internship") else "",
+                "pre-placement interview or offer" if p.get("pre_placement_opportunity") else "", _text(p.get("others"))[:120]]
+        text = ", ".join(x for x in what if x)
+        if text:
+            out.append((not (what[1] or what[2]), f"{p.get('rank') or 'Prize'}: {text}"))
+    return [t for _, t in sorted(out, key=lambda x: x[0])]
+
+
+def _devfolio_detail(slug: str) -> dict:
+    """Devfolio's record of one hackathon; the prizes are only in its page's data block."""
+    from sources.hackathons import _HEADERS, _devfolio_record  # noqa: PLC0415
+    from .prep import money  # noqa: PLC0415
+    d, prizes = _devfolio_record(slug), []
+    try:
+        page = requests.get(f"https://{slug}.devfolio.co", headers=_HEADERS, timeout=_FETCH_TIMEOUT).text
+        m = re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', page, re.S)
+        for who in (json.loads(m.group(1))["props"]["pageProps"].get("prizeDetails") or []) if m else []:
+            prizes += [(p["name"] if re.search(r"₹|\$|\d{3}", p["name"]) else f"{p['name']}: {money(p['amount'], p.get('currency') or 'INR')}") + (f" ({who['name']})" if who.get("type") != "organizer" else "")
+                       for p in who.get("prizes") or [] if p.get("amount") and p.get("name")]
+    except (requests.RequestException, ValueError, KeyError, TypeError) as e:
+        log(f"[apply] no prizes from Devfolio for {slug}: {type(e).__name__}")
+    return {"description": d.get("desc") or "", "company": "", "remote": bool(d.get("is_online")),
+            "closes": (d.get("hackathon_setting") or {}).get("reg_ends_at"),
+            "location": "Online" if d.get("is_online") else ", ".join(x for x in (d.get("city"), d.get("state"), d.get("country")) if x),
+            "event": {"team": [d.get("team_min") or 1, d.get("team_size") or 1], "starts": d.get("starts_at"), "prizes": prizes, "rounds": []}}
 
 
 _ATS_URL = [(re.compile(r"(?:job-boards|boards)\.greenhouse\.io/([^/?#]+)/jobs/(\d+)"), "gh"),
@@ -308,6 +345,10 @@ def fetch_full_jd(item: dict) -> dict:
         except (requests.RequestException, ValueError, KeyError, TypeError) as e:
             log(f"[apply] could not fetch the Unstop listing {native}: {type(e).__name__}")
         return {}
+    slug = re.match(r"https://([a-z0-9-]+)\.devfolio\.co", item.get("url") or "")
+    if slug:
+        got = _devfolio_detail(slug.group(1))
+        return got if got["description"] else {}
     parts = ats_native(item).split(":", 2)
     if len(parts) >= 2 and parts[0] in _ATS:           # "google:<id>" has one part, the rest have two
         try:

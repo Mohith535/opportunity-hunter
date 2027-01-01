@@ -28,6 +28,7 @@ from filters import focus, policy
 from filters.relevance import is_relevant
 from filters.scorer import score_item
 from notifiers import telegram
+from resume.prep import KINDS as PREP_KINDS
 from notifiers.desktop import send_desktop
 from notifiers.ntfy import send_phone
 from sources import available_sources, get_sources
@@ -216,6 +217,8 @@ def _telegram_digest(crit, high, cap=6):
             from filters import target as _t
             if focus.kind_of(it) in _t.EMPLOYMENT_KINDS:
                 row1.append({"text": "📦 Pack", "callback_data": f"pack:{key}"})
+            elif focus.kind_of(it) in PREP_KINDS:
+                row1.append({"text": "🗺 Prep", "callback_data": f"pack:{key}"})
             buttons.append(row1)
             # Application-tracker row: act on it and the agent remembers.
             buttons.append([

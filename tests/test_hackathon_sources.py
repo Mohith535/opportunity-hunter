@@ -45,17 +45,25 @@ def event(n, ends, **kw):
             "hackathon_setting": {"reg_starts_at": iso(-9), "reg_ends_at": ends}, **kw}
 # 18:29 UTC is 23:59 in India: the last minute of that day, and still that date.
 close = (now + timedelta(days=3)).strftime("%Y-%m-%dT18:29:59.000Z")
-late = (now + timedelta(days=3)).strftime("%Y-%m-%dT18:30:00.000Z")          # 00:00 IST, so the next day there
+late = (now + timedelta(days=3)).strftime("%Y-%m-%dT18:30:00.000Z")          # 00:00 IST of the next day: still over at the end of this one
 pages = {1: [event(i, close) for i in range(20)], 2: [event(99, late), event(98, iso(-0.1))]}
 asked = []
 def devfolio(url, params=None, **kw):
+    if not params:
+        return Resp({"desc": "**AI** agents, cash prizes", "team_min": 2, "team_size": 4, "participants_count": 4295}) if url.endswith("/hack1") else Resp({}, 500)
     asked.append(params)
     return Resp({"result": pages.get(params["page"], []), "count": 22, "pages": 2})
 H.requests.get = devfolio
 got = {i.title: i for i in H.fetch_devfolio()}
 check("1. Devfolio's date is the day registration closes, not the day the event starts",
       got["Hack 1"].deadline == (now + timedelta(days=3)).date(), str(got["Hack 1"].deadline))
-check("1b. ...read in Indian time", got["Hack 99"].deadline == (now + timedelta(days=4)).date(), str(got["Hack 99"].deadline))
+check("1b. ...read in Indian time, and midnight is the end of the day before", got["Hack 99"].deadline == (now + timedelta(days=3)).date(), str(got["Hack 99"].deadline))
+check("1f. the event's own record is on the card: team, how many registered, what it is about",
+      "Team size: 2-4 | 4,295 registered | " in got["Hack 1"].description and "agents, cash prizes" in got["Hack 1"].description, got["Hack 1"].description)
+check("1g. ...and one that can't be read keeps its listing", got["Hack 2"].description.startswith("hackathon | Pune, India | starts"), got["Hack 2"].description)
+un = lambda ts: H._unstop_deadline({"regnRequirements": {"end_regn_dt": ts}})
+check("1h. Unstop's \"2 Jan 00:00\" closes at the end of 1 January; 23:59 is that day",
+      un("2027-01-02T00:00:00+05:30") == date(2027, 1, 1) and un("2027-01-08T23:59:00+05:30") == date(2027, 1, 8) and un("") is None and un("soon") is None)
 check("1c. ...every page of the open ones is read, not the first 20", len(got) == 21 and {p["page"] for p in asked} == {1, 2}
       and all(p["filter"] == "application_open" for p in asked), f"{len(got)} {asked}")
 check("1d. one whose registration closed an hour ago is left out", "Hack 98" not in got)

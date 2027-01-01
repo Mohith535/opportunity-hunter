@@ -30,7 +30,7 @@
 import { applyCommand, formatTarget, validTarget, HELP as TARGET_HELP } from "./target.js";
 import { appUser, calendarToken } from "./webapp.js";
 import { llmComplete } from "./llm.js";
-import { applyActs, ics, istDate, pipeline, stuckText, todayScreen, withStatus } from "./cards.js";
+import { applyActs, buildLabel, ics, istDate, pipeline, stuckText, todayScreen, withStatus } from "./cards.js";
 import { relay } from "./relay.js";
 import { badSet, forApp, getRate, putRate } from "./rate.js";
 import { WorkerEntrypoint } from "cloudflare:workers";
@@ -475,9 +475,10 @@ async function handlePack(env, key, chatId, cb) {
     console.log("dispatch failed:", r.status);
     return reply(`Couldn't start the build (GitHub said ${r.status}).`);
   }
-  if (cb) await answerCallback(env, cb.id, "📦 Building your pack…");
-  return sendMessage(env, chatId, `📦 Building the pack${item ? " for <b>" + esc(item.title.slice(0, 70)) + "</b>" : ""} — ` +
-    "resume PDF, DOCX and job file arrive here in about 2 minutes.");
+  const prep = buildLabel(item?.kind) === "🗺 Prep", what = item ? " for <b>" + esc(item.title.slice(0, 70)) + "</b>" : "";
+  if (cb) await answerCallback(env, cb.id, prep ? "🗺 Building the prep sheet…" : "📦 Building your pack…");
+  return sendMessage(env, chatId, prep ? `🗺 Building the prep sheet${what}: dates, team, prizes and where to start. About 2 minutes.`
+    : `📦 Building the pack${what} — resume PDF, DOCX and job file arrive here in about 2 minutes.`);
 }
 
 async function startPack(env, key, input = "pack_key") {
@@ -493,7 +494,6 @@ function dispatch(env, workflow, inputs) {
   });
 }
 
-// The cron's jobs (and POST /cron {jobs}): start a workflow, or run the follow-ups here.
 // Nothing is said when the feed can't be read: that is GitHub being slow, not a missing hunt.
 async function checkHunt(env) {
   const now = new Date(), today = now.toISOString().slice(0, 10), feed = await readFeed(env, true);
@@ -507,6 +507,7 @@ async function checkHunt(env) {
   return true;
 }
 
+// The cron's jobs (and POST /cron {jobs}): start a workflow, or run the follow-ups here.
 async function runJobs(env, jobs) {
   const out = {};
   for (const job of jobs) {

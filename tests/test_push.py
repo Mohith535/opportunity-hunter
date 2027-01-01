@@ -364,7 +364,8 @@ intern.score = hack.score = 9
 _, kb = M._telegram_digest([intern, hack], [])
 cbs = [b.get("callback_data", "") for row in kb for b in row]
 check("11a. an internship gets a 📦 Pack button", f"pack:{intern.dedup_key()}" in cbs, cbs)
-check("11b. a hackathon does not", f"pack:{hack.dedup_key()}" not in cbs, cbs)
+texts = {b.get("callback_data"): b["text"] for row in kb for b in row}
+check("11b. a hackathon gets a 🗺 Prep button: a prep sheet, not a resume", texts.get(f"pack:{hack.dedup_key()}") == "🗺 Prep", texts)
 intern.raw, hack.raw = {"checked": "2027-01-01"}, {"checked": "failed"}
 txt, _ = M._telegram_digest([intern, hack], [])
 intern.raw = hack.raw = {}
