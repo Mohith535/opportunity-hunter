@@ -327,6 +327,10 @@ try:
           "role), and nothing reorders the list",
           asked == [simp.url, "https://x/2", lev.url] and [k.title for k in kept] == [m1.title, plain.title, lev.title, m2.title],
           (asked, [k.title for k in kept]))
+    from datetime import date as _d
+    check("10i. the card can say how sure it is: read today, tried and failed, or never tried",
+          [k.to_dict().get("facts", {}).get("checked") for k in (lev, big[1], plain)] == [_d.today().isoformat(), "failed", None],
+          [k.to_dict().get("facts") for k in (lev, big[1], plain)])
 finally:
     A._profile, A._candidate = _old_profile, _old_cand
     _cfg.HIDE_INELIGIBLE = True

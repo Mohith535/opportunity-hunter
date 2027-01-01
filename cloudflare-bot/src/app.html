@@ -26,7 +26,7 @@
   h1{font-size:20px;margin:0;letter-spacing:-.01em}
   .sub{color:var(--soft);font-size:12.5px}
   .tabs{display:flex;background:var(--card);border-radius:12px;padding:3px;gap:3px}
-  .tabs button{flex:1;border:0;background:transparent;color:var(--soft);font:600 14px/1 inherit;padding:10px;border-radius:9px}
+  .tabs button{flex:1;border:0;background:transparent;color:var(--soft);font:inherit;font-size:14px;font-weight:600;line-height:1;padding:12px 4px;border-radius:9px}
   .tabs button[aria-selected="true"]{background:var(--bg);color:var(--ink)}
   .card{background:var(--card);border-radius:14px;padding:14px;display:flex;flex-direction:column;gap:10px}
   .card h2{font-size:12px;margin:0;color:var(--soft);font-weight:600;letter-spacing:.06em;text-transform:uppercase}
@@ -57,12 +57,29 @@
   .btn{border:0;border-radius:10px;padding:10px 14px;font:600 14px/1 inherit;background:var(--chip);color:var(--ink);white-space:nowrap}
   .btn.primary{background:var(--accent);color:var(--on-accent)}
   .money{font-variant-numeric:tabular-nums;font-size:26px;font-weight:700;letter-spacing:-.01em}
-  .job{display:grid;grid-template-columns:1fr auto;gap:10px;align-items:center;padding:10px 0;border-top:1px solid var(--line)}
-  .job:first-child{border-top:0}
-  .job .t{font-weight:600;line-height:1.3}
-  .job .m{color:var(--soft);font-size:12.5px;margin-top:2px}
-  .score{font-variant-numeric:tabular-nums;font-weight:700;color:var(--link)}
-  .job .hook{font-size:13px;margin-top:3px;line-height:1.35}
+  /* one opportunity: a row that opens in place */
+  .opp{border-top:1px solid var(--line)}
+  .opp:first-of-type{border-top:0}
+  .opp summary{display:grid;grid-template-columns:30px minmax(0,1fr);gap:10px;padding:10px 0;list-style:none;cursor:pointer}
+  .opp summary.plain{grid-template-columns:minmax(0,1fr)}
+  .opp summary::-webkit-details-marker{display:none}
+  .opp summary:focus-visible{outline:2px solid var(--link);outline-offset:2px;border-radius:8px}
+  .opp .t{font-weight:600;line-height:1.3;overflow-wrap:anywhere;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+  .opp[open] .t{-webkit-line-clamp:none}
+  .opp .m{color:var(--soft);font-size:12.5px;margin-top:2px;overflow-wrap:anywhere}
+  .opp .m b{color:var(--ink);font-weight:600}
+  .score{height:30px;border-radius:9px;background:var(--chip);display:grid;place-items:center;font-weight:700;font-variant-numeric:tabular-nums}
+  .opp .body{display:flex;flex-direction:column;gap:9px;padding:0 0 14px}
+  .acts{display:flex;flex-wrap:wrap;gap:7px}
+  .acts .btn{padding:11px 13px}
+  .acts a.btn{text-decoration:none;display:inline-block}
+  .gone{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 0;border-top:1px solid var(--line);color:var(--soft)}
+  .scroll{display:flex;gap:7px;overflow-x:auto;scrollbar-width:none;margin:0 -14px;padding:0 14px}
+  .scroll::-webkit-scrollbar{display:none}
+  .scroll .chip{flex:0 0 auto}
+  .count{color:var(--soft);font-weight:600;margin-left:6px}
+  .fold>summary{font-weight:600;padding:4px 0;cursor:pointer}
+  input[type=search]{width:100%;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:12px 14px;font:inherit;font-size:16px}
   .toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:var(--ink);color:var(--bg);
     padding:10px 16px;border-radius:99px;font-weight:600;font-size:13.5px;opacity:0;transition:opacity .2s;pointer-events:none;max-width:90vw}
   .toast.on{opacity:1}
@@ -83,6 +100,7 @@
   .answers .btn[aria-pressed="true"]{outline:2px solid var(--link);outline-offset:2px}
   #view-rate{padding-bottom:110px}
   .rating .toast{bottom:150px}
+  .stack{display:flex;flex-direction:column;gap:12px}
   [hidden]{display:none!important}
   .dim{opacity:.45;pointer-events:none}
   .lrow{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 0;border-top:1px solid var(--line)}
@@ -94,15 +112,38 @@
 <body>
 <div class="wrap">
   <header>
-    <div><h1>Opportunity Hunter</h1><div class="sub" id="status">Loading…</div></div>
+    <div><h1>Opportunity Hunter</h1><div class="sub" id="line">Loading…</div></div>
   </header>
   <div class="tabs" role="tablist">
-    <button role="tab" id="tab-target" aria-selected="true">🎯 Target</button>
-    <button role="tab" id="tab-today" aria-selected="false">📦 Today</button>
-    <button role="tab" id="tab-rate" aria-selected="false">👍 Rate</button>
+    <button role="tab" id="tab-today" aria-selected="true">Today</button>
+    <button role="tab" id="tab-mine" aria-selected="false">Mine</button>
+    <button role="tab" id="tab-search" aria-selected="false">Search</button>
+    <button role="tab" id="tab-target" aria-selected="false">Target</button>
   </div>
 
-  <section id="view-target">
+  <section id="view-today" class="stack">
+    <div class="scroll" id="filters"></div>
+    <div id="today"><div class="empty">Loading…</div></div>
+  </section>
+
+  <section id="view-mine" class="stack" hidden>
+    <div id="mine"></div>
+    <div class="card">
+      <h2>In your calendar</h2>
+      <div class="sub">Every deadline you planned, a warning 3 days before it, and your reminders, in Google Calendar. Set up once.</div>
+      <div class="acts"><button class="btn" id="cal-send" type="button">Send me the link</button></div>
+    </div>
+  </section>
+
+  <section id="view-search" class="stack" hidden>
+    <input type="search" id="q" placeholder="Search everything found since June" autocomplete="off" enterkeyhint="search" aria-label="Search everything found">
+    <div class="scroll" id="search-kinds"></div>
+    <div class="sub" id="search-n" role="status"></div>
+    <div class="card" id="results" hidden></div>
+  </section>
+
+  <section id="view-target" class="stack" hidden>
+    <div class="sub" id="status"></div>
     <div class="card">
       <div class="row"><div class="label"><b>Hunting with this target</b><span>Off = every hunt ignores it</span></div>
         <label class="sw"><input type="checkbox" id="active"><i></i></label></div>
@@ -160,11 +201,8 @@
       <h2>Goal (private)</h2>
       <textarea id="goal" maxlength="300" placeholder="What this is for, in your words"></textarea>
     </div>
-  </section>
 
-  <section id="view-today" hidden>
-    <div class="card"><h2>Top right now</h2><div id="jobs"></div></div>
-    <div class="sub" style="text-align:center">📦 builds that job's resume PDF, DOCX and job file in the cloud — they arrive in this chat in about 2 minutes.</div>
+    <button class="linkbtn" id="go-rate" type="button">Rate past listings, so the ranking can be checked</button>
   </section>
 
   <section id="view-rate" hidden>
@@ -305,39 +343,193 @@
     el("view-target").classList.toggle("dim", false);
   }
 
-  function renderJobs(top) {
-    var box = el("jobs"); box.innerHTML = "";
-    if (!top || !top.length) { box.innerHTML = '<div class="empty">Nothing yet — the 08:00 hunt fills this.</div>'; return; }
-    top.forEach(function (it) {
-      var row = document.createElement("div"); row.className = "job";
-      var info = document.createElement("div");
-      var t = document.createElement("div"); t.className = "t"; t.textContent = it.title;
-      var m = document.createElement("div"); m.className = "m";
-      m.innerHTML = '<span class="score"></span>';
-      m.firstChild.textContent = it.score + "/10";
-      m.appendChild(document.createTextNode(" · " + (it.source || "") + (it.deadline ? " · closes " + it.deadline : "")));
-      info.appendChild(t);
-      if (it.pitch) {                      // money · name · place · urgency — why this one is worth opening
-        var hk = document.createElement("div"); hk.className = "hook"; hk.textContent = it.pitch.split("\n").join(" · ");
-        info.appendChild(hk);
-      }
-      info.appendChild(m);
-      var b = document.createElement("button"); b.className = "btn primary"; b.type = "button"; b.textContent = "📦 Pack";
-      b.onclick = function () {
-        b.disabled = true; b.textContent = "Starting…";
-        api("POST", "/app/api/pack", { key: it.key }).then(function (r) {
-          if (r.status === 200) { b.textContent = "✓ Coming"; toast("Building — it arrives in this chat in ~2 min"); try { tg.HapticFeedback.notificationOccurred("success"); } catch (e) {} }
-          else { b.disabled = false; b.textContent = "📦 Pack"; toast((r.body && r.body.error) || "Couldn't start it"); }
-        });
-      };
-      row.appendChild(info); row.appendChild(b); box.appendChild(row);
+  // ── small builders. Everything from a listing goes in as text, never as HTML: listings are other people's words.
+  function div(cls, text) { var d = document.createElement("div"); d.className = cls; d.textContent = text; return d; }
+  function btn(label, fn, cls) { var b = document.createElement("button"); b.type = "button"; b.className = "btn" + (cls ? " " + cls : ""); b.textContent = label; b.onclick = fn; return b; }
+  function openUrl(u) { if (!/^https?:/.test(u)) return; if (tg && tg.openLink) tg.openLink(u); else window.open(u); }
+  function copy(text, done) {
+    function old() { var a = document.createElement("textarea"); a.value = text; document.body.appendChild(a); a.select(); var ok = document.execCommand("copy"); a.remove(); return ok; }
+    (navigator.clipboard ? navigator.clipboard.writeText(text) : Promise.reject()).then(function () { toast(done); }, function () { toast(old() ? done : "Couldn't copy"); });
+  }
+  function keep(k, v) { try { if (v === undefined) return localStorage.getItem(k) || ""; localStorage.setItem(k, v); } catch (e) { return ""; } }
+  function chip(label, on, fn) { var b = document.createElement("button"); b.type = "button"; b.className = "chip"; b.textContent = label; b.setAttribute("aria-pressed", on ? "true" : "false"); b.onclick = function () { haptic(); fn(); }; return b; }
+
+  // ── taps. They are sent together, at most one batch every 1.1 s (the bot's storage takes one write a second),
+  // and the last minute is sent again with each batch, because that storage can be a minute behind.
+  var ACTS = [], busy = false, soon = 0, misses = 0;
+  function act(key, action, item) { ACTS.push({ key: key, action: action, item: item, at: Date.now() }); haptic(); clearTimeout(soon); soon = setTimeout(flush, 500); }
+  function flush() {
+    var now = Date.now();
+    ACTS = ACTS.filter(function (a) { return !a.sent || now - a.at < 60000; });
+    if (busy || !ACTS.some(function (a) { return !a.sent; })) return;
+    var batch = ACTS.slice(-60); busy = true;
+    fetch("/app/api/act", { method: "POST", keepalive: true, headers: { "X-Init-Data": INIT, "Content-Type": "application/json" },
+      body: JSON.stringify({ acts: batch.map(function (a) { return { key: a.key, action: a.action, item: a.item }; }) }) })
+      .then(function (r) { if (r.status !== 200) throw r; return r.text(); })
+      .then(function (x) { batch.forEach(function (a) { a.sent = true; }); misses = 0; MINE = JSON.parse(x).mine; if (ON !== "mine") renderMine(); })   // while he is in Mine, its Undo line stays put
+      .catch(function () { if (++misses === 3) toast("Not saved yet. I'll keep trying while this is open."); })
+      .then(function () { busy = false; if (ACTS.some(function (a) { return !a.sent; })) soon = setTimeout(flush, misses ? 3000 : 1100); });
+  }
+  document.addEventListener("visibilitychange", function () { if (document.hidden) { clearTimeout(soon); flush(); } });
+
+  var SAID = { plan: "Planned. It's in Mine and on its way to TaskFlow", applied: "Applied. I'll ask in a week if you heard back", skip: "Skipped", done: "Done",
+    "out:interview": "Interview! Logged", "out:offer": "Offer! Logged", "out:rejected": "Logged as rejected", "out:noreply": "Logged as no reply", reopen: "Back to waiting" };
+  // A tapped row turns into one line with Undo, so a wrong tap is never lost in the list.
+  function did(row, key, action, item) {
+    act(key, action, item);
+    var line = document.createElement("div"); line.className = "gone"; line.appendChild(div("", SAID[action]));
+    line.appendChild(btn("Undo", function () { act(key, "undo"); line.replaceWith(row); row.open = false; }));
+    row.replaceWith(line);
+  }
+  function packBtn(key) {
+    var b = btn("📦 Pack", function () {
+      b.disabled = true; b.textContent = "Starting…";
+      api("POST", "/app/api/pack", { key: key }).then(function (r) {
+        if (r.status === 200) { b.textContent = "✓ Coming"; toast("Building. It arrives in this chat in about 2 minutes"); try { tg.HapticFeedback.notificationOccurred("success"); } catch (e) {} }
+        else { b.disabled = false; b.textContent = "📦 Pack"; toast((r.body && r.body.error) || "Couldn't start it"); }
+      });
+    });
+    return b;
+  }
+  function row(c, meta, fill) {                 // c: {title, score?}; meta: [[text, bold?]]; fill(body, el) runs when first opened
+    var d = document.createElement("details"); d.className = "opp";
+    var s = document.createElement("summary"), info = document.createElement("div"), m = div("m", "");
+    if (c.score === undefined) s.className = "plain";
+    else { var sc = div("score", c.score); sc.setAttribute("aria-label", "Score " + c.score + " of 10"); s.appendChild(sc); }
+    info.appendChild(div("t", c.title));
+    meta.filter(function (x) { return x && x[0]; }).forEach(function (x, i) {
+      if (i) m.appendChild(document.createTextNode(" · "));
+      if (x[1]) { var b = document.createElement("b"); b.textContent = x[0]; m.appendChild(b); } else m.appendChild(document.createTextNode(x[0]));
+    });
+    info.appendChild(m); s.appendChild(info); d.appendChild(s);
+    d.addEventListener("toggle", function () { if (d.open && !d.filled) { d.filled = true; var b = div("body", ""); fill(b, d); d.appendChild(b); } });
+    return d;
+  }
+  function group(box, label, n, rows) {
+    var card = document.createElement("div"); card.className = "card";
+    var h = document.createElement("h2"); h.textContent = label; h.appendChild(Object.assign(document.createElement("span"), { className: "count", textContent: n })); card.appendChild(h);
+    var in_ = document.createElement("div"); rows.forEach(function (r) { in_.appendChild(r); }); card.appendChild(in_); box.appendChild(card);
+    return in_;
+  }
+
+  // ── Today
+  var TODAY = { now: [], week: [], more: [] }, MINE = [], kindOn = keep("kind"), noAbroad = keep("abroad") === "hide";
+  var NAMES = { internship: "Internships", job: "Jobs", hackathon: "Hackathons", contest: "Contests", fellowship: "Fellowships", research: "Research", program: "Programs",
+    scholarship: "Scholarships", grant: "Grants", startup: "Startup", meetup: "Events", ambassador: "Ambassador", learning: "Learning", news: "News" };
+  function todayRow(c) {
+    return row(c, [[c.fresh ? "New" : "", true], [c.company], [c.place], [c.hook], [c.when, /today|tomorrow|in [1-3] days/.test(c.when)]], function (b, d) {
+      if (c.why) b.appendChild(div("", c.why));
+      b.appendChild(div("sub", c.trust + (c.check ? ". " + c.check : "")));
+      var a = div("acts", "");
+      if (c.url) a.appendChild(btn("Open ↗", function () { openUrl(c.url); }, "primary"));
+      if (c.job) a.appendChild(packBtn(c.key));
+      a.appendChild(btn("✅ Applied", function () { did(d, c.key, "applied"); }));
+      a.appendChild(btn("➕ Plan", function () { did(d, c.key, "plan"); }));
+      a.appendChild(btn("⏭ Skip", function () { did(d, c.key, "skip"); }));
+      b.appendChild(a);
+      var l = div("acts", "");
+      if (c.people) { l.appendChild(btn("👥 Find people", function () { openUrl(c.people); })); l.appendChild(btn("Copy a note to them", function () { copy(c.note, "Copied. Put their name in, then send it"); })); }
+      if (c.cal) l.appendChild(btn("📅 Calendar", function () { openUrl(c.cal); }));
+      l.appendChild(btn("Share on Telegram", function () { if (tg && tg.openTelegramLink) tg.openTelegramLink(c.tg); else openUrl(c.tg); }));
+      l.appendChild(btn("WhatsApp", function () { openUrl(c.wa); }));
+      b.appendChild(l);
     });
   }
+  function renderToday() {
+    var all = TODAY.now.concat(TODAY.week, TODAY.more), f = el("filters"), box = el("today"); f.innerHTML = ""; box.innerHTML = "";
+    var kinds = Object.keys(all.reduce(function (o, c) { o[c.kind] = 1; return o; }, {}));
+    if (kinds.indexOf(kindOn) < 0) kindOn = "";
+    if (all.some(function (c) { return c.abroad; })) f.appendChild(chip("India and remote only", noAbroad, function () { noAbroad = !noAbroad; keep("abroad", noAbroad ? "hide" : ""); renderToday(); }));
+    if (kinds.length > 1) kinds.forEach(function (k) { f.appendChild(chip(NAMES[k] || k, kindOn === k, function () { kindOn = kindOn === k ? "" : k; keep("kind", kindOn); renderToday(); })); });
+    function pick(list) { return list.filter(function (c) { return (!kindOn || c.kind === kindOn) && !(noAbroad && c.abroad); }); }
+    var now = pick(TODAY.now), week = pick(TODAY.week), more = pick(TODAY.more);
+    line("today", now.length ? now.length + " to act on now" : "Nothing urgent. " + (week.length ? week.length + " worth applying to" : ""));
+    if (!now.length && !week.length && !more.length) { box.appendChild(div("empty", all.length ? "Nothing matches these filters." : "You've dealt with everything. The next hunt is at 08:00.")); return; }
+    box.className = "stack";
+    if (now.length) group(box, "Act now", now.length, now.map(todayRow));
+    if (week.length) {
+      var in_ = group(box, "Worth applying to", week.length, week.slice(0, 12).map(todayRow));
+      if (week.length > 12) in_.appendChild(btn("Show " + (week.length - 12) + " more", function () { this.remove(); week.slice(12).forEach(function (c) { in_.appendChild(todayRow(c)); }); }));
+    }
+    if (more.length) {
+      var d = document.createElement("details"); d.className = "card fold"; var s = document.createElement("summary"); s.textContent = "Also found (" + more.length + ")"; d.appendChild(s);
+      d.addEventListener("toggle", function () { if (d.open && d.children.length === 1) { var b = document.createElement("div"); more.forEach(function (c) { b.appendChild(todayRow(c)); }); d.appendChild(b); } });
+      box.appendChild(d);
+    }
+  }
+
+  // ── Mine: every application in one stage, with what happens next
+  var MOVES = { reminder: [["✅ Applied", "applied"], ["⏭ Skip", "skip"]], planned: [["✅ Applied", "applied"], ["⏭ Skip", "skip"]],
+    applied: [["🎉 Interview", "out:interview"], ["❌ Rejected", "out:rejected"], ["🔇 No reply", "out:noreply"]],
+    interview: [["🏆 Offer", "out:offer"], ["❌ Rejected", "out:rejected"], ["↩ Back to waiting", "reopen"]], offer: [["↩ Back to waiting", "reopen"]], closed: [["↩ Back to waiting", "reopen"]] };
+  function renderMine() {
+    var box = el("mine"); box.innerHTML = ""; box.className = "stack"; var n = 0, waiting = 0;
+    MINE.forEach(function (s) {
+      if (!s.rows.length) return;
+      n += s.rows.length; if (s.id === "applied") waiting = s.rows.length;
+      var rows = s.rows.map(function (r) {
+        return row({ title: r.title }, [[r.next]], function (b, d) {
+          var a = div("acts", "");
+          if (r.url) a.appendChild(btn("Open ↗", function () { openUrl(r.url); }, "primary"));
+          if (/^[0-9a-f]{12}$/.test(r.key) && (s.id === "planned" || s.id === "interview")) a.appendChild(packBtn(r.key));
+          (r.todo ? [["✅ Done", "done"]] : s.id === "closed" && !/^(Rejected|No reply)$/.test(r.next) ? [["✅ I did apply", "applied"]] : MOVES[s.id]).forEach(function (m) {
+            a.appendChild(btn(m[0], function () { did(d, r.key, m[1]); }));
+          });
+          b.appendChild(a);
+        });
+      });
+      if (s.id !== "closed") { group(box, s.label, s.rows.length, rows); return; }
+      var d = document.createElement("details"); d.className = "card fold"; var h = document.createElement("summary"); h.textContent = "Closed (" + s.rows.length + ")"; d.appendChild(h);
+      rows.forEach(function (r) { d.appendChild(r); }); box.appendChild(d);
+    });
+    line("mine", n ? waiting + " waiting for an answer" : "");
+    if (!n) box.appendChild(div("empty", "Nothing here yet. Tap Plan or Applied on something in Today."));
+  }
+  el("cal-send").onclick = function () {
+    var b = this; b.disabled = true;
+    api("POST", "/app/api/calendar").then(function (r) { b.disabled = false; if (r.status === 200) { b.textContent = "✓ Sent to this chat"; } else toast("Couldn't send it. Try again"); });
+  };
+
+  // ── Search: the list is on GitHub already, so the phone downloads it once and searches it here
+  var INDEX = null, SEARCH_URL = "", sKind = "", sOpen = false, DAY = "", waitQ = 0;
+  function loadIndex() {
+    if (INDEX || !SEARCH_URL) return;
+    INDEX = []; el("search-n").textContent = "Loading…";
+    fetch(SEARCH_URL).then(function (r) { if (!r.ok) throw r; return r.json(); }).then(function (d) {
+      INDEX = d.items.map(function (r) { var o = {}; d.fields.forEach(function (f, i) { o[f] = r[i]; }); o.hay = (o.title + " " + o.company + " " + o.kind + " " + o.source).toLowerCase(); return o; });
+      renderSearch();
+    }).catch(function () { INDEX = null; el("search-n").textContent = "Couldn't load the list. Open this tab again to retry."; });
+  }
+  function dayText(iso) { var p = iso.split("-"); return Number(p[2]) + " " + ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"][p[1] - 1] + (p[0] === DAY.slice(0, 4) ? "" : " " + p[0]); }
+  function renderSearch() {
+    if (!INDEX || !INDEX.length) return;
+    var words = el("q").value.toLowerCase().split(/\s+/).filter(Boolean), box = el("results"), k = el("search-kinds"); box.innerHTML = ""; k.innerHTML = "";
+    var month = new Date(Date.parse(DAY) - 30 * 864e5).toISOString().slice(0, 10);
+    var hit = INDEX.filter(function (o) { return words.every(function (w) { return o.hay.indexOf(w) >= 0; }) && (!sOpen || (o.deadline ? o.deadline >= DAY : o.found >= month)); });
+    k.appendChild(chip("Still open", sOpen, function () { sOpen = !sOpen; renderSearch(); }));
+    var per = {}; hit.forEach(function (o) { per[o.kind] = (per[o.kind] || 0) + 1; });
+    if (sKind && !per[sKind]) per[sKind] = 0;
+    Object.keys(per).sort(function (a, b) { return per[b] - per[a]; }).forEach(function (x) { k.appendChild(chip((NAMES[x] || x) + " " + per[x], sKind === x, function () { sKind = sKind === x ? "" : x; renderSearch(); })); });
+    if (sKind) hit = hit.filter(function (o) { return o.kind === sKind; });
+    el("search-n").textContent = hit.length.toLocaleString("en-IN") + (hit.length === 1 ? " result" : " results") + (hit.length > 40 ? ", newest 40 shown" : "");
+    box.hidden = !hit.length;
+    hit.slice(0, 40).forEach(function (o) {
+      var closed = o.deadline && o.deadline < DAY;
+      box.appendChild(row(o, [[o.title.indexOf(o.company) < 0 ? o.company : ""], [(NAMES[o.kind] || o.kind).replace(/s$/, "")], ["found " + dayText(o.found)], [o.deadline ? (closed ? "closed " : "closes ") + dayText(o.deadline) : ""]], function (b, d) {
+        var a = div("acts", "");
+        if (o.url) a.appendChild(btn("Open ↗", function () { openUrl(o.url); }, "primary"));
+        if (/^(internship|job|fellowship)$/.test(o.kind)) a.appendChild(packBtn(o.key));
+        a.appendChild(btn("✅ Applied", function () { did(d, o.key, "applied", o); }));
+        if (!closed) a.appendChild(btn("➕ Plan", function () { did(d, o.key, "plan", o); }));
+        b.appendChild(a);
+      }));
+    });
+  }
+  el("q").oninput = function () { clearTimeout(waitQ); waitQ = setTimeout(renderSearch, 120); };
 
   // ── Rate: his answers are the key the ranking is marked against (src/rate.js). Each tap saves itself.
   var Q = null, A = {}, at = 0, past = [], lastNo = null, RESULT = null;
   var WHYS = [["role", "Wrong role"], ["place", "Wrong place"], ["pay", "Pay"], ["fake", "Looks fake"]];
-  function div(cls, text) { var d = document.createElement("div"); d.className = cls; d.textContent = text; return d; }
   function open1(from) {                       // the next card without an answer, looking on from here, then from the start
     for (var i = 0; i < Q.length; i++) { var j = (from + i) % Q.length; if (!A[Q[j].key]) return j; }
     return -1;
@@ -426,7 +618,7 @@
       if (tg) tg.MainButton.hideProgress();
       if (r.status === 200) {
         saved = JSON.stringify(T); dirty();
-        el("status").textContent = "Saved just now · the next hunt uses it";
+        el("status").textContent = "Saved just now. The next hunt uses it.";
         toast("Saved ✓"); try { tg.HapticFeedback.notificationOccurred("success"); } catch (e) {}
       } else { toast((r.body && r.body.error) || r.text || "Couldn't save"); }
     });
@@ -444,36 +636,37 @@
     b.onclick = function () { addTo(k); };
     el(k + "-in").onkeydown = function (e) { if (e.key === "Enter") { e.preventDefault(); addTo(k); } };
   });
+  var TABS = ["today", "mine", "search", "target"], LINES = {}, ON = "today";
+  function line(which, text) { LINES[which] = text; if (which === ON) el("line").textContent = text; }
   function tab(which) {
-    el("tab-target").setAttribute("aria-selected", which === "target");
-    el("tab-today").setAttribute("aria-selected", which === "today");
-    el("tab-rate").setAttribute("aria-selected", which === "rate");
-    el("view-target").hidden = which !== "target";
-    el("view-today").hidden = which !== "today";
-    el("view-rate").hidden = which !== "rate";
+    ON = which; el("line").textContent = LINES[which] || "";
+    TABS.forEach(function (x) { el("tab-" + x).setAttribute("aria-selected", which === x ? "true" : "false"); });
+    TABS.concat("rate").forEach(function (x) { el("view-" + x).hidden = which !== x; });
     document.body.classList.toggle("rating", which === "rate");
     if (which === "rate" && !Q) loadRate();
-    haptic();
+    if (which === "search") loadIndex();
+    if (which === "mine") renderMine();
+    window.scrollTo(0, 0);
   }
-  el("tab-target").onclick = function () { tab("target"); };
-  el("tab-today").onclick = function () { tab("today"); };
-  el("tab-rate").onclick = function () { tab("rate"); };
+  TABS.forEach(function (x) { el("tab-" + x).onclick = function () { haptic(); tab(x); }; });
+  el("go-rate").onclick = function () { tab("rate"); };
   if (tg) tg.MainButton.onClick(save);
 
   // load
-  if (!INIT) { el("status").textContent = "Open this from your Telegram bot — it signs you in."; el("view-target").classList.add("dim"); return; }
+  var want = (/[?&]tab=(\w+)/.exec(location.search) || [])[1];
+  function stop(msg) { el("line").textContent = msg; el("today").innerHTML = ""; el("view-target").classList.add("dim"); }
+  if (!INIT) { stop("Open this from your Telegram bot. It signs you in."); return; }
   el("view-target").classList.add("dim");
+  if (want === "rate" || TABS.indexOf(want) >= 0) tab(want);
   api("GET", "/app/api/state").then(function (r) {
-    if (r.status === 401 || r.status === 403) { el("status").textContent = "This app only opens for its owner."; return; }
-    if (r.status !== 200) { el("status").textContent = "Couldn't load (" + r.status + ")"; return; }
-    T = (r.body && r.body.target) || { active: true };
-    L = r.body.learned || null;
-    saved = JSON.stringify(T);
-    var when = r.body.updated_at ? String(r.body.updated_at).slice(0, 10) : "";
-    el("status").textContent = when ? "Last changed " + when + " from your " + (r.body.source || "laptop") : "No target yet — set one and Save";
-    renderAll(); renderJobs(r.body.top);
-  });
-  if (/[?&]tab=rate\b/.test(location.search)) tab("rate");
+    if (r.status === 401 || r.status === 403) return stop("This app only opens for its owner.");
+    if (r.status !== 200) return stop("Couldn't load (" + r.status + "). Close it and open it again.");
+    var b = r.body; T = b.target || { active: true }; L = b.learned || null; saved = JSON.stringify(T);
+    TODAY = b.today; MINE = b.mine; SEARCH_URL = b.search_url; DAY = b.day;
+    var on = b.updated_at ? String(b.updated_at).slice(0, 10) : "";
+    el("status").textContent = on ? "Last changed " + on + " from your " + (b.source || "laptop") : "No target yet. Set one and Save.";
+    renderAll(); renderToday(); renderMine(); if (ON === "search") loadIndex();
+  }, function () { stop("No connection. Close it and open it again."); });
 })();
 </script>
 </body>

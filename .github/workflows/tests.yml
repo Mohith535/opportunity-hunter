@@ -34,3 +34,8 @@ jobs:
             echo "::endgroup::"
           done
           exit $fail
+      - name: Run the bot's tests
+        run: |
+          fail=0
+          for f in cloudflare-bot/test/*.test.mjs; do node "$f" || { echo "::error file=$f::$f failed"; fail=1; }; done
+          exit $fail

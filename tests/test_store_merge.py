@@ -21,6 +21,7 @@ def check(name, cond, detail=""):
 # Never touch the real data/: every path points into a temp folder.
 tmp = Path(tempfile.mkdtemp())
 config.HISTORY_FILE, config.SEEN_FILE, config.FEED_FILE = tmp / "history.json", tmp / "seen.json", tmp / "feed.json"
+config.SEARCH_FILE = tmp / "search.json"
 store.ETAG_FILE = tmp / ".cloud_etag"
 
 def item(k, score=5):
@@ -94,6 +95,41 @@ check("5f. a deadline before today (IST) leaves the feed; one closing today and 
 check("5g. an item the model read ranks above one it never read, whatever the rule score said",
       got.index("read") < got.index("unread") and got.index("read") < got.index("legacy"), got)
 check("5h. among unread items the rule score still orders them", got.index("unread") < got.index("legacy"), got)
+
+# 1 Jan 2027: the app's Today screen was built to show the hook line, but the feed never carried it. The feed
+# now says what a card needs: kind, place, whether that is abroad, the hook, and whether the posting was read.
+def job(k, title, **facts):
+    return dict(item(k, 7), title=title, tags=["internship"], source="unstop", facts=facts)
+config.HISTORY_FILE.write_text(json.dumps({"runs": [
+    {"date": (today - timedelta(days=3)).isoformat(), "items": [
+        dict(item("gsoc"), title="Google Summer of Code 2026", tags=[], source="programs", deadline="2026-04-08"),
+        dict(item("paper"), title="Scaling laws", source="arxiv"), dict(item("hn"), title="Show HN: x", source="hackernews"),
+        job("again", "AI Intern")]},
+    {"date": today.isoformat(), "items": [
+        dict(job("mum", "ML Intern", cities=["Mumbai", "Pune", "Delhi"], checked=today.isoformat()), pitch="💰 ₹30,000/month"),
+        job("rem", "Backend Intern", remote=True), job("us", "SWE Intern", location="Austin; New York City"),
+        job("both", "Data Intern", location="Bengaluru, India; Seattle, WA"), job("again", "AI Intern"), item("bare")]}]}),
+    encoding="utf-8")
+store.write_feed(hunted=True)
+by = {d["key"]: d for d in json.loads(config.FEED_FILE.read_text(encoding="utf-8"))["items"]}
+check("5i. each card says its kind, where it is, and carries the hook line",
+      by["mum"]["kind"] == "internship" and by["mum"]["place"] == "Mumbai, Pune +1" and by["mum"]["pitch"] == "💰 ₹30,000/month", by["mum"])
+check("5j. abroad only when no place on the list is in India",
+      [by[k]["abroad"] for k in ("mum", "rem", "us", "both", "bare")] == [False, False, True, False, False]
+      and by["rem"]["place"] == "Remote" and by["bare"]["place"] == "", {k: by[k]["abroad"] for k in by})
+check("5k. ...whether the full posting was read, and the day it was found",
+      by["mum"]["checked"] == today.isoformat() and by["rem"]["checked"] == "" and by["mum"]["found"] == today.isoformat(), by["mum"])
+ix = json.loads(config.SEARCH_FILE.read_text(encoding="utf-8"))
+rows = {r[0]: dict(zip(ix["fields"], r)) for r in ix["items"]}
+check("5l. the search list holds every opportunity ever seen, once, newest first, closed ones too",
+      "gsoc" in rows and len(ix["items"]) == len(rows) and rows["again"]["found"] == today.isoformat()
+      and [r[ix["fields"].index("found")] for r in ix["items"]] == sorted((r[ix["fields"].index("found")] for r in ix["items"]), reverse=True), rows)
+check("5m. ...but no papers or news", "paper" not in rows and "hn" not in rows, list(rows))
+size = config.SEARCH_FILE.stat().st_mtime_ns
+config.SEARCH_FILE.write_text("{}", encoding="utf-8")
+store.write_feed()
+check("5n. only the full hunt rewrites it: the hourly watcher must not add a commit-sized file 17 times a day",
+      config.SEARCH_FILE.read_text(encoding="utf-8") == "{}")
 for f, text in _kept.items():
     f.write_text(text, encoding="utf-8")
 

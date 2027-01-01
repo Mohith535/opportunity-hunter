@@ -6,7 +6,7 @@
  *   - reads opportunities from the public repo's feed.json (key-bearing)
  *   - Plan tap  -> writes the taskflow-sync repo's inbox.json (you `taskflow sync pull`)
  *   - Applied/Skip/Remind -> tracker state in Workers KV; taste re-learned
- *   - Draft / Coach / Ask -> the same Groq->Cerebras->OpenRouter LLM chain
+ *   - Draft / Coach / Ask -> Groq, then OpenRouter (src/llm.js)
  *
  * The daily DIGEST is still sent by GitHub Actions (Python), but this Worker's cron
  * STARTS it, and the hourly fresh watcher (src/schedule.js): GitHub's own schedule ran
@@ -17,7 +17,7 @@
  *   KV:      BOT_KV
  *   vars:    TASKFLOW_SYNC_REPO, OPHUNTER_FEED_URL, REMIND_DAYS
  *   secrets: TELEGRAM_BOT_TOKEN, WEBHOOK_SECRET, TASKFLOW_SYNC_TOKEN,
- *            GROQ_API_KEY, CEREBRAS_API_KEY, OPENROUTER_API_KEY,
+ *            GROQ_API_KEY, OPENROUTER_API_KEY,
  *            OWNER_CHAT_ID    only this chat is answered — the bot is public on Telegram, and it
  *                             answers with his profile, tracker and (now) edits his target
  *            BOT_API_TOKEN    bearer token for GET/PUT /target (the laptop and the daily run), and for
@@ -28,7 +28,9 @@
  */
 
 import { applyCommand, formatTarget, validTarget, HELP as TARGET_HELP } from "./target.js";
-import { appUser } from "./webapp.js";
+import { appUser, calendarToken } from "./webapp.js";
+import { llmComplete } from "./llm.js";
+import { applyActs, ics, istDate, pipeline, stuckText, todayScreen, withStatus } from "./cards.js";
 import { relay } from "./relay.js";
 import { badSet, forApp, getRate, putRate } from "./rate.js";
 import { WorkerEntrypoint } from "cloudflare:workers";
@@ -62,7 +64,8 @@ export default class extends WorkerEntrypoint {
     if (["/tracker", "/learned", "/rate"].includes(url.pathname)) return learnApi(request, env, url.pathname);
     if (url.pathname === "/app")
       return new Response(APP_HTML, { headers: { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "no-store" } });
-    if (url.pathname.startsWith("/app/api/")) return appApi(request, env, url.pathname.slice(9));
+    if (url.pathname.startsWith("/app/api/")) return appApi(request, env, url.pathname.slice(9), ctx);
+    if (url.pathname.startsWith("/cal/")) return calendarApi(request, env, url.pathname.slice(5));
     if (request.method !== "POST") {
       return new Response("Opportunity Hunter bot is running. ✅");
     }
@@ -348,7 +351,7 @@ async function handleReport(env, chatId) {
   const outs = Object.values(t).map((e) => e.outcome).filter(Boolean);
   if (outs.length) {
     const n = (k) => outs.filter((o) => o === k).length;
-    lines.push(`📮 Heard back: 🎉 ${n("interview")} interview · ❌ ${n("rejected")} rejected · 🔇 ${n("no_reply")} no reply`);
+    lines.push(`📮 Heard back: 🏆 ${n("offer")} offer · 🎉 ${n("interview")} interview · ❌ ${n("rejected")} rejected · 🔇 ${n("no_reply")} no reply`);
   }
   lines.push("─────────────────");
   if (regret.length) {
@@ -548,16 +551,63 @@ function appButton() {
   return ORIGIN ? [[{ text: "📱 Open OPH", web_app: { url: ORIGIN + "/app" } }]] : undefined;
 }
 
-async function appApi(request, env, route) {
+// His deadlines for Google Calendar, which can't send a header: the long secret in the address is the key.
+async function calendarApi(request, env, name) {
+  const want = await calendarToken(env.BOT_API_TOKEN);
+  if (!want || request.method !== "GET" || !(await sameSecret(name, `${want}.ics`))) return new Response("not found", { status: 404 });
+  return new Response(ics(await kvGet(env, "tracker", {}), istDate()),
+    { headers: { "Content-Type": "text/calendar; charset=utf-8", "Cache-Control": "no-store", "X-Robots-Tag": "noindex" } });
+}
+
+// What the app draws: the target, today's cards, his applications.
+async function appState(env) {
+  const [entry, feed, tracker, learned, origin] = await Promise.all([kvGet(env, "target", null), getFeed(env),
+    kvGet(env, "tracker", {}), kvGet(env, "learned", null), env.BOT_KV.get("origin")]);
+  if (ORIGIN && origin !== ORIGIN) await env.BOT_KV.put("origin", ORIGIN);      // the cron has no request to learn it from
+  const t = entry || {}, today = istDate();
+  return { target: t.target || null, updated_at: t.updated_at || "", source: t.source || "", learned, day: today,
+    today: todayScreen(feed, tracker, today), mine: pipeline(tracker, today),
+    search_url: env.OPHUNTER_FEED_URL.replace("feed.json", "search.json") };
+}
+
+// The app's taps. One read and one write for the whole batch: KV takes one write a second per key.
+async function appActs(env, body, ctx) {
+  const acts = body && Array.isArray(body.acts) ? body.acts.slice(0, 60) : [];
+  if (!acts.length) return { error: "No taps to save." };
+  const [tracker, feed] = await Promise.all([kvGet(env, "tracker", {}), getFeed(env)]);
+  const today = istDate(), by = new Map(feed.map((it) => [it.key, it]));
+  const r = applyActs(tracker, acts, today, (k) => by.get(k) || null);
+  if (r.changed) await kvPut(env, "tracker", tracker);
+  ctx.waitUntil((async () => {
+    await relearnTaste(env, tracker);
+    for (const { key, item } of r.plan)            // one after another: each is a commit to the same file
+      try { await addToInbox(env, { ...item, key }, item.score || 0); } catch (e) { console.log("taskflow inbox:", e && e.message); }
+  })());
+  return { ok: true, refused: r.refused, mine: pipeline(tracker, today) };
+}
+
+async function appApi(request, env, route, ctx) {
   const json = (o, status = 200) => Response.json(o, { status, headers: { "Cache-Control": "no-store" } });
   if (!(await appUser(request, env))) return json({ error: "This app only opens for its owner, from Telegram." }, 403);
   if (route === "state" && request.method === "GET") {
-    const entry = (await kvGet(env, "target", null)) || {};
-    const top = (await getFeed(env)).slice(0, 15).map((it) => ({
-      key: it.key, title: it.title, score: it.score, source: it.source, deadline: it.deadline || "", url: it.url,
-      pitch: it.pitch || "" }));
-    const learned = await kvGet(env, "learned", null);
-    return json({ target: entry.target || null, updated_at: entry.updated_at || "", source: entry.source || "", top, learned });
+    return json(await appState(env));
+  }
+  if (route === "act" && request.method === "POST") {
+    try {
+      const r = await appActs(env, await request.json().catch(() => null), ctx);
+      return json(r, r.error ? 400 : 200);
+    } catch (e) {                                  // KV refused the write: the app sends the same taps again
+      console.log("act:", e && e.message);
+      return json({ error: "Couldn't save just now." }, 503);
+    }
+  }
+  if (route === "calendar" && request.method === "POST") {
+    const path = `/cal/${await calendarToken(env.BOT_API_TOKEN)}.ics`;
+    const r = await sendMessage(env, env.OWNER_CHAT_ID,
+      "📅 <b>Your OPH deadlines in Google Calendar</b>\nDo this once, on your laptop (the phone app can't add a calendar by link):\n" +
+      "1. Open calendar.google.com\n2. Left side: <b>Other calendars</b> → <b>+</b> → <b>From URL</b>\n3. Paste this and press <b>Add calendar</b>:\n" +
+      `<code>${esc(ORIGIN + path)}</code>\n\nGoogle re-reads it by itself, a few times a day. Keep the link private: anyone who has it can see your deadlines.`);
+    return r.ok ? json({ ok: true }) : json({ error: "Telegram refused the message." }, 502);
   }
   if (route === "target" && request.method === "PUT") {
     const body = await request.json().catch(() => null);
@@ -637,7 +687,16 @@ async function runDaily(env) {
     if (r.ok) { t[key] = markFollowed(e, day, today); sent++; }
   }
   if (sent || filled) await kvPut(env, "tracker", t);
-  return { reminders: plan.reminders.length, followups: plan.followups.length, sent, titles_repaired: filled };
+  // Sunday: what has been waiting too long, once, and only when something has.
+  let stuck = false;
+  if (new Date(today + "T00:00:00Z").getUTCDay() === 0 && (await env.BOT_KV.get("stuck_sent")) !== today) {
+    const text = stuckText(t, today), origin = await env.BOT_KV.get("origin");
+    if (text) {
+      stuck = (await sendMessage(env, chat, text, origin ? [[{ text: "📋 Open my pipeline", web_app: { url: origin + "/app?tab=mine" } }]] : undefined)).ok;
+      if (stuck) await env.BOT_KV.put("stuck_sent", today);
+    }
+  }
+  return { reminders: plan.reminders.length, followups: plan.followups.length, sent, titles_repaired: filled, stuck };
 }
 
 // The same job on demand (bearer token): to verify it live, or run it from the laptop.
@@ -721,20 +780,7 @@ async function kvPut(env, k, v) { await env.BOT_KV.put(k, JSON.stringify(v)); }
 
 async function setStatus(env, key, status, item) {
   const t = await kvGet(env, "tracker", {});
-  const e = t[key] || {};
-  e.status = status;
-  e.updated_at = new Date().toISOString().slice(0, 10);
-  if (status === "applied" && !e.applied_at) e.applied_at = e.updated_at;
-  if (item) {
-    e.title = item.title; e.url = item.url; e.score = item.score;
-    e.deadline = item.deadline; e.tags = item.tags || [];
-    if (item.company) e.company = item.company;
-  }
-  if (status === "remind") {
-    const days = Number(env.REMIND_DAYS || 3);
-    e.remind_at = new Date(Date.now() + days * 864e5).toISOString().slice(0, 10);
-  } else { delete e.remind_at; }
-  t[key] = e;
+  t[key] = withStatus(t[key], status, item, new Date().toISOString().slice(0, 10), Number(env.REMIND_DAYS || 3));
   await kvPut(env, "tracker", t);
   await relearnTaste(env, t);
 }
@@ -859,31 +905,6 @@ function toInboxItem(item, score) {
   };
   if (item.deadline) { out.deadline = item.deadline; out.deadline_type = "hard"; }
   return out;
-}
-
-// ─── LLM provider chain (Groq -> Cerebras -> OpenRouter) ─────────────
-function providers(env) {
-  const list = [];
-  if (env.GROQ_API_KEY) list.push({ base: "https://api.groq.com/openai/v1", key: env.GROQ_API_KEY, model: "llama-3.3-70b-versatile" });
-  if (env.CEREBRAS_API_KEY) list.push({ base: "https://api.cerebras.ai/v1", key: env.CEREBRAS_API_KEY, model: "gpt-oss-120b" });
-  if (env.OPENROUTER_API_KEY) list.push({ base: "https://openrouter.ai/api/v1", key: env.OPENROUTER_API_KEY, model: "google/gemma-4-31b-it:free" });
-  return list;
-}
-async function llmComplete(env, prompt, maxTokens = 500) {
-  for (const p of providers(env)) {
-    try {
-      const r = await fetch(`${p.base}/chat/completions`, {
-        method: "POST",
-        headers: { "Authorization": `Bearer ${p.key}`, "Content-Type": "application/json" },
-        body: JSON.stringify({ model: p.model, messages: [{ role: "user", content: prompt }], temperature: 0.5, max_tokens: maxTokens }),
-      });
-      if (!r.ok) continue;
-      const data = await r.json();
-      const text = data && data.choices && data.choices[0] && data.choices[0].message && data.choices[0].message.content;
-      if (text) return text.trim();
-    } catch (e) { /* try next */ }
-  }
-  return "";
 }
 
 // ─── profile + prompts (mirror user_profile.py / draft.py / ask.py / coach.py) ──

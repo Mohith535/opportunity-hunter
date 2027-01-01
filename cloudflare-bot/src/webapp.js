@@ -4,9 +4,11 @@
  * the bot token, and verifyInitData() checks that signature and that the user is the owner.
  *
  *   GET  /app              the app (HTML)
- *   GET  /app/api/state    { target, updated_at, source, top[] }
+ *   GET  /app/api/state    { target, learned, today: {now, week, more}, mine: [stages], search_url }  (src/cards.js)
+ *   POST /app/api/act      { acts: [{ key, action, item? }] } -> { mine }   Plan, Applied, Skip, Interview, Offer, undo...
  *   PUT  /app/api/target   save the whole target (source "app")
  *   POST /app/api/pack     { key } -> start the cloud build for one pack
+ *   POST /app/api/calendar send him the private link to his deadlines calendar
  *
  * Every /app/api call carries the launch data in X-Init-Data.
  */
@@ -41,6 +43,11 @@ export async function verifyInitData(initData, botToken, nowSec = Math.floor(Dat
   const when = Number(p.get("auth_date") || 0);
   if (!when || nowSec - when > maxAgeSec) return null;
   try { return JSON.parse(p.get("user") || "null"); } catch (e) { return null; }
+}
+
+/** The secret in his calendar's address. Made from BOT_API_TOKEN, so a new token also makes a new address. */
+export async function calendarToken(token) {
+  return token ? hex(await hmac(enc.encode(token), "oph-calendar")).slice(0, 40) : "";
 }
 
 /** Only the owner. With no OWNER_CHAT_ID set, nobody — the app edits his hunt. */

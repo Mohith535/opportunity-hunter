@@ -11,7 +11,7 @@
 export const FOLLOW_DAYS = [7, 14];   // ask "heard back?" a week after applying, then once more
 export const MAX_AGE = 30;            // an application older than this is not chased — it is history
 export const MAX_PER_DAY = 3;         // the first run met nine old applications; three a day, oldest first
-export const OUTCOMES = { interview: "interview", rejected: "rejected", noreply: "no_reply" };
+export const OUTCOMES = { interview: "interview", rejected: "rejected", noreply: "no_reply", offer: "offer" };
 
 const DAY = 864e5;
 
@@ -148,6 +148,7 @@ export function reminderEntry(b, todayISO) {
 
 /** What the bot says after an outcome tap. A "no reply" a week in gets a follow-up he can send. */
 export function outcomeReply(e, kind, todayISO) {
+  if (kind === "offer") return "🏆 Logged. You got the offer. Well done.";
   if (kind === "interview")
     return "🎉 Logged. Open the pack's job.md — its asks table is your interview prep: every row is a question they can ask.";
   if (kind === "rejected")

@@ -50,7 +50,7 @@ def dedup_key_from_dict(d: dict) -> str:
 
 
 _FACT_KEYS = ("pay_min", "pay_max", "remote", "cities", "company", "location", "platform",
-              "category", "region")
+              "category", "region", "checked")
 
 
 @dataclass

@@ -11,6 +11,7 @@ import os
 import re
 import subprocess
 from datetime import date, datetime, timedelta, timezone
+from types import SimpleNamespace
 
 import config
 
@@ -87,6 +88,42 @@ def append_history(items: list) -> None:
     _save(config.HISTORY_FILE, {"runs": runs})
 
 
+def _card(d: dict) -> dict:
+    """What a card in the app shows beyond the title: kind, place, abroad or not, the hook, and whether the
+    full posting was read ("2027-01-01", "failed", or "" for never tried)."""
+    from filters.focus import kind_of
+    from resume.eligibility import is_abroad
+    f = d.get("facts") or {}
+    cities = [str(c).strip().title() for c in f.get("cities") or []]
+    place = (str(f.get("location") or "")[:60] or ("Remote" if f.get("remote") else "")
+             or ", ".join(cities[:2]) + (f" +{len(cities) - 2}" if len(cities) > 2 else ""))
+    return {"kind": kind_of(SimpleNamespace(**{k: d.get(k) for k in ("title", "description", "source", "tags")})),
+            "place": place, "abroad": is_abroad(f.get("location") or ""), "pitch": d.get("pitch") or "",
+            "checked": f.get("checked") or ""}
+
+
+NOT_SEARCHED = {"arxiv", "reddit", "hackernews", "github"}    # papers, posts and repos: nothing to apply to
+
+
+def write_search(runs: list) -> None:
+    """Every opportunity ever seen, once, newest first, for the app's Search tab (1 Jan 2027). The phone
+    downloads it from GitHub and searches it there, so the bot never loads the 13 MB history."""
+    from models import dedup_key_from_dict
+    rows = {}
+    for run in runs:
+        for d in run.get("items", []):
+            if d.get("source") not in NOT_SEARCHED:
+                rows[d.get("key") or dedup_key_from_dict(d)] = (run.get("date", ""), d)
+    out = [[k, (d.get("title") or "")[:140], _card(d)["kind"], d.get("source", ""), found, d.get("deadline") or "",
+            d.get("url", ""), (d.get("facts") or {}).get("company", "")]
+           for k, (found, d) in sorted(rows.items(), key=lambda kv: kv[1][0], reverse=True)]
+    # ponytail: one file, 0.4 MB zipped on 1 Jan 2027; split it by year when it passes 1 MB. One row a line,
+    # so a day's commit adds only that day's rows.
+    lines = ",\n".join(json.dumps(r, ensure_ascii=False, separators=(",", ":")) for r in out)
+    config.SEARCH_FILE.write_text('{"fields":["key","title","kind","source","found","deadline","url","company"],"items":[\n'
+                                  + lines + "\n]}\n", encoding="utf-8")
+
+
 def write_feed(limit: int = 100, hunted: bool = False) -> None:
     """Write a compact, key-bearing feed of the top opportunities for the cloud bot
     (Cloudflare Worker) to consume — so it never has to parse the whole history or
@@ -104,7 +141,7 @@ def write_feed(limit: int = 100, hunted: bool = False) -> None:
     for run in (r for r in runs if r.get("date", "") in days):    # recent runs cover what's in live digests
         for d in run.get("items", []):
             key = d.get("key") or dedup_key_from_dict(d)
-            by_key[key] = d                # latest wins
+            by_key[key] = {**d, "found": run.get("date", "")}      # latest wins
 
     def _read(d: dict) -> bool:
         ai = d.get("ai_score", -1)
@@ -132,11 +169,15 @@ def write_feed(limit: int = 100, hunted: bool = False) -> None:
             "tags": d.get("tags", []),
             "ai_summary": d.get("ai_summary", ""),
             "action_plan": d.get("action_plan", []),
+            "found": d["found"],
+            **_card(d),
         })
     # Full UTC times (4 Nov). updated_at = this write, by any run; hunted_at = the last full hunt (5 Nov):
     # the hourly fresh watcher rewrites the feed too, and EDI's "hunted N hours ago" read 17:20 IST for a
     # hunt that ran at 08:02. EDI reads hunted_at first (its a6d0b72).
     now = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    if hunted:
+        write_search(runs)
     hunted_at = now if hunted else _load(config.FEED_FILE).get("hunted_at")
     _save(config.FEED_FILE, {"updated_at": now, **({"hunted_at": hunted_at} if hunted_at else {}), "items": feed})
 
