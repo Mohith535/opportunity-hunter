@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-01T07:50:39Z",
-  "hunted_at": "2027-01-01T02:31:57Z",
+  "updated_at": "2027-01-01T08:10:41Z",
+  "hunted_at": "2027-01-01T08:10:41Z",
   "items": [
     {
       "key": "4e095bce704c",
@@ -908,6 +908,271 @@
       "abroad": false,
       "pitch": "🏢 Microsoft",
       "checked": ""
+    },
+    {
+      "key": "43e9e19ce3d2",
+      "title": "Cloud Platform Engineer Intern (India) — SambaNova",
+      "company": "SambaNova",
+      "url": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6271382004",
+      "source": "ats",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship"
+      ],
+      "ai_summary": "Relevant AI infra work at a hot AI startup, strong resume boost.",
+      "action_plan": [
+        "Research SambaNova intern page (1h)",
+        "Prepare resume & cover letter (2h)",
+        "Submit application (30m)",
+        "Follow up with mentor email (1d)"
+      ],
+      "found": "2027-01-01",
+      "kind": "internship",
+      "place": "Bengaluru, Karnataka, India",
+      "abroad": false,
+      "pitch": "📍 Bengaluru, Karnataka, India",
+      "checked": "2027-01-01"
+    },
+    {
+      "key": "b02821bb3d1e",
+      "title": "MockAgent AI Hackathon 2027 – Build, Test & Innovate AI Agents",
+      "company": "Mockagent",
+      "url": "https://unstop.com/hackathons/mockagent-ai-hackathon-2027-build-test-innovate-ai-agents-mockagent-ai-innovation-challenge-2027-mockagent-1908207",
+      "source": "unstop",
+      "score": 8,
+      "deadline": "2027-01-14",
+      "tags": [
+        "hackathon",
+        "focus:off-topic"
+      ],
+      "ai_summary": "Hackathon aligns with AI agents interest, but low prestige.",
+      "action_plan": [
+        "Read hackathon brief (30m)",
+        "Sketch idea outline (1h)",
+        "Build prototype (2d)",
+        "Submit before deadline (1h)"
+      ],
+      "found": "2027-01-01",
+      "kind": "hackathon",
+      "place": "Remote",
+      "abroad": false,
+      "pitch": "",
+      "checked": ""
+    },
+    {
+      "key": "7d2cd220abd7",
+      "title": "Google Summer of Code (GSoC) 2027",
+      "company": "",
+      "url": "https://summerofcode.withgoogle.com/",
+      "source": "programs",
+      "score": 8,
+      "deadline": "2027-03-30",
+      "tags": [
+        "program",
+        "internship",
+        "open source",
+        "google",
+        "remote",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "GSoC is elite, remote, builds portfolio, high leverage for AI/ML builders",
+      "action_plan": [
+        "Start contributing to open source now",
+        "Read org proposals when published Feb 2027",
+        "Prepare application materials early"
+      ],
+      "found": "2027-01-01",
+      "kind": "internship",
+      "place": "",
+      "abroad": false,
+      "pitch": "🏢 Google\n🏠 remote",
+      "checked": ""
+    },
+    {
+      "key": "f5861d16309b",
+      "title": "RISC-V Mentorship, Spring 2027 (Linux Foundation LFX)",
+      "company": "",
+      "url": "https://riscv.org/community/mentorship/",
+      "source": "programs",
+      "score": 8,
+      "deadline": "2027-02-07",
+      "tags": [
+        "program",
+        "internship",
+        "open source",
+        "remote",
+        "stipend",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "RISC-V mentorship offers open-source building, international signal, but less AI-focused",
+      "action_plan": [
+        "Apply before Feb 7 deadline",
+        "Showcase relevant ML/agent experience in application"
+      ],
+      "found": "2027-01-01",
+      "kind": "internship",
+      "place": "",
+      "abroad": false,
+      "pitch": "🏠 remote",
+      "checked": ""
+    },
+    {
+      "key": "b3f31a75ac92",
+      "title": "Cloud Platform Engineer Intern (San Jose) — SambaNova",
+      "company": "SambaNova",
+      "url": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6271352004",
+      "source": "ats",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "SambaNova Cloud internship builds production ML engineering skills, high leverage",
+      "action_plan": [
+        "Polish Terraform/K8s portfolio projects",
+        "Apply before deadline (if any)"
+      ],
+      "found": "2027-01-01",
+      "kind": "internship",
+      "place": "San Jose, California, United States",
+      "abroad": true,
+      "pitch": "📍 San Jose, California, United States",
+      "checked": "2027-01-01"
+    },
+    {
+      "key": "408560000dc0",
+      "title": "Machine Learning Engineer Intern — SambaNova",
+      "company": "SambaNova",
+      "url": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6271395004",
+      "source": "ats",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "SambaNova ML internship directly builds LLM/agent skills, high leverage for his goals",
+      "action_plan": [
+        "Develop speculative decoding or agentic workflow prototypes",
+        "Apply before deadline (if any)"
+      ],
+      "found": "2027-01-01",
+      "kind": "internship",
+      "place": "Austin, Texas, United States; San Jose, California, United S",
+      "abroad": true,
+      "pitch": "📍 Austin, Texas, United States; San Jose, California, United States",
+      "checked": "2027-01-01"
+    },
+    {
+      "key": "0110dd4aaf4b",
+      "title": "Stagiaire en machine learning / Machine Learning Intern — Tower Research Capital",
+      "company": "Tower Research Capital",
+      "url": "https://www.tower-research.com/open-positions/?gh_jid=7077280",
+      "source": "ats",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "LLM/NLP and MLOps work directly fuels his AI agent and generative AI ambitions.",
+      "action_plan": [
+        "Apply now",
+        "Show TensorFlow/PyTorch and CI/CD experience",
+        "Reach out to HRC for referral"
+      ],
+      "found": "2027-01-01",
+      "kind": "internship",
+      "place": "Montreal",
+      "abroad": false,
+      "pitch": "📍 Montreal",
+      "checked": "2027-01-01"
+    },
+    {
+      "key": "3fc47d4b884d",
+      "title": "Campus C++ Software Engineer (Intern) — Jump Trading",
+      "company": "Jump Trading",
+      "url": "https://www.jumptrading.com/hr/job?gh_jid=8027860",
+      "source": "ats",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "C++ systems work at Jump builds elite engineering credibility and portfolio depth.",
+      "action_plan": [
+        "Apply before deadline",
+        "Prepare C++ performance projects",
+        "Leverage campus connections"
+      ],
+      "found": "2027-01-01",
+      "kind": "internship",
+      "place": "Hong Kong; Shanghai",
+      "abroad": true,
+      "pitch": "📍 Hong Kong; Shanghai",
+      "checked": "2027-01-01"
+    },
+    {
+      "key": "d59b9fda52aa",
+      "title": "Algorithm Development (Quant Research & Trading) Internship – Summer 2027 — Hudson River Trading",
+      "company": "Hudson River Trading",
+      "url": "https://www.hudsonrivertrading.com/careers/job/?gh_jid=7964062",
+      "source": "ats",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "Rotational quant/ML internship at HRT offers elite exposure and skill growth.",
+      "action_plan": [
+        "Apply early",
+        "Showcase quant and ML projects",
+        "Get professor recommendation"
+      ],
+      "found": "2027-01-01",
+      "kind": "internship",
+      "place": "London, United Kingdom; Singapore",
+      "abroad": true,
+      "pitch": "📍 London, United Kingdom; Singapore",
+      "checked": "2027-01-01"
+    },
+    {
+      "key": "7c492c0afc9a",
+      "title": "2027 Shanghai Machine Learning Engineer Summer Internship — Optiver",
+      "company": "Optiver",
+      "url": "https://www.optiver.com/join-us/jobs/8633966002/?gh_jid=8633966002",
+      "source": "ats",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "ML engineering at Optiver in Shanghai offers international, production ML experience.",
+      "action_plan": [
+        "Apply now",
+        "Highlight ML and systems experience",
+        "Showcase Japanese language or cultural fit if applicable"
+      ],
+      "found": "2027-01-01",
+      "kind": "internship",
+      "place": "Shanghai, China",
+      "abroad": true,
+      "pitch": "📍 Shanghai, China",
+      "checked": "2027-01-01"
     },
     {
       "key": "bce81269a959",
@@ -2128,464 +2393,212 @@
       "checked": ""
     },
     {
-      "key": "76b0655e09f8",
-      "title": "App Developer Internship",
-      "company": "MomSafe AI",
-      "url": "https://unstop.com/internships/app-developer-intern-momsafe-ai-1876758",
+      "key": "7ca8cb090a29",
+      "title": "Turbo Horizon 1.0",
+      "company": "KPR Institute of Engineering and Technology Coimbatore",
+      "url": "https://unstop.com/hackathons/turbo-horizon-10-kpr-institute-of-engineering-and-technology-coimbatore-1862324",
       "source": "unstop",
-      "score": 6,
-      "deadline": "2027-01-05",
-      "tags": [
-        "internship",
-        "focus:internship"
-      ],
-      "ai_summary": "Healthcare AI startup gives modest AI exposure, but low prestige.",
-      "action_plan": [
-        "Week1: Apply, update resume with AI project",
-        "Week2: Prepare brief intro video",
-        "Week3: Follow up if no reply"
-      ],
-      "found": "2026-12-21",
-      "kind": "internship",
-      "place": "Remote",
-      "abroad": false,
-      "pitch": "🏠 remote",
-      "checked": ""
-    },
-    {
-      "key": "c57ad3831193",
-      "title": "Python Development Internship",
-      "company": "IntelleQAcademy",
-      "url": "https://unstop.com/internships/python-development-intern-intelleqacademy-1876781",
-      "source": "unstop",
-      "score": 6,
-      "deadline": "2027-01-18",
-      "tags": [
-        "internship",
-        "focus:internship"
-      ],
-      "ai_summary": "Python dev role builds core skills useful for AI engineering.",
-      "action_plan": [
-        "Day1: Tailor CV highlighting Python projects",
-        "Day2: Submit application",
-        "Day3: Prepare coding test samples"
-      ],
-      "found": "2026-12-21",
-      "kind": "internship",
-      "place": "Remote",
-      "abroad": false,
-      "pitch": "💰 ₹30,000/month\n🏠 remote",
-      "checked": ""
-    },
-    {
-      "key": "5bc6a55afd42",
-      "title": "Java Development Internship",
-      "company": "IntelleQAcademy",
-      "url": "https://unstop.com/internships/java-development-intern-intelleqacademy-1876773",
-      "source": "unstop",
-      "score": 6,
-      "deadline": "2027-01-18",
-      "tags": [
-        "internship",
-        "focus:internship"
-      ],
-      "ai_summary": "Java experience less aligned with his AI focus, low prestige.",
-      "action_plan": [
-        "Day1: Update resume with Java basics",
-        "Day2: Apply",
-        "Day3: Set reminder for follow‑up"
-      ],
-      "found": "2026-12-21",
-      "kind": "internship",
-      "place": "Remote",
-      "abroad": false,
-      "pitch": "💰 ₹30,000/month\n🏠 remote",
-      "checked": ""
-    },
-    {
-      "key": "e0e9a22aa1d2",
-      "title": "Campus Ambassador Internship",
-      "company": "RedDora Labs Private Limited",
-      "url": "https://unstop.com/internships/campus-ambassador-internship-reddora-labs-private-limited-1874240",
-      "source": "unstop",
-      "score": 6,
+      "score": 7,
       "deadline": "2027-01-02",
       "tags": [
-        "internship",
-        "focus:internship"
+        "hackathon",
+        "focus:off-topic"
       ],
-      "ai_summary": "Remote campus role, low AI relevance, modest resume boost",
+      "ai_summary": "Generative AI hackathon, decent skill gain, limited prestige.",
       "action_plan": [
-        "Week1: register on unstop, draft intro email",
-        "Week2: outline campus event ideas",
-        "Week3: launch first session"
+        "Form a 2‑person team (1h)",
+        "Brainstorm project idea (2h)",
+        "Develop MVP during 24h hack (24h)",
+        "Submit entry (30m)"
       ],
-      "found": "2026-12-22",
-      "kind": "internship",
+      "found": "2027-01-01",
+      "kind": "hackathon",
+      "place": "",
+      "abroad": false,
+      "pitch": "💸 entry fee ₹300\n⏳ closes in 1 day",
+      "checked": ""
+    },
+    {
+      "key": "79b778d870e7",
+      "title": "Grand Hackathon – Technovation 2027",
+      "company": "Career Point (CP) University, Kota",
+      "url": "https://unstop.com/hackathons/grand-hackathon-technovation-2027-technovation-2027-career-point-cp-university-kota-1902873",
+      "source": "unstop",
+      "score": 7,
+      "deadline": "2027-01-08",
+      "tags": [
+        "hackathon",
+        "focus:off-topic"
+      ],
+      "ai_summary": "National hackathon with AI/ML focus, decent exposure but not elite.",
+      "action_plan": [
+        "Read challenge list (30m)",
+        "Assemble small team (1h)",
+        "Plan project scope (2h)",
+        "Develop during event (24h)",
+        "Submit (30m)"
+      ],
+      "found": "2027-01-01",
+      "kind": "hackathon",
       "place": "Remote",
       "abroad": false,
-      "pitch": "🏠 remote",
+      "pitch": "⏳ 7 days left",
       "checked": ""
     },
     {
-      "key": "df3788e7e6c6",
-      "title": "AI Engineer Intern (India) — HypeOn AI",
-      "company": "HypeOn AI",
-      "url": "https://himalayas.app/companies/hypeon-ai/jobs/ai-engineer-intern-india?utm_source=api",
-      "source": "remote",
-      "score": 6,
-      "deadline": null,
-      "tags": [
-        "internship",
-        "focus:internship"
-      ],
-      "ai_summary": "Paid remote AI marketing intern, modest prestige, decent skill gain",
-      "action_plan": [
-        "Day1: apply via Himalayas",
-        "Day2: prepare brief on AI marketing trends",
-        "Week1: start on campaign analytics task"
-      ],
-      "found": "2026-12-22",
-      "kind": "internship",
-      "place": "Remote — India",
-      "abroad": false,
-      "pitch": "🏠 remote",
-      "checked": ""
-    },
-    {
-      "key": "3fa710e03239",
-      "title": "Startup Operations Internship",
-      "company": "GramBasket",
-      "url": "https://unstop.com/internships/startup-operations-internship-grambasket-1877989",
-      "source": "unstop",
-      "score": 6,
-      "deadline": "2027-01-04",
-      "tags": [
-        "internship",
-        "focus:internship"
-      ],
-      "ai_summary": "Early‑stage startup ops gives product exposure but low AI depth",
-      "action_plan": [
-        "Day1: submit resume highlighting TaskFlow",
-        "Day2: propose a small automation project",
-        "Week1: deliver ops report"
-      ],
-      "found": "2026-12-22",
-      "kind": "internship",
-      "place": "Remote",
-      "abroad": false,
-      "pitch": "🏠 remote",
-      "checked": ""
-    },
-    {
-      "key": "86a186ac4b31",
-      "title": "Data Science Internship",
-      "company": "ZeroNetPay",
-      "url": "https://unstop.com/internships/data-science-internship-zeronetpay-1876905",
-      "source": "unstop",
-      "score": 6,
-      "deadline": "2027-01-04",
-      "tags": [
-        "internship",
-        "focus:internship"
-      ],
-      "ai_summary": "Data science fintech project aligns with ML interest, decent resume boost.",
-      "action_plan": [
-        "Study fintech use‑case basics (30m)",
-        "Map past projects to role (20m)",
-        "Tailor CV and cover letter (45m)",
-        "Apply (10m)"
-      ],
-      "found": "2026-12-22",
-      "kind": "internship",
-      "place": "Pune",
-      "abroad": false,
-      "pitch": "📍 Pune",
-      "checked": ""
-    },
-    {
-      "key": "50414efe1599",
-      "title": "Airbnb — Data Science Intern - Guest & Host",
-      "company": "Airbnb",
-      "url": "https://careers.airbnb.com/positions/8506861?gh_jid=8506861",
-      "source": "internships",
-      "score": 6,
-      "deadline": null,
-      "tags": [
-        "internship",
-        "focus:internship",
-        "eligibility:verify"
-      ],
-      "ai_summary": "Data science at Airbnb adds brand value, aligns with ML interest",
-      "action_plan": [
-        "Tailor resume to data science (1h)",
-        "Submit application (30m)",
-        "Practice SQL/Python (2d)"
-      ],
-      "found": "2026-12-22",
-      "kind": "internship",
-      "place": "SF",
-      "abroad": false,
-      "pitch": "📍 Sf",
-      "checked": ""
-    },
-    {
-      "key": "82d8b8f6610d",
-      "title": "Applied Research Associates — Data Science Intern",
-      "company": "Applied Research Associates",
-      "url": "https://recruiting.ultipro.com/APP1010ARAI/JobBoard/07442cec-d18e-4589-ab15-8342edc29af7/OpportunityDetail?opportunityId=39e9c79b-2e4c-4cdb-acc4-6d02f7457b90",
-      "source": "internships",
-      "score": 6,
-      "deadline": null,
-      "tags": [
-        "internship",
-        "focus:internship",
-        "eligibility:verify"
-      ],
-      "ai_summary": "Research‑oriented data role, good for AI engineering skill growth",
-      "action_plan": [
-        "Highlight research projects (1h)",
-        "Apply (30m)",
-        "Brush up on stats (2d)"
-      ],
-      "found": "2026-12-22",
-      "kind": "internship",
-      "place": "Alexandria, VA",
-      "abroad": true,
-      "pitch": "📍 Alexandria, Va",
-      "checked": ""
-    },
-    {
-      "key": "27ad70386646",
-      "title": "SPAICE Technology — Computer Vision Intern",
-      "company": "SPAICE Technology",
-      "url": "https://jobs.ashbyhq.com/spaice-tech/e3f67cc8-c383-478a-89dc-bd535605cd9b/application?embed=true",
-      "source": "internships",
-      "score": 6,
-      "deadline": null,
-      "tags": [
-        "internship",
-        "focus:internship",
-        "eligibility:verify"
-      ],
-      "ai_summary": "Computer vision aligns with generative AI, UK location adds international exposure",
-      "action_plan": [
-        "Research SPAICE projects (1h)",
-        "Customize CV for CV work (1h)",
-        "Apply (30m)"
-      ],
-      "found": "2026-12-22",
-      "kind": "internship",
-      "place": "London, UK",
-      "abroad": true,
-      "pitch": "📍 London, Uk",
-      "checked": ""
-    },
-    {
-      "key": "733072baee21",
-      "title": "Software Engineer Intern — Asana",
-      "company": "Asana",
-      "url": "https://www.asana.com/jobs/apply/8443383?gh_jid=8443383",
+      "key": "637569968f78",
+      "title": "Quantitative Developer Intern - Summer 2027 — Tower Research Capital",
+      "company": "Tower Research Capital",
+      "url": "https://www.tower-research.com/open-positions/?gh_jid=8044334",
       "source": "ats",
-      "score": 6,
+      "score": 7,
       "deadline": null,
       "tags": [
         "internship",
         "focus:internship",
         "eligibility:verify"
       ],
-      "ai_summary": "Internship at a reputable SaaS firm, good resume boost but not AI focus.",
+      "ai_summary": "High prestige, builds low-latency systems and market tools — aligns with quant/engineering goals.",
       "action_plan": [
-        "Update resume (1h)",
-        "Apply via Greenhouse (15m)",
-        "Prepare basic product questions (2h)"
+        "Apply by deadline",
+        "Prepare C++/Python and Linux project samples",
+        "Network with alumni at Tower"
       ],
-      "found": "2026-12-22",
+      "found": "2027-01-01",
       "kind": "internship",
-      "place": "Warsaw",
+      "place": "New York, Chicago",
       "abroad": true,
-      "pitch": "📍 Warsaw",
-      "checked": ""
+      "pitch": "📍 New York, Chicago",
+      "checked": "2027-01-01"
     },
     {
-      "key": "5cb6c725f7a9",
-      "title": "API Tester Internship",
-      "company": "Corivo Tech",
-      "url": "https://unstop.com/internships/api-tester-internship-corivo-tech-1881979",
-      "source": "unstop",
-      "score": 6,
-      "deadline": "2027-01-05",
+      "key": "63e73b26776f",
+      "title": "Software Engineer, C++ - 6 Month Internship Opportunity — Tower Research Capital",
+      "company": "Tower Research Capital",
+      "url": "https://www.tower-research.com/open-positions/?gh_jid=8299894",
+      "source": "ats",
+      "score": 7,
+      "deadline": null,
       "tags": [
         "internship",
-        "focus:internship"
+        "focus:internship",
+        "eligibility:verify"
       ],
-      "ai_summary": "API testing adds QA skill, modest portfolio boost",
+      "ai_summary": "C++ trading platform work builds core engineering skills and quant exposure.",
       "action_plan": [
-        "Day1: set up API testing tools",
-        "Day2-3: run basic test cases",
-        "Week2: document bugs and fixes",
-        "Week3: present findings"
+        "Apply before deadline",
+        "Showcase C++ and data structures projects",
+        "Connect with current interns"
       ],
-      "found": "2026-12-23",
+      "found": "2027-01-01",
       "kind": "internship",
-      "place": "Remote",
+      "place": "Singapore",
+      "abroad": true,
+      "pitch": "📍 Singapore",
+      "checked": "2027-01-01"
+    },
+    {
+      "key": "af689580af8e",
+      "title": "Stagiaire en développement de logiciels (été 2027) / Software Developer Intern (Summer 2027) — Tower Research Capital",
+      "company": "Tower Research Capital",
+      "url": "https://www.tower-research.com/open-positions/?gh_jid=8212179",
+      "source": "ats",
+      "score": 7,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "ML and data pipeline work matches his AI/ML focus and builder mindset.",
+      "action_plan": [
+        "Apply early",
+        "Prepare ML project portfolio",
+        "Highlight Python and data engineering experience"
+      ],
+      "found": "2027-01-01",
+      "kind": "internship",
+      "place": "Montreal",
       "abroad": false,
-      "pitch": "🏠 remote",
-      "checked": ""
+      "pitch": "📍 Montreal",
+      "checked": "2027-01-01"
     },
     {
-      "key": "f17fb784285c",
-      "title": "IBM Edufyi Industrial Training & Internship",
-      "company": "Edufyi Tech Solutions",
-      "url": "https://unstop.com/internships/ibm-edufyi-industrial-training-internship-edufyi-tech-solutions-1881149",
-      "source": "unstop",
-      "score": 6,
-      "deadline": "2027-01-05",
-      "tags": [
-        "internship",
-        "focus:internship"
-      ],
-      "ai_summary": "IBM‑linked program adds brand signal and industrial AI exposure",
-      "action_plan": [
-        "Apply with resume & project demo",
-        "Complete onboarding week",
-        "Work on assigned IBM AI task",
-        "Submit final report"
-      ],
-      "found": "2026-12-23",
-      "kind": "internship",
-      "place": "Bangalore",
-      "abroad": false,
-      "pitch": "💰 ₹35,000/month · 🏢 IBM\n📍 Bangalore",
-      "checked": ""
-    },
-    {
-      "key": "9114e2c622bb",
-      "title": "Cyber Security Internship",
-      "company": "Xyron.one",
-      "url": "https://unstop.com/internships/cyber-security-internship-xyronone-1882291",
-      "source": "unstop",
-      "score": 6,
-      "deadline": "2027-01-05",
-      "tags": [
-        "internship",
-        "focus:internship"
-      ],
-      "ai_summary": "Cyber‑security skills useful for AI safety, modest prestige.",
-      "action_plan": [
-        "Read internship brief (15m)",
-        "Set up a test environment (2h)",
-        "Complete first security task (1d)"
-      ],
-      "found": "2026-12-23",
-      "kind": "internship",
-      "place": "Remote",
-      "abroad": false,
-      "pitch": "💰 ₹5,500/month\n🏠 remote",
-      "checked": ""
-    },
-    {
-      "key": "2896c7d93cfc",
-      "title": "Encepta — Software Developer Co-op",
-      "company": "Encepta",
-      "url": "https://encepta.bamboohr.com/careers/189/",
-      "source": "internships",
-      "score": 6,
+      "key": "a9d70400bc66",
+      "title": "Data Scientist Intern - 2027 — Hudson River Trading",
+      "company": "Hudson River Trading",
+      "url": "https://www.hudsonrivertrading.com/careers/job/?gh_jid=8257369",
+      "source": "ats",
+      "score": 7,
       "deadline": null,
       "tags": [
         "internship",
         "focus:internship",
         "eligibility:verify"
       ],
-      "ai_summary": "Canadian co‑op offers solid software experience, decent resume boost",
+      "ai_summary": "Data science role supports his AI/ML goals and builds production data skills.",
       "action_plan": [
-        "Check Encepta eligibility (30m)",
-        "Tailor resume to highlight AI projects (2h)",
-        "Apply (1h)"
+        "Apply before deadline",
+        "Prepare data pipeline and ML project examples",
+        "Connect with HRT alumni"
       ],
-      "found": "2026-12-23",
+      "found": "2027-01-01",
       "kind": "internship",
-      "place": "Burnaby, BC, Canada",
+      "place": "New York, NY, United States",
       "abroad": true,
-      "pitch": "📍 Burnaby, Bc, Canada",
-      "checked": ""
+      "pitch": "📍 New York, Ny, United States",
+      "checked": "2027-01-01"
     },
     {
-      "key": "b248a4a7f434",
-      "title": "Tapestry — Software Engineer Intern - Backend",
-      "company": "Tapestry",
-      "url": "https://job-boards.greenhouse.io/tapestryenergy/jobs/8995772002",
-      "source": "internships",
-      "score": 6,
+      "key": "9d3b7cc02a67",
+      "title": "2027 Shanghai Software Developer Summer Internship — Optiver",
+      "company": "Optiver",
+      "url": "https://www.optiver.com/join-us/jobs/8623927002/?gh_jid=8623927002",
+      "source": "ats",
+      "score": 7,
       "deadline": null,
       "tags": [
         "internship",
         "focus:internship",
         "eligibility:verify"
       ],
-      "ai_summary": "NYC backend role gives strong engineering creds, relevant to AI pipelines",
+      "ai_summary": "Elite quant firm, builds high-leverage systems, international exposure, strong portfolio value",
       "action_plan": [
-        "Read Tapestry intern description (30m)",
-        "Update resume with backend work (2h)",
-        "Submit (1h)"
+        "Apply immediately",
+        "Prepare for coding interviews focused on algorithms and systems",
+        "Highlight Nova and Nova contributions in application"
       ],
-      "found": "2026-12-23",
+      "found": "2027-01-01",
       "kind": "internship",
-      "place": "NYC",
+      "place": "Shanghai, China",
       "abroad": true,
-      "pitch": "📍 Nyc",
-      "checked": ""
+      "pitch": "📍 Shanghai, China",
+      "checked": "2027-01-01"
     },
     {
-      "key": "aeb4324e27ed",
-      "title": "Savannah River National Laboratory — Global Security Software Engineer ASPIRE Undergraduate Intern",
-      "company": "Savannah River National Laboratory",
-      "url": "https://ewvl.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2274",
-      "source": "internships",
-      "score": 6,
+      "key": "123a2477cebd",
+      "title": "Graduate Deep Learning Researcher  - London — IMC Trading",
+      "company": "IMC Trading",
+      "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4914883101",
+      "source": "ats",
+      "score": 7,
       "deadline": null,
       "tags": [
-        "internship",
-        "focus:internship",
+        "job",
+        "focus:job",
         "eligibility:verify"
       ],
-      "ai_summary": "National lab offers research exposure, decent resume signal for AI security",
+      "ai_summary": "Top-tier research internship at IMC Trading, deep learning focus, international exposure",
       "action_plan": [
-        "Read ASPIRE intern details (20m)",
-        "Highlight security ML projects in CV (1h)",
-        "Apply (1h)"
+        "Apply immediately",
+        "Prepare research proposal on LLM/agent behavior",
+        "Leverage Nova and TaskFlow for portfolio"
       ],
-      "found": "2026-12-23",
-      "kind": "internship",
-      "place": "Aiken, SC",
+      "found": "2027-01-01",
+      "kind": "job",
+      "place": "London, United Kingdom",
       "abroad": true,
-      "pitch": "📍 Aiken, Sc",
-      "checked": ""
-    },
-    {
-      "key": "97b5133c227c",
-      "title": "Bosch Home Comfort — AI/ML: Foundation Models Intern",
-      "company": "Bosch Home Comfort",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168328399",
-      "source": "internships",
-      "score": 6,
-      "deadline": null,
-      "tags": [
-        "internship",
-        "focus:internship",
-        "eligibility:verify"
-      ],
-      "ai_summary": "AI/ML intern at Bosch adds resume signal and relevant tech experience.",
-      "action_plan": [
-        "Research Bosch AI team (1h)",
-        "Prepare CV & cover letter (2h)",
-        "Submit application (30m)"
-      ],
-      "found": "2026-12-23",
-      "kind": "internship",
-      "place": "Sunnyvale, CA",
-      "abroad": true,
-      "pitch": "📍 Sunnyvale, Ca",
+      "pitch": "📍 London, United Kingdom",
       "checked": ""
     }
   ]
