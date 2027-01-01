@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T07:18:52Z",
+  "updated_at": "2027-01-01T07:47:12Z",
   "hunted_at": "2027-01-01T02:31:57Z",
   "items": [
     {
@@ -21,7 +21,13 @@
         "Week 2: Draft cover letter linking Microsoft AI research to his work.",
         "Week 3: Submit application, prepare for coding interview (LeetCode).",
         "Week 4‑5: Mock system‑design interview focusing on multi‑person tracking."
-      ]
+      ],
+      "found": "2026-12-21",
+      "kind": "internship",
+      "place": "Cambridge, UK",
+      "abroad": true,
+      "pitch": "🏢 Microsoft\n📍 Cambridge, Uk",
+      "checked": ""
     },
     {
       "key": "1622ce06351d",
@@ -41,7 +47,13 @@
         "Read Amii residency details (1h)",
         "Prepare ML project portfolio (3h)",
         "Draft application essay (2h)"
-      ]
+      ],
+      "found": "2026-12-22",
+      "kind": "internship",
+      "place": "Edmonton, AB, Canada",
+      "abroad": true,
+      "pitch": "📍 Edmonton, Ab, Canada",
+      "checked": ""
     },
     {
       "key": "9773a16017c9",
@@ -60,7 +72,13 @@
         "Day1: apply, attach TaskFlow repo",
         "Day2: prepare 5‑min pitch video",
         "Week1: start on image capture pipeline"
-      ]
+      ],
+      "found": "2026-12-22",
+      "kind": "internship",
+      "place": "Remote",
+      "abroad": false,
+      "pitch": "🏠 remote · ⏳ 10 days left",
+      "checked": ""
     },
     {
       "key": "16f18ea0f29a",
@@ -79,7 +97,13 @@
         "Day1: submit application with Nova demo",
         "Day2: schedule interview prep",
         "Week1: begin small LLM experiment"
-      ]
+      ],
+      "found": "2026-12-22",
+      "kind": "internship",
+      "place": "Nagpur",
+      "abroad": false,
+      "pitch": "📍 Nagpur",
+      "checked": ""
     },
     {
       "key": "f2c5efc41fb3",
@@ -99,7 +123,13 @@
         "Identify relevant projects (30m)",
         "Update resume with AI focus (45m)",
         "Submit application (15m)"
-      ]
+      ],
+      "found": "2026-12-22",
+      "kind": "internship",
+      "place": "Remote",
+      "abroad": false,
+      "pitch": "💰 ₹20,000/month\n🏠 remote",
+      "checked": ""
     },
     {
       "key": "e98d461416e3",
@@ -119,7 +149,13 @@
         "Read Synopsys AI intern posting (15m)",
         "Tailor cover letter to agentic AI work (1h)",
         "Submit application (30m)"
-      ]
+      ],
+      "found": "2026-12-23",
+      "kind": "internship",
+      "place": "Sunnyvale, CA",
+      "abroad": true,
+      "pitch": "📍 Sunnyvale, Ca",
+      "checked": ""
     },
     {
       "key": "55c74341dde2",
@@ -139,7 +175,13 @@
         "Week2: prototype core module",
         "Week3: integrate with robotics API",
         "Week4: demo to mentor, iterate"
-      ]
+      ],
+      "found": "2026-12-23",
+      "kind": "internship",
+      "place": "Remote (worldwide)",
+      "abroad": false,
+      "pitch": "🏠 remote",
+      "checked": ""
     },
     {
       "key": "342a581d920a",
@@ -159,7 +201,13 @@
         "Identify open research questions (4h)",
         "Draft a short critique (6h)",
         "Reach out to authors for collaboration (1d)"
-      ]
+      ],
+      "found": "2026-12-23",
+      "kind": "research",
+      "place": "",
+      "abroad": false,
+      "pitch": "",
+      "checked": ""
     },
     {
       "key": "7f58245d4a7e",
@@ -178,7 +226,13 @@
         "Read paper summary (1h)",
         "Re‑implement a simple agent‑based EDA flow (2d)",
         "Compare results and write blog (1d)"
-      ]
+      ],
+      "found": "2026-12-23",
+      "kind": "research",
+      "place": "",
+      "abroad": false,
+      "pitch": "",
+      "checked": ""
     },
     {
       "key": "860822edda6b",
@@ -198,7 +252,13 @@
         "Check visa/work‑permit requirements (1h)",
         "Tailor resume to embedded role (2h)",
         "Apply via company portal (15m)"
-      ]
+      ],
+      "found": "2026-12-23",
+      "kind": "internship",
+      "place": "Toronto, ON, Canada",
+      "abroad": true,
+      "pitch": "📍 Toronto, On, Canada",
+      "checked": ""
     },
     {
       "key": "4f17ba167f12",
@@ -219,7 +279,13 @@
         "Polish ML portfolio (3h)",
         "Tailor resume & cover letter (2h)",
         "Submit before deadline (1h)"
-      ]
+      ],
+      "found": "2026-12-23",
+      "kind": "internship",
+      "place": "Mountain View, CA",
+      "abroad": true,
+      "pitch": "📍 Mountain View, Ca",
+      "checked": ""
     },
     {
       "key": "b8b0798e3c27",
@@ -239,7 +305,13 @@
         "Week2: Set up MuJoCo & Isaac Sim, run sample tutorials (5h).",
         "Week3: Draft a short research proposal on perception confidence (8h).",
         "Week4: Submit application with proposal and a demo repo (4h)."
-      ]
+      ],
+      "found": "2026-12-23",
+      "kind": "internship",
+      "place": "Remote",
+      "abroad": false,
+      "pitch": "🏠 remote",
+      "checked": ""
     },
     {
       "key": "03dea5bb2d3c",
@@ -258,7 +330,13 @@
         "Week 1: Update CV with AI projects (2h).",
         "Week 2: Draft application & cover letter (3h).",
         "Week 3: Submit application before deadline (1h)."
-      ]
+      ],
+      "found": "2026-12-23",
+      "kind": "internship",
+      "place": "Remote",
+      "abroad": false,
+      "pitch": "💰 ₹35,000/month\n🏠 remote",
+      "checked": ""
     },
     {
       "key": "0453a178b00c",
@@ -278,7 +356,13 @@
         "Prepare resume highlighting ML projects (2h)",
         "Submit application (30m)",
         "Follow up email (15m)"
-      ]
+      ],
+      "found": "2026-12-23",
+      "kind": "internship",
+      "place": "Remote",
+      "abroad": false,
+      "pitch": "💰 ₹28,000/month\n🏠 remote",
+      "checked": ""
     },
     {
       "key": "b5d158711683",
@@ -297,7 +381,13 @@
         "Week 1: Update resume with TaskFlow, apply via unstop.",
         "Week 2: Prepare a 5‑min demo of an AI agent you built.",
         "Week 3: Attend virtual interview, ask about mentorship."
-      ]
+      ],
+      "found": "2026-12-23",
+      "kind": "internship",
+      "place": "Remote",
+      "abroad": false,
+      "pitch": "🏠 remote",
+      "checked": ""
     },
     {
       "key": "31b380bec275",
@@ -316,7 +406,13 @@
         "Day 1: Draft resume section on AI agent projects.",
         "Day 2: Create a 2‑page portfolio of LangGraph/CrewAI demos.",
         "Day 3: Submit; schedule mock interview on agent workflow design."
-      ]
+      ],
+      "found": "2026-12-23",
+      "kind": "internship",
+      "place": "Remote",
+      "abroad": false,
+      "pitch": "💰 ₹26,000/month\n🏠 remote",
+      "checked": ""
     },
     {
       "key": "f986a570c0e7",
@@ -336,7 +432,13 @@
         "Read AMII resident criteria (1h)",
         "Prepare research statement (2d)",
         "Submit application (1h)"
-      ]
+      ],
+      "found": "2026-12-24",
+      "kind": "internship",
+      "place": "Calgary, AB, Canada",
+      "abroad": true,
+      "pitch": "📍 Calgary, Ab, Canada",
+      "checked": ""
     },
     {
       "key": "1496c35db0bc",
@@ -356,7 +458,13 @@
         "Identify NetApp AI team (1h)",
         "Craft project‑focused cover letter (1h)",
         "Apply via portal (15m)"
-      ]
+      ],
+      "found": "2026-12-24",
+      "kind": "internship",
+      "place": "San Jose, CA",
+      "abroad": true,
+      "pitch": "📍 San Jose, Ca",
+      "checked": ""
     },
     {
       "key": "fff95dd60dbb",
@@ -376,7 +484,13 @@
         "Research Mistral AI (1d)",
         "Prepare resume & cover letter (2d)",
         "Apply (same day)"
-      ]
+      ],
+      "found": "2026-12-24",
+      "kind": "internship",
+      "place": "London, UK; Île-de-France, France",
+      "abroad": true,
+      "pitch": "📍 London, Uk; Île-De-France, France",
+      "checked": ""
     },
     {
       "key": "cc0ada8cdb99",
@@ -396,7 +510,13 @@
         "Research Guardant visa policy (2 days).",
         "Prepare AI‑focused CV & portfolio (1 week).",
         "Apply and request sponsorship info (1 day)."
-      ]
+      ],
+      "found": "2026-12-24",
+      "kind": "internship",
+      "place": "Palo Alto, CA",
+      "abroad": true,
+      "pitch": "📍 Palo Alto, Ca",
+      "checked": ""
     },
     {
       "key": "f5f8eb546d2d",
@@ -416,7 +536,13 @@
         "1. Verify eligibility criteria (1h)",
         "2. Gather research samples (2d)",
         "3. Submit application (1h)"
-      ]
+      ],
+      "found": "2026-12-25",
+      "kind": "internship",
+      "place": "Calgary, AB, Canada",
+      "abroad": true,
+      "pitch": "📍 Calgary, Ab, Canada",
+      "checked": ""
     },
     {
       "key": "8c5db7af19ac",
@@ -436,7 +562,13 @@
         "Week 1: Draft CV highlighting TaskFlow, Nova, AI projects",
         "Week 2: Write concise motivation letter linking to Stanford AI focus",
         "Week 3: Gather two professor references, submit application"
-      ]
+      ],
+      "found": "2026-12-25",
+      "kind": "internship",
+      "place": "Menlo Park, CA",
+      "abroad": true,
+      "pitch": "📍 Menlo Park, Ca",
+      "checked": ""
     },
     {
       "key": "286141b5b03e",
@@ -455,7 +587,13 @@
         "Form a team (2h)",
         "Define project scope (1h)",
         "Build prototype (2‑3 weeks)"
-      ]
+      ],
+      "found": "2026-12-26",
+      "kind": "hackathon",
+      "place": "",
+      "abroad": false,
+      "pitch": "",
+      "checked": ""
     },
     {
       "key": "ad10fbfb60b4",
@@ -475,7 +613,13 @@
         "Check visa/work eligibility (30m)",
         "Contact recruiter for clarification (1h)",
         "Prepare research statement (2h)"
-      ]
+      ],
+      "found": "2026-12-26",
+      "kind": "internship",
+      "place": "Remote in USA",
+      "abroad": true,
+      "pitch": "📍 Remote In Usa",
+      "checked": ""
     },
     {
       "key": "01844abe0249",
@@ -495,7 +639,13 @@
         "Verify eligibility (30m)",
         "Gather relevant ML project work (1h)",
         "Submit application with research proposal (2h)"
-      ]
+      ],
+      "found": "2026-12-26",
+      "kind": "internship",
+      "place": "Remote in USA",
+      "abroad": true,
+      "pitch": "📍 Remote In Usa",
+      "checked": ""
     },
     {
       "key": "c093c25a80ac",
@@ -515,7 +665,13 @@
         "Research program details (1h)",
         "Prepare CV & statement (2d)",
         "Submit application (1d)"
-      ]
+      ],
+      "found": "2026-12-26",
+      "kind": "internship",
+      "place": "Lexington, MA",
+      "abroad": true,
+      "pitch": "📍 Lexington, Ma",
+      "checked": ""
     },
     {
       "key": "987e901929a3",
@@ -535,7 +691,13 @@
         "Gather past AI projects (2h)",
         "Draft research interest statement (1d)",
         "Submit (1d)"
-      ]
+      ],
+      "found": "2026-12-26",
+      "kind": "internship",
+      "place": "Lexington, MA",
+      "abroad": true,
+      "pitch": "📍 Lexington, Ma",
+      "checked": ""
     },
     {
       "key": "2c0810e95716",
@@ -555,7 +717,13 @@
         "Study embedded AI basics (2h)",
         "Highlight relevant coursework (1d)",
         "Submit application (1d)"
-      ]
+      ],
+      "found": "2026-12-26",
+      "kind": "internship",
+      "place": "Lexington, MA",
+      "abroad": true,
+      "pitch": "📍 Lexington, Ma",
+      "checked": ""
     },
     {
       "key": "322e744d2b01",
@@ -573,7 +741,13 @@
       "ai_summary": "AI security research at Fujitsu aligns with AI focus, high prestige, limited slots. · ⚠ verify eligibility: US location; likely requires wor",
       "action_plan": [
         "Read recent AI security papers; draft research statement; contact professor; apply."
-      ]
+      ],
+      "found": "2026-12-26",
+      "kind": "internship",
+      "place": "United States",
+      "abroad": true,
+      "pitch": "📍 United States",
+      "checked": ""
     },
     {
       "key": "a684dbca3509",
@@ -592,7 +766,13 @@
         "Research MeritixLabs (2h)",
         "Prepare resume focusing on AI projects (4h)",
         "Submit application (1h)"
-      ]
+      ],
+      "found": "2026-12-29",
+      "kind": "internship",
+      "place": "Remote",
+      "abroad": false,
+      "pitch": "🏠 remote",
+      "checked": ""
     },
     {
       "key": "ec1aa8f57630",
@@ -611,7 +791,13 @@
         "Map AI/ML projects to job description (2h)",
         "Tailor CV highlighting ML work (3h)",
         "Submit (1h)"
-      ]
+      ],
+      "found": "2026-12-29",
+      "kind": "internship",
+      "place": "Remote",
+      "abroad": false,
+      "pitch": "🏠 remote",
+      "checked": ""
     },
     {
       "key": "3c4c59addc20",
@@ -630,7 +816,13 @@
         "Read project scope (1 hr)",
         "Set up ML environment and baseline model (2 days)",
         "Iterate on feature engineering and deliver report (2 weeks)"
-      ]
+      ],
+      "found": "2026-12-29",
+      "kind": "internship",
+      "place": "Remote",
+      "abroad": false,
+      "pitch": "💰 ₹30,000/month\n🏠 remote · ⏳ 10 days left",
+      "checked": ""
     },
     {
       "key": "cfb61c1c94c7",
@@ -650,7 +842,13 @@
         "Gather transcripts (2h)",
         "Prepare project summary (3h)",
         "Submit application (1h)"
-      ]
+      ],
+      "found": "2026-12-29",
+      "kind": "internship",
+      "place": "Redmond, WA",
+      "abroad": true,
+      "pitch": "🏢 Microsoft\n📍 Redmond, Wa",
+      "checked": ""
     },
     {
       "key": "aad820565564",
@@ -670,7 +868,13 @@
         "Research Qualcomm AI projects (1h)",
         "Craft detailed project summary (2h)",
         "Submit application before summer deadline (30m)"
-      ]
+      ],
+      "found": "2026-12-30",
+      "kind": "internship",
+      "place": "Boulder, CO; San Diego, CA",
+      "abroad": true,
+      "pitch": "📍 Boulder, Co; San Diego, Ca",
+      "checked": ""
     },
     {
       "key": "e9fd0b953577",
@@ -697,7 +901,13 @@
         "Prepare CV & statement (4h)",
         "Gather references (2h)",
         "Submit application (1d)"
-      ]
+      ],
+      "found": "2027-01-01",
+      "kind": "internship",
+      "place": "",
+      "abroad": false,
+      "pitch": "🏢 Microsoft",
+      "checked": ""
     },
     {
       "key": "bce81269a959",
@@ -718,7 +928,13 @@
         "Highlight data projects in resume (2h)",
         "Contact recruiter for timeline (1h)",
         "Apply (30m)"
-      ]
+      ],
+      "found": "2026-12-21",
+      "kind": "internship",
+      "place": "North Chicago, IL",
+      "abroad": true,
+      "pitch": "📍 North Chicago, Il",
+      "checked": ""
     },
     {
       "key": "f834bea7ac2c",
@@ -737,7 +953,13 @@
         "Apply by 2027‑01‑09 (1 hr)",
         "Prepare brief RL project demo (2 days)",
         "Attend workshop, code PPO demo (2 days)"
-      ]
+      ],
+      "found": "2026-12-21",
+      "kind": "meetup",
+      "place": "Remote",
+      "abroad": false,
+      "pitch": "",
+      "checked": ""
     },
     {
       "key": "b268b09cff29",
@@ -757,7 +979,13 @@
         "Study Synopsys AI for power design (1h)",
         "Highlight relevant projects (2h)",
         "Submit application (1h)"
-      ]
+      ],
+      "found": "2026-12-22",
+      "kind": "internship",
+      "place": "Sunnyvale, CA",
+      "abroad": true,
+      "pitch": "📍 Sunnyvale, Ca",
+      "checked": ""
     },
     {
       "key": "ef9572638efe",
@@ -777,7 +1005,13 @@
         "Read recent Seagate ML security papers (2h)",
         "Draft research‑oriented CV (1h)",
         "Apply (30m)"
-      ]
+      ],
+      "found": "2026-12-22",
+      "kind": "internship",
+      "place": "Shakopee, MN",
+      "abroad": true,
+      "pitch": "📍 Shakopee, Mn",
+      "checked": ""
     },
     {
       "key": "b3f119e7e62a",
@@ -797,7 +1031,13 @@
         "1. Tailor resume to highlight generative AI projects (1h).",
         "2. Write a concise cover letter linking TaskFlow to Seagate needs (2h).",
         "3. Submit application; set reminder to follow up (30m)."
-      ]
+      ],
+      "found": "2026-12-22",
+      "kind": "internship",
+      "place": "United States",
+      "abroad": true,
+      "pitch": "📍 United States",
+      "checked": ""
     },
     {
       "key": "eb25df547831",
@@ -818,7 +1058,13 @@
         "Tailor resume to highlight AI projects (3h).",
         "Draft a concise cover letter linking TaskFlow experience (2h).",
         "Submit application (1h)."
-      ]
+      ],
+      "found": "2026-12-22",
+      "kind": "internship",
+      "place": "Sunnyvale, CA",
+      "abroad": true,
+      "pitch": "📍 Sunnyvale, Ca",
+      "checked": ""
     },
     {
       "key": "d4280e1137b7",
@@ -838,7 +1084,13 @@
         "Gather AI project portfolio (2h)",
         "Draft resume focusing on AI work (1h)",
         "Apply (30m)"
-      ]
+      ],
+      "found": "2026-12-23",
+      "kind": "internship",
+      "place": "Sunnyvale, CA",
+      "abroad": true,
+      "pitch": "📍 Sunnyvale, Ca",
+      "checked": ""
     },
     {
       "key": "83767af55515",
@@ -858,7 +1110,13 @@
         "Week2: implement a simple CV model",
         "Week3: iterate with mentor feedback",
         "Week4: finalize report and demo"
-      ]
+      ],
+      "found": "2026-12-23",
+      "kind": "internship",
+      "place": "Remote",
+      "abroad": false,
+      "pitch": "🏠 remote",
+      "checked": ""
     },
     {
       "key": "b60381d18614",
@@ -878,7 +1136,13 @@
         "Implement first feature in 1 week",
         "Code review cycle",
         "Deploy demo"
-      ]
+      ],
+      "found": "2026-12-23",
+      "kind": "internship",
+      "place": "Remote",
+      "abroad": false,
+      "pitch": "🏠 remote",
+      "checked": ""
     },
     {
       "key": "2564edc8762e",
@@ -897,7 +1161,13 @@
         "Update resume with AI projects (1h)",
         "Submit application (15m)",
         "Prepare a mini LLM demo (3h)"
-      ]
+      ],
+      "found": "2026-12-23",
+      "kind": "internship",
+      "place": "Remote",
+      "abroad": false,
+      "pitch": "💰 ₹28,000/month\n🏠 remote",
+      "checked": ""
     },
     {
       "key": "6e2bb4314b6e",
@@ -918,7 +1188,13 @@
         "Showcase CV vision projects (2h)",
         "Prepare short video intro (1h)",
         "Submit (1h)"
-      ]
+      ],
+      "found": "2026-12-23",
+      "kind": "internship",
+      "place": "Sunnyvale, CA",
+      "abroad": true,
+      "pitch": "📍 Sunnyvale, Ca",
+      "checked": ""
     },
     {
       "key": "e18e675f91ca",
@@ -938,7 +1214,13 @@
         "Verify US visa sponsorship (30m)",
         "Highlight quantum/AI projects in CV (1h)",
         "Submit application (15m)"
-      ]
+      ],
+      "found": "2026-12-23",
+      "kind": "internship",
+      "place": "Boston, MA",
+      "abroad": true,
+      "pitch": "📍 Boston, Ma",
+      "checked": ""
     },
     {
       "key": "54c8ae16203d",
@@ -957,7 +1239,13 @@
         "Day 1: Tailor CV highlighting Nova and TaskFlow.",
         "Day 2: Write a short cover letter linking to your AI projects.",
         "Day 3: Submit application; set reminder for interview prep."
-      ]
+      ],
+      "found": "2026-12-23",
+      "kind": "internship",
+      "place": "Remote",
+      "abroad": false,
+      "pitch": "💰 ₹28,000/month\n🏠 remote",
+      "checked": ""
     },
     {
       "key": "46e5c17dc911",
@@ -977,7 +1265,13 @@
         "Verify CPT eligibility (1h)",
         "Build a tiny edge‑AI demo (2d)",
         "Apply with demo link (1h)"
-      ]
+      ],
+      "found": "2026-12-24",
+      "kind": "internship",
+      "place": "Waltham, MA",
+      "abroad": true,
+      "pitch": "📍 Waltham, Ma",
+      "checked": ""
     },
     {
       "key": "298b6c0d9ba9",
@@ -997,7 +1291,13 @@
         "Research OceanX projects (1h)",
         "Tailor resume to data AI (1h)",
         "Submit application (15m)"
-      ]
+      ],
+      "found": "2026-12-24",
+      "kind": "internship",
+      "place": "NYC",
+      "abroad": true,
+      "pitch": "📍 Nyc",
+      "checked": ""
     },
     {
       "key": "286164f7f684",
@@ -1017,7 +1317,13 @@
         "Find exact role details (0.5d)",
         "Tailor CV to hardware‑AI focus (1d)",
         "Submit application (same day)"
-      ]
+      ],
+      "found": "2026-12-24",
+      "kind": "internship",
+      "place": "San Jose, CA; Canada; United States",
+      "abroad": true,
+      "pitch": "📍 San Jose, Ca; Canada; United States",
+      "checked": ""
     },
     {
       "key": "52d1de670857",
@@ -1037,7 +1343,13 @@
         "Check Boston posting (0.5d)",
         "Update project list for analog AI (1d)",
         "Apply (same day)"
-      ]
+      ],
+      "found": "2026-12-24",
+      "kind": "internship",
+      "place": "Boston, MA",
+      "abroad": true,
+      "pitch": "📍 Boston, Ma",
+      "checked": ""
     },
     {
       "key": "bddcf01b2944",
@@ -1057,7 +1369,13 @@
         "1. Check visa/work eligibility (1 day)",
         "2. Prepare resume & cover letter highlighting AI projects (2 days)",
         "3. Submit application before deadline (if any) (1 day)"
-      ]
+      ],
+      "found": "2026-12-24",
+      "kind": "internship",
+      "place": "Sunnyvale, CA",
+      "abroad": true,
+      "pitch": "📍 Sunnyvale, Ca",
+      "checked": ""
     },
     {
       "key": "770411f868d5",
@@ -1077,7 +1395,13 @@
         "Gather GSMA research papers (1h)",
         "Draft application focusing on AI work (2h)",
         "Submit before deadline (15m)"
-      ]
+      ],
+      "found": "2026-12-24",
+      "kind": "internship",
+      "place": "London, UK",
+      "abroad": true,
+      "pitch": "📍 London, Uk",
+      "checked": ""
     },
     {
       "key": "4dbfd6a2903f",
@@ -1096,7 +1420,13 @@
         "Day1: read internship brief (1h)",
         "Day2: submit application (1h)",
         "Week1: start small AI task (3h)"
-      ]
+      ],
+      "found": "2026-12-25",
+      "kind": "internship",
+      "place": "Remote",
+      "abroad": false,
+      "pitch": "💰 ₹35,000/month\n🏠 remote",
+      "checked": ""
     },
     {
       "key": "59e88bc26985",
@@ -1116,7 +1446,13 @@
         "Check visa eligibility (1d)",
         "Contact recruiter for details (1d)",
         "Prepare CV & project demo (3d)"
-      ]
+      ],
+      "found": "2026-12-25",
+      "kind": "internship",
+      "place": "Waltham, MA",
+      "abroad": true,
+      "pitch": "📍 Waltham, Ma",
+      "checked": ""
     },
     {
       "key": "951b4f75b40f",
@@ -1136,7 +1472,13 @@
         "Read co‑op description (30m)",
         "Tailor CV to biomedical focus (1d)",
         "Apply (1d)"
-      ]
+      ],
+      "found": "2026-12-26",
+      "kind": "internship",
+      "place": "Lexington, MA",
+      "abroad": true,
+      "pitch": "📍 Lexington, Ma",
+      "checked": ""
     },
     {
       "key": "f5ed4c8ba149",
@@ -1156,7 +1498,13 @@
         "Identify relevant software projects (1h)",
         "Update resume for engineering focus (1d)",
         "Apply (1d)"
-      ]
+      ],
+      "found": "2026-12-26",
+      "kind": "internship",
+      "place": "Lexington, MA",
+      "abroad": true,
+      "pitch": "📍 Lexington, Ma",
+      "checked": ""
     },
     {
       "key": "e491d3c53206",
@@ -1176,7 +1524,13 @@
         "Research MERL recent papers, 1h",
         "Align TaskFlow achievements to role, 1h",
         "Submit application, 30m"
-      ]
+      ],
+      "found": "2026-12-26",
+      "kind": "internship",
+      "place": "Cambridge, MA",
+      "abroad": true,
+      "pitch": "📍 Cambridge, Ma",
+      "checked": ""
     },
     {
       "key": "6ad1eb50f1d4",
@@ -1196,7 +1550,13 @@
         "Read MERL ML for PDEs blog, 45m",
         "Map his ML skills to job, 45m",
         "Apply, 30m"
-      ]
+      ],
+      "found": "2026-12-26",
+      "kind": "internship",
+      "place": "Cambridge, MA",
+      "abroad": true,
+      "pitch": "📍 Cambridge, Ma",
+      "checked": ""
     },
     {
       "key": "2eeab8f69829",
@@ -1216,7 +1576,13 @@
         "Identify relevant project (e.g., fluid sim), 1h",
         "Prepare concise project summary, 30m",
         "Submit, 15m"
-      ]
+      ],
+      "found": "2026-12-26",
+      "kind": "internship",
+      "place": "Cambridge, MA",
+      "abroad": true,
+      "pitch": "📍 Cambridge, Ma",
+      "checked": ""
     },
     {
       "key": "25bc0f398e65",
@@ -1236,7 +1602,13 @@
         "Watch MERL robotics talks, 1h",
         "Link his AI agent work to robotics, 1h",
         "Apply, 30m"
-      ]
+      ],
+      "found": "2026-12-26",
+      "kind": "internship",
+      "place": "Cambridge, MA",
+      "abroad": true,
+      "pitch": "📍 Cambridge, Ma",
+      "checked": ""
     },
     {
       "key": "c0be90b12df4",
@@ -1256,7 +1628,13 @@
         "Read recent dexterous manipulation papers, 1h",
         "Create a short demo of contact‑rich AI, 2h",
         "Apply, 30m"
-      ]
+      ],
+      "found": "2026-12-26",
+      "kind": "internship",
+      "place": "Cambridge, MA",
+      "abroad": true,
+      "pitch": "📍 Cambridge, Ma",
+      "checked": ""
     },
     {
       "key": "2b0ee77d3dd4",
@@ -1276,7 +1654,13 @@
         "Read Linde AI intern description (0.5d)",
         "Update project list with generative work (1d)",
         "Apply (0.5d)"
-      ]
+      ],
+      "found": "2026-12-26",
+      "kind": "internship",
+      "place": "Tonawanda, NY",
+      "abroad": true,
+      "pitch": "📍 Tonawanda, Ny",
+      "checked": ""
     },
     {
       "key": "02444e02c865",
@@ -1295,7 +1679,13 @@
         "Day1: define problem scope and data sources (2h)",
         "Week1: prototype simple FAQ bot (5h)",
         "Week2: test and iterate with real queries (6h)"
-      ]
+      ],
+      "found": "2026-12-27",
+      "kind": "internship",
+      "place": "Remote",
+      "abroad": false,
+      "pitch": "🏠 remote",
+      "checked": ""
     },
     {
       "key": "c1d1b4390b66",
@@ -1316,7 +1706,13 @@
         "Polish GitHub repo (2h)",
         "Apply (30m)",
         "Mock ML interview (1 week)"
-      ]
+      ],
+      "found": "2026-12-27",
+      "kind": "internship",
+      "place": "Scarborough, ON, Canada",
+      "abroad": true,
+      "pitch": "📍 Scarborough, On, Canada",
+      "checked": ""
     },
     {
       "key": "e04e3e5093e3",
@@ -1336,7 +1732,13 @@
         "Research CLEAR's AI products (1h)",
         "Tailor cover letter to conversational AI (2h)",
         "Submit application (30m)"
-      ]
+      ],
+      "found": "2026-12-27",
+      "kind": "internship",
+      "place": "NYC",
+      "abroad": true,
+      "pitch": "📍 Nyc",
+      "checked": ""
     },
     {
       "key": "c53b5c5fa5a8",
@@ -1353,7 +1755,13 @@
       "ai_summary": "AI‑focused internship directly supports his AI engineering path.",
       "action_plan": [
         "Tailor resume to AI projects, submit, prepare a short AI demo."
-      ]
+      ],
+      "found": "2026-12-28",
+      "kind": "internship",
+      "place": "Remote",
+      "abroad": false,
+      "pitch": "💰 ₹45,000/month\n🏠 remote",
+      "checked": ""
     },
     {
       "key": "835103dd1c48",
@@ -1373,7 +1781,13 @@
         "Week 1: Update resume with TaskFlow/Nova projects (2h).",
         "Week 2: Draft cover letter highlighting agentic AI work (3h).",
         "Week 3: Submit application and follow up email (1h)."
-      ]
+      ],
+      "found": "2026-12-28",
+      "kind": "internship",
+      "place": "Marietta, GA",
+      "abroad": true,
+      "pitch": "📍 Marietta, Ga",
+      "checked": ""
     },
     {
       "key": "238c7fc16111",
@@ -1393,7 +1807,13 @@
         "Gather relevant ML papers (2h)",
         "Highlight imaging projects in CV (3h)",
         "Apply (1h)"
-      ]
+      ],
+      "found": "2026-12-29",
+      "kind": "internship",
+      "place": "Boston, MA",
+      "abroad": true,
+      "pitch": "📍 Boston, Ma",
+      "checked": ""
     },
     {
       "key": "f7ed468c0cd9",
@@ -1413,7 +1833,13 @@
         "Research institute papers (2h)",
         "Draft focused CV (2h)",
         "Submit app (1h)"
-      ]
+      ],
+      "found": "2026-12-29",
+      "kind": "internship",
+      "place": "Sunnyvale, CA",
+      "abroad": true,
+      "pitch": "📍 Sunnyvale, Ca",
+      "checked": ""
     },
     {
       "key": "4e578b192586",
@@ -1433,7 +1859,13 @@
         "Define AI use‑case (2h)",
         "Develop MVP (10h)",
         "Submit (1h)"
-      ]
+      ],
+      "found": "2026-12-29",
+      "kind": "hackathon",
+      "place": "Remote",
+      "abroad": false,
+      "pitch": "🏆 ₹100 in prizes",
+      "checked": ""
     },
     {
       "key": "b8c9d54f542c",
@@ -1453,7 +1885,13 @@
         "Research Loop’s AI products (1h)",
         "Customize resume to highlight generative AI work (1h)",
         "Apply before summer deadline (30m)"
-      ]
+      ],
+      "found": "2026-12-30",
+      "kind": "internship",
+      "place": "Chicago, IL",
+      "abroad": true,
+      "pitch": "📍 Chicago, Il",
+      "checked": ""
     },
     {
       "key": "8e5cdd26ab7b",
@@ -1473,7 +1911,13 @@
         "Map SF office culture, note in application (1h)",
         "Showcase Nova project in portfolio (2h)",
         "Submit application (30m)"
-      ]
+      ],
+      "found": "2026-12-30",
+      "kind": "internship",
+      "place": "SF",
+      "abroad": false,
+      "pitch": "📍 Sf",
+      "checked": ""
     },
     {
       "key": "dcacf14b8139",
@@ -1493,7 +1937,13 @@
         "Highlight remote collaboration experience (1h)",
         "Prepare NYC‑specific cover letter (1h)",
         "Apply (30m)"
-      ]
+      ],
+      "found": "2026-12-30",
+      "kind": "internship",
+      "place": "NYC",
+      "abroad": true,
+      "pitch": "📍 Nyc",
+      "checked": ""
     },
     {
       "key": "edf589a6312f",
@@ -1512,7 +1962,13 @@
         "1d: read Open‑RMF docs",
         "2d: outline adapter prototype",
         "1w: apply with mini‑project demo"
-      ]
+      ],
+      "found": "2026-12-30",
+      "kind": "internship",
+      "place": "Remote",
+      "abroad": false,
+      "pitch": "🏠 remote",
+      "checked": ""
     },
     {
       "key": "938b45734bee",
@@ -1532,7 +1988,13 @@
         "Read full internship posting (15m)",
         "Tailor cover letter to AI enablement (30m)",
         "Submit application (5m)"
-      ]
+      ],
+      "found": "2026-12-30",
+      "kind": "internship",
+      "place": "Remote in USA",
+      "abroad": true,
+      "pitch": "📍 Remote In Usa",
+      "checked": ""
     },
     {
       "key": "88f07e3f7f10",
@@ -1553,7 +2015,13 @@
         "Form small team (1h)",
         "Build MVP (10h)",
         "Prepare pitch (2h)"
-      ]
+      ],
+      "found": "2026-12-30",
+      "kind": "hackathon",
+      "place": "",
+      "abroad": false,
+      "pitch": "🏆 ₹20,000 in prizes · 🏢 Google",
+      "checked": ""
     },
     {
       "key": "025e279da3de",
@@ -1573,7 +2041,13 @@
         "Gather project samples, 30m",
         "Tailor cover letter to AI tasks, 30m",
         "Submit, 10m"
-      ]
+      ],
+      "found": "2026-12-31",
+      "kind": "internship",
+      "place": "Winter Springs, FL",
+      "abroad": true,
+      "pitch": "📍 Winter Springs, Fl",
+      "checked": ""
     },
     {
       "key": "89bc0e67d7cd",
@@ -1594,7 +2068,13 @@
         "Highlight AI agent work (1h)",
         "Submit application (30m)",
         "Prep AI interview questions (2h)"
-      ]
+      ],
+      "found": "2026-12-31",
+      "kind": "internship",
+      "place": "McLean, VA; Bedford, MA",
+      "abroad": true,
+      "pitch": "📍 Mclean, Va; Bedford, Ma",
+      "checked": ""
     },
     {
       "key": "fcc6b164c4e3",
@@ -1613,7 +2093,13 @@
         "Apply by Jan 5 2027",
         "Form team with AI expertise",
         "Build agentic prototype using Nova"
-      ]
+      ],
+      "found": "2027-01-01",
+      "kind": "contest",
+      "place": "Remote",
+      "abroad": false,
+      "pitch": "⏳ 7 days left",
+      "checked": ""
     },
     {
       "key": "585919335bfa",
@@ -1633,7 +2119,13 @@
         "Quick‑fire quiz prep (4h)",
         "Join online Kaggle round (2d)",
         "Agent build sprint (3d)"
-      ]
+      ],
+      "found": "2027-01-01",
+      "kind": "contest",
+      "place": "",
+      "abroad": false,
+      "pitch": "🏆 ₹5,000 in prizes",
+      "checked": ""
     },
     {
       "key": "76b0655e09f8",
@@ -1652,7 +2144,13 @@
         "Week1: Apply, update resume with AI project",
         "Week2: Prepare brief intro video",
         "Week3: Follow up if no reply"
-      ]
+      ],
+      "found": "2026-12-21",
+      "kind": "internship",
+      "place": "Remote",
+      "abroad": false,
+      "pitch": "🏠 remote",
+      "checked": ""
     },
     {
       "key": "c57ad3831193",
@@ -1671,7 +2169,13 @@
         "Day1: Tailor CV highlighting Python projects",
         "Day2: Submit application",
         "Day3: Prepare coding test samples"
-      ]
+      ],
+      "found": "2026-12-21",
+      "kind": "internship",
+      "place": "Remote",
+      "abroad": false,
+      "pitch": "💰 ₹30,000/month\n🏠 remote",
+      "checked": ""
     },
     {
       "key": "5bc6a55afd42",
@@ -1690,7 +2194,13 @@
         "Day1: Update resume with Java basics",
         "Day2: Apply",
         "Day3: Set reminder for follow‑up"
-      ]
+      ],
+      "found": "2026-12-21",
+      "kind": "internship",
+      "place": "Remote",
+      "abroad": false,
+      "pitch": "💰 ₹30,000/month\n🏠 remote",
+      "checked": ""
     },
     {
       "key": "e0e9a22aa1d2",
@@ -1709,7 +2219,13 @@
         "Week1: register on unstop, draft intro email",
         "Week2: outline campus event ideas",
         "Week3: launch first session"
-      ]
+      ],
+      "found": "2026-12-22",
+      "kind": "internship",
+      "place": "Remote",
+      "abroad": false,
+      "pitch": "🏠 remote",
+      "checked": ""
     },
     {
       "key": "df3788e7e6c6",
@@ -1728,7 +2244,13 @@
         "Day1: apply via Himalayas",
         "Day2: prepare brief on AI marketing trends",
         "Week1: start on campaign analytics task"
-      ]
+      ],
+      "found": "2026-12-22",
+      "kind": "internship",
+      "place": "Remote — India",
+      "abroad": false,
+      "pitch": "🏠 remote",
+      "checked": ""
     },
     {
       "key": "3fa710e03239",
@@ -1747,7 +2269,13 @@
         "Day1: submit resume highlighting TaskFlow",
         "Day2: propose a small automation project",
         "Week1: deliver ops report"
-      ]
+      ],
+      "found": "2026-12-22",
+      "kind": "internship",
+      "place": "Remote",
+      "abroad": false,
+      "pitch": "🏠 remote",
+      "checked": ""
     },
     {
       "key": "86a186ac4b31",
@@ -1767,7 +2295,13 @@
         "Map past projects to role (20m)",
         "Tailor CV and cover letter (45m)",
         "Apply (10m)"
-      ]
+      ],
+      "found": "2026-12-22",
+      "kind": "internship",
+      "place": "Pune",
+      "abroad": false,
+      "pitch": "📍 Pune",
+      "checked": ""
     },
     {
       "key": "50414efe1599",
@@ -1787,7 +2321,13 @@
         "Tailor resume to data science (1h)",
         "Submit application (30m)",
         "Practice SQL/Python (2d)"
-      ]
+      ],
+      "found": "2026-12-22",
+      "kind": "internship",
+      "place": "SF",
+      "abroad": false,
+      "pitch": "📍 Sf",
+      "checked": ""
     },
     {
       "key": "82d8b8f6610d",
@@ -1807,7 +2347,13 @@
         "Highlight research projects (1h)",
         "Apply (30m)",
         "Brush up on stats (2d)"
-      ]
+      ],
+      "found": "2026-12-22",
+      "kind": "internship",
+      "place": "Alexandria, VA",
+      "abroad": true,
+      "pitch": "📍 Alexandria, Va",
+      "checked": ""
     },
     {
       "key": "27ad70386646",
@@ -1827,7 +2373,13 @@
         "Research SPAICE projects (1h)",
         "Customize CV for CV work (1h)",
         "Apply (30m)"
-      ]
+      ],
+      "found": "2026-12-22",
+      "kind": "internship",
+      "place": "London, UK",
+      "abroad": true,
+      "pitch": "📍 London, Uk",
+      "checked": ""
     },
     {
       "key": "733072baee21",
@@ -1847,7 +2399,13 @@
         "Update resume (1h)",
         "Apply via Greenhouse (15m)",
         "Prepare basic product questions (2h)"
-      ]
+      ],
+      "found": "2026-12-22",
+      "kind": "internship",
+      "place": "Warsaw",
+      "abroad": true,
+      "pitch": "📍 Warsaw",
+      "checked": ""
     },
     {
       "key": "5cb6c725f7a9",
@@ -1867,7 +2425,13 @@
         "Day2-3: run basic test cases",
         "Week2: document bugs and fixes",
         "Week3: present findings"
-      ]
+      ],
+      "found": "2026-12-23",
+      "kind": "internship",
+      "place": "Remote",
+      "abroad": false,
+      "pitch": "🏠 remote",
+      "checked": ""
     },
     {
       "key": "f17fb784285c",
@@ -1887,7 +2451,13 @@
         "Complete onboarding week",
         "Work on assigned IBM AI task",
         "Submit final report"
-      ]
+      ],
+      "found": "2026-12-23",
+      "kind": "internship",
+      "place": "Bangalore",
+      "abroad": false,
+      "pitch": "💰 ₹35,000/month · 🏢 IBM\n📍 Bangalore",
+      "checked": ""
     },
     {
       "key": "9114e2c622bb",
@@ -1906,7 +2476,13 @@
         "Read internship brief (15m)",
         "Set up a test environment (2h)",
         "Complete first security task (1d)"
-      ]
+      ],
+      "found": "2026-12-23",
+      "kind": "internship",
+      "place": "Remote",
+      "abroad": false,
+      "pitch": "💰 ₹5,500/month\n🏠 remote",
+      "checked": ""
     },
     {
       "key": "2896c7d93cfc",
@@ -1926,7 +2502,13 @@
         "Check Encepta eligibility (30m)",
         "Tailor resume to highlight AI projects (2h)",
         "Apply (1h)"
-      ]
+      ],
+      "found": "2026-12-23",
+      "kind": "internship",
+      "place": "Burnaby, BC, Canada",
+      "abroad": true,
+      "pitch": "📍 Burnaby, Bc, Canada",
+      "checked": ""
     },
     {
       "key": "b248a4a7f434",
@@ -1946,7 +2528,13 @@
         "Read Tapestry intern description (30m)",
         "Update resume with backend work (2h)",
         "Submit (1h)"
-      ]
+      ],
+      "found": "2026-12-23",
+      "kind": "internship",
+      "place": "NYC",
+      "abroad": true,
+      "pitch": "📍 Nyc",
+      "checked": ""
     },
     {
       "key": "aeb4324e27ed",
@@ -1966,7 +2554,13 @@
         "Read ASPIRE intern details (20m)",
         "Highlight security ML projects in CV (1h)",
         "Apply (1h)"
-      ]
+      ],
+      "found": "2026-12-23",
+      "kind": "internship",
+      "place": "Aiken, SC",
+      "abroad": true,
+      "pitch": "📍 Aiken, Sc",
+      "checked": ""
     },
     {
       "key": "97b5133c227c",
@@ -1986,7 +2580,13 @@
         "Research Bosch AI team (1h)",
         "Prepare CV & cover letter (2h)",
         "Submit application (30m)"
-      ]
+      ],
+      "found": "2026-12-23",
+      "kind": "internship",
+      "place": "Sunnyvale, CA",
+      "abroad": true,
+      "pitch": "📍 Sunnyvale, Ca",
+      "checked": ""
     }
   ]
 }
