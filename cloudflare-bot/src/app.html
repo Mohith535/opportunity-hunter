@@ -67,6 +67,22 @@
     padding:10px 16px;border-radius:99px;font-weight:600;font-size:13.5px;opacity:0;transition:opacity .2s;pointer-events:none;max-width:90vw}
   .toast.on{opacity:1}
   .empty{color:var(--soft);text-align:center;padding:30px 10px}
+  /* rate: the three answers stay under the thumb however long the card is, and look alike: a coloured Yes would sway him */
+  .bar{height:6px;border-radius:99px;background:var(--chip);overflow:hidden}
+  .bar i{display:block;height:100%;width:0;background:var(--accent);transition:width .18s}
+  #rate-card .kind{color:var(--soft);font-size:12.5px;font-weight:600}
+  #rate-card .t{font-size:19px;font-weight:700;line-height:1.3;letter-spacing:-.01em;overflow-wrap:anywhere}
+  #rate-card .x{line-height:1.5;overflow-wrap:anywhere}
+  .linkbtn{border:0;background:transparent;color:var(--link);font:inherit;font-size:14px;font-weight:600;padding:10px 0;text-align:left}
+  .linkbtn:disabled{color:var(--soft);opacity:.5}
+  .answers{position:fixed;left:0;right:0;bottom:0;background:var(--bg);border-top:1px solid var(--line);
+    padding:10px 14px calc(12px + env(safe-area-inset-bottom))}
+  .answers .in{max-width:532px;margin:0 auto;display:flex;flex-direction:column;gap:10px}
+  .answers .three{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:8px}
+  .answers .three .btn{padding:16px 8px;font-size:14px}
+  .answers .btn[aria-pressed="true"]{outline:2px solid var(--link);outline-offset:2px}
+  #view-rate{padding-bottom:110px}
+  .rating .toast{bottom:150px}
   [hidden]{display:none!important}
   .dim{opacity:.45;pointer-events:none}
   .lrow{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 0;border-top:1px solid var(--line)}
@@ -83,6 +99,7 @@
   <div class="tabs" role="tablist">
     <button role="tab" id="tab-target" aria-selected="true">🎯 Target</button>
     <button role="tab" id="tab-today" aria-selected="false">📦 Today</button>
+    <button role="tab" id="tab-rate" aria-selected="false">👍 Rate</button>
   </div>
 
   <section id="view-target">
@@ -148,6 +165,19 @@
   <section id="view-today" hidden>
     <div class="card"><h2>Top right now</h2><div id="jobs"></div></div>
     <div class="sub" style="text-align:center">📦 builds that job's resume PDF, DOCX and job file in the cloud — they arrive in this chat in about 2 minutes.</div>
+  </section>
+
+  <section id="view-rate" hidden>
+    <div class="row"><button class="linkbtn" id="rate-back" type="button">← Back</button><div class="sub" id="rate-n"></div></div>
+    <div class="bar"><i id="rate-bar"></i></div>
+    <div class="card" id="rate-card" style="margin-top:12px"></div>
+    <div class="answers" id="rate-answers" hidden><div class="in">
+      <div id="rate-why" hidden><div class="sub" id="rate-why-label" style="margin-bottom:7px"></div><div class="chips" id="rate-whys"></div></div>
+      <div class="three" id="rate-three">
+        <button class="btn" data-v="no" type="button">👎 Not for me</button>
+        <button class="btn" data-v="unsure" type="button">Not sure</button>
+        <button class="btn" data-v="yes" type="button">👍 I'd want it</button>
+      </div></div></div>
   </section>
 </div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
@@ -304,6 +334,92 @@
     });
   }
 
+  // ── Rate: his answers are the key the ranking is marked against (src/rate.js). Each tap saves itself.
+  var Q = null, A = {}, at = 0, past = [], lastNo = null, RESULT = null;
+  var WHYS = [["role", "Wrong role"], ["place", "Wrong place"], ["pay", "Pay"], ["fake", "Looks fake"]];
+  function div(cls, text) { var d = document.createElement("div"); d.className = cls; d.textContent = text; return d; }
+  function open1(from) {                       // the next card without an answer, looking on from here, then from the start
+    for (var i = 0; i < Q.length; i++) { var j = (from + i) % Q.length; if (!A[Q[j].key]) return j; }
+    return -1;
+  }
+  function loadRate() {
+    el("rate-card").textContent = "Loading…";
+    api("GET", "/app/api/rate").then(function (r) {
+      if (r.status !== 200) { Q = null; el("rate-card").textContent = "Couldn't load the cards. Tap the Rate tab to try again."; return; }
+      Q = r.body.items; A = r.body.ratings; RESULT = r.body.result; past = []; lastNo = null; at = open1(0); renderRate();
+    }, function () { Q = null; el("rate-card").textContent = "No connection. Tap the Rate tab to try again."; });
+  }
+  function renderRate() {
+    var box = el("rate-card"), done = Object.keys(A).length; box.innerHTML = "";
+    el("rate-answers").hidden = at < 0 && !lastNo; el("rate-three").hidden = at < 0; el("rate-back").disabled = !past.length;
+    el("rate-n").textContent = Q.length ? done + " of " + Q.length + " answered" : "";
+    el("rate-bar").style.width = Q.length ? (100 * done / Q.length) + "%" : "0";
+    if (!Q.length) { box.appendChild(div("empty", "Nothing to rate right now.")); return; }
+    if (at < 0) { renderResult(box); renderWhy(); return; }
+    var c = Q[at];
+    if (!done) box.appendChild(div("sub", "Would you have wanted to see this one? It doesn't matter if it has closed by now."));
+    box.appendChild(div("kind", c.kind + (c.found ? " · found " + c.found : "")));
+    box.appendChild(div("t", c.title));
+    var facts = [c.company, c.place, c.pay].filter(Boolean).join(" · ");
+    if (facts) box.appendChild(div("m", facts));
+    box.appendChild(c.text ? div("x", c.text + (c.text.length >= 420 ? "…" : "")) : div("sub", "The listing had no description. Judge it by the title and place."));
+    if (/^https?:/.test(c.url)) {
+      var b = document.createElement("button"); b.className = "linkbtn"; b.type = "button"; b.textContent = "Open the listing ↗";
+      b.onclick = function () { if (tg && tg.openLink) tg.openLink(c.url); else window.open(c.url); };
+      box.appendChild(b);
+    }
+    Array.prototype.forEach.call(document.querySelectorAll("[data-v]"), function (x) {
+      x.setAttribute("aria-pressed", A[c.key] && A[c.key].v === x.getAttribute("data-v") ? "true" : "false");
+    });
+    renderWhy();
+  }
+  function loadResult() {                      // storage can lag a minute behind the last tap: keep his answers, ask again
+    if (at >= 0) return;
+    api("GET", "/app/api/rate").then(function (r) { RESULT = (r.body && r.body.result) || null; }, function () {}).then(function () {
+      if (at < 0) { renderRate(); if (!RESULT) setTimeout(loadResult, 6000); }
+    });
+  }
+  function renderWhy() {                       // optional: why the card he just said no to, while the next one is already up
+    el("rate-why").hidden = !lastNo;
+    if (!lastNo) { if (at < 0) el("rate-answers").hidden = true; return; }
+    var t = lastNo.title; el("rate-why-label").textContent = "Why not “" + (t.length > 34 ? t.slice(0, 33) + "…" : t) + "”? (optional)";
+    var box = el("rate-whys"); box.innerHTML = "";
+    WHYS.forEach(function (w) {
+      var b = document.createElement("button"); b.className = "chip"; b.type = "button"; b.textContent = w[1];
+      b.onclick = function () { A[lastNo.key].why = w[0]; sendRate(lastNo.key); lastNo = null; haptic(); renderWhy(); };
+      box.appendChild(b);
+    });
+  }
+  function renderResult(box) {
+    box.appendChild(div("t", "Done. Thank you!"));
+    if (!RESULT) { box.appendChild(div("sub", "Your answers are saved. Marking them, this can take a minute…")); return; }
+    var h = RESULT.high, l = RESULT.low;
+    box.appendChild(div("x", "The hunt ranked " + h[1] + " of these high. You wanted " + h[0] + " of them."));
+    box.appendChild(div("x", "It ranked " + l[1] + " low. " + (l[0] ? "You wanted " + l[0] + " of those: it would have buried " + (l[0] === 1 ? "it." : "them.")
+      : "You wanted none of those.")));
+    var why = WHYS.filter(function (w) { return RESULT.why[w[0]]; }).map(function (w) { return w[1].toLowerCase() + " " + RESULT.why[w[0]]; });
+    if (why.length) box.appendChild(div("sub", "Why you said no: " + why.join(" · ")));
+    box.appendChild(div("sub", "From now on, every change to the ranking is checked against your answers."));
+  }
+  function sendRate(key, again) {
+    return api("POST", "/app/api/rate", { key: key, v: A[key].v, why: A[key].why || "" })
+      .then(function (r) { if (r.status !== 200) throw r; })
+      .catch(function () {                     // storage takes one write a second per card: a quick "why" can be early
+        if (!again) return new Promise(function (ok) { setTimeout(ok, 1500); }).then(function () { return A[key] && sendRate(key, true); });
+        delete A[key]; if (lastNo && lastNo.key === key) lastNo = null;
+        if (at < 0) at = open1(0);
+        toast("One answer didn't save. That card comes back."); renderRate();
+      });
+  }
+  function answer(v) {
+    var c = Q[at]; A[c.key] = { v: v }; RESULT = null; past.push(at); lastNo = v === "no" ? c : null;
+    haptic(); var sent = sendRate(c.key);
+    at = open1(at + 1); window.scrollTo(0, 0); renderRate();
+    if (at < 0) sent.then(function () { setTimeout(loadResult, v === "no" ? 4000 : 800); });   // leaves time for a "why"
+  }
+  Array.prototype.forEach.call(document.querySelectorAll("[data-v]"), function (b) { b.onclick = function () { answer(b.getAttribute("data-v")); }; });
+  el("rate-back").onclick = function () { if (past.length) { at = past.pop(); lastNo = null; haptic(); renderRate(); } };
+
   function save() {
     if (tg) tg.MainButton.showProgress();
     api("PUT", "/app/api/target", { target: T }).then(function (r) {
@@ -331,12 +447,17 @@
   function tab(which) {
     el("tab-target").setAttribute("aria-selected", which === "target");
     el("tab-today").setAttribute("aria-selected", which === "today");
+    el("tab-rate").setAttribute("aria-selected", which === "rate");
     el("view-target").hidden = which !== "target";
     el("view-today").hidden = which !== "today";
+    el("view-rate").hidden = which !== "rate";
+    document.body.classList.toggle("rating", which === "rate");
+    if (which === "rate" && !Q) loadRate();
     haptic();
   }
   el("tab-target").onclick = function () { tab("target"); };
   el("tab-today").onclick = function () { tab("today"); };
+  el("tab-rate").onclick = function () { tab("rate"); };
   if (tg) tg.MainButton.onClick(save);
 
   // load
@@ -352,6 +473,7 @@
     el("status").textContent = when ? "Last changed " + when + " from your " + (r.body.source || "laptop") : "No target yet — set one and Save";
     renderAll(); renderJobs(r.body.top);
   });
+  if (/[?&]tab=rate\b/.test(location.search)) tab("rate");
 })();
 </script>
 </body>

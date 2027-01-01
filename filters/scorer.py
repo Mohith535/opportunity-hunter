@@ -85,8 +85,9 @@ def _any(patterns, text: str) -> bool:
     return any(p.search(text) for p in patterns)
 
 
-def score_item(item) -> int:
-    """Return an additive score capped at 10. Higher = more important."""
+def score_item(item, today: date | None = None) -> int:
+    """Return an additive score capped at 10. Higher = more important. `today` is for judging a past listing
+    as of the day it was found (filters/answer_key.py): its deadline has passed by now."""
     score = 0
     title = item.title.lower()
     desc = item.description.lower()
@@ -99,7 +100,7 @@ def score_item(item) -> int:
 
     # Deadline urgency (only sources that actually carry a deadline benefit).
     if item.deadline:
-        days_left = (item.deadline - date.today()).days
+        days_left = (item.deadline - (today or date.today())).days
         if 0 <= days_left <= 7:
             score += 3
         elif days_left <= 30:
