@@ -1,74 +1,7 @@
 {
-  "updated_at": "2027-01-01T02:31:57Z",
+  "updated_at": "2027-01-01T07:18:52Z",
   "hunted_at": "2027-01-01T02:31:57Z",
   "items": [
-    {
-      "key": "4f17ba167f12",
-      "title": "Waymo — Machine Learning Intern",
-      "company": "Waymo",
-      "url": "https://careers.withwaymo.com/jobs?gh_jid=8508232",
-      "source": "internships",
-      "score": 9,
-      "deadline": null,
-      "tags": [
-        "internship",
-        "focus:internship",
-        "eligibility:verify"
-      ],
-      "ai_summary": "Waymo ML intern is elite, high‑impact AI work, hard‑to‑miss deadline",
-      "action_plan": [
-        "Gather Waymo intern requirements (30m)",
-        "Polish ML portfolio (3h)",
-        "Tailor resume & cover letter (2h)",
-        "Submit before deadline (1h)"
-      ]
-    },
-    {
-      "key": "e9fd0b953577",
-      "title": "Microsoft Research India - Internships & Fellowships",
-      "company": "",
-      "url": "https://www.microsoft.com/en-us/research/lab/microsoft-research-india/",
-      "source": "programs",
-      "score": 9,
-      "deadline": "2027-01-31",
-      "tags": [
-        "research",
-        "internship",
-        "fellowship",
-        "microsoft",
-        "india",
-        "paid",
-        "in-season",
-        "focus:internship",
-        "eligibility:verify"
-      ],
-      "ai_summary": "Top‑tier Microsoft research fellowship, huge resume signal and skill growth · ⚠ verify eligibility: requires fresh graduate; Mohith is still",
-      "action_plan": [
-        "Verify eligibility (1h)",
-        "Prepare CV & statement (4h)",
-        "Gather references (2h)",
-        "Submit application (1d)"
-      ]
-    },
-    {
-      "key": "f834bea7ac2c",
-      "title": "Autonomous Control through Reinforcement Learning Workshop",
-      "company": "Indian Institute of Space Science and Technology (IIST), Kerala",
-      "url": "https://unstop.com/workshops-webinars/autonomous-control-through-reinforcement-learning-workshop-indian-institute-of-space-science-and-tech-1826278",
-      "source": "unstop",
-      "score": 8,
-      "deadline": "2027-01-09",
-      "tags": [
-        "workshop",
-        "focus:off-topic"
-      ],
-      "ai_summary": "RL for autonomous control aligns with AI agents, high‑skill, limited slots.",
-      "action_plan": [
-        "Apply by 2027‑01‑09 (1 hr)",
-        "Prepare brief RL project demo (2 days)",
-        "Attend workshop, code PPO demo (2 days)"
-      ]
-    },
     {
       "key": "4e095bce704c",
       "title": "Microsoft — Applied Scientist Intern - Multi-Person Tracking",
@@ -108,6 +41,25 @@
         "Read Amii residency details (1h)",
         "Prepare ML project portfolio (3h)",
         "Draft application essay (2h)"
+      ]
+    },
+    {
+      "key": "9773a16017c9",
+      "title": "Machine Learning Internship",
+      "company": "RootedAI",
+      "url": "https://unstop.com/internships/machine-learning-internship-rootedai-1877970",
+      "source": "unstop",
+      "score": 8,
+      "deadline": "2027-01-01",
+      "tags": [
+        "internship",
+        "focus:internship"
+      ],
+      "ai_summary": "Hands‑on CV product building aligns with AI engineering goals",
+      "action_plan": [
+        "Day1: apply, attach TaskFlow repo",
+        "Day2: prepare 5‑min pitch video",
+        "Week1: start on image capture pipeline"
       ]
     },
     {
@@ -190,6 +142,26 @@
       ]
     },
     {
+      "key": "342a581d920a",
+      "title": "When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space",
+      "company": "",
+      "url": "https://arxiv.org/abs/2612.35476v1",
+      "source": "arxiv",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "research",
+        "focus:off-topic"
+      ],
+      "ai_summary": "Cutting‑edge LLM safety research aligns with his AI focus and builds reputation.",
+      "action_plan": [
+        "Read paper (2h)",
+        "Identify open research questions (4h)",
+        "Draft a short critique (6h)",
+        "Reach out to authors for collaboration (1d)"
+      ]
+    },
+    {
       "key": "7f58245d4a7e",
       "title": "LLM Agents Can Beat Commercial EDA Tool from Scratch",
       "company": "",
@@ -229,6 +201,47 @@
       ]
     },
     {
+      "key": "4f17ba167f12",
+      "title": "Waymo — Machine Learning Intern",
+      "company": "Waymo",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8508232",
+      "source": "internships",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "Waymo ML intern is elite, high‑impact AI work, hard‑to‑miss deadline",
+      "action_plan": [
+        "Gather Waymo intern requirements (30m)",
+        "Polish ML portfolio (3h)",
+        "Tailor resume & cover letter (2h)",
+        "Submit before deadline (1h)"
+      ]
+    },
+    {
+      "key": "b8b0798e3c27",
+      "title": "Humanoid AI Research Associate",
+      "company": "World Trade Factory",
+      "url": "https://unstop.com/internships/humanoid-ai-research-associate-world-trade-factory-1883034",
+      "source": "unstop",
+      "score": 8,
+      "deadline": "2027-01-06",
+      "tags": [
+        "internship",
+        "focus:internship"
+      ],
+      "ai_summary": "Remote AI robotics research aligns with his AI engineering & prestige goals.",
+      "action_plan": [
+        "Week1: Read the internship brief, list required skills.",
+        "Week2: Set up MuJoCo & Isaac Sim, run sample tutorials (5h).",
+        "Week3: Draft a short research proposal on perception confidence (8h).",
+        "Week4: Submit application with proposal and a demo repo (4h)."
+      ]
+    },
+    {
       "key": "03dea5bb2d3c",
       "title": "AI Product Internship",
       "company": "HRise",
@@ -245,6 +258,26 @@
         "Week 1: Update CV with AI projects (2h).",
         "Week 2: Draft application & cover letter (3h).",
         "Week 3: Submit application before deadline (1h)."
+      ]
+    },
+    {
+      "key": "0453a178b00c",
+      "title": "Machine Learning Internship",
+      "company": "InLighnX Global Pvt. Ltd.",
+      "url": "https://unstop.com/internships/machine-learning-internship-inlighnx-global-pvt-ltd-1885003",
+      "source": "unstop",
+      "score": 8,
+      "deadline": "2027-01-06",
+      "tags": [
+        "internship",
+        "focus:internship"
+      ],
+      "ai_summary": "Remote ML intern matches his AI building focus and adds resume weight.",
+      "action_plan": [
+        "Read internship posting (1h)",
+        "Prepare resume highlighting ML projects (2h)",
+        "Submit application (30m)",
+        "Follow up email (15m)"
       ]
     },
     {
@@ -406,6 +439,25 @@
       ]
     },
     {
+      "key": "286141b5b03e",
+      "title": "Zyrelyx Global AI Hackathon",
+      "company": "",
+      "url": "https://zyrelyx-global-ai-hackathon.devpost.com/",
+      "source": "devpost",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "hackathon",
+        "focus:off-topic"
+      ],
+      "ai_summary": "AI hackathon aligns with interests; prize modest, but visibility good.",
+      "action_plan": [
+        "Form a team (2h)",
+        "Define project scope (1h)",
+        "Build prototype (2‑3 weeks)"
+      ]
+    },
+    {
       "key": "ad10fbfb60b4",
       "title": "Siemens — Research Intern - Scientific Machine Learning for Physics and Simulation",
       "company": "Siemens",
@@ -543,6 +595,25 @@
       ]
     },
     {
+      "key": "ec1aa8f57630",
+      "title": "AI/ML Engineer Internship",
+      "company": "Meritixlabs.ai",
+      "url": "https://unstop.com/internships/aiml-engineer-internship-meritixlabsai-1896052",
+      "source": "unstop",
+      "score": 8,
+      "deadline": "2027-01-10",
+      "tags": [
+        "internship",
+        "focus:internship"
+      ],
+      "ai_summary": "Direct AI/ML role boosts skills and signals to top labs",
+      "action_plan": [
+        "Map AI/ML projects to job description (2h)",
+        "Tailor CV highlighting ML work (3h)",
+        "Submit (1h)"
+      ]
+    },
+    {
       "key": "3c4c59addc20",
       "title": "Applied ML Internship",
       "company": "Acadia",
@@ -602,22 +673,30 @@
       ]
     },
     {
-      "key": "fcc6b164c4e3",
-      "title": "kAIzen - A GenAI Product Hackathon",
-      "company": "Xavier School of Management (XLRI)",
-      "url": "https://unstop.com/competitions/kaizen-a-genai-product-hackathon-texlence-2027-techno-product-management-festival-xavier-school-of-manageme-1907788",
-      "source": "unstop",
+      "key": "e9fd0b953577",
+      "title": "Microsoft Research India - Internships & Fellowships",
+      "company": "",
+      "url": "https://www.microsoft.com/en-us/research/lab/microsoft-research-india/",
+      "source": "programs",
       "score": 8,
-      "deadline": "2027-01-08",
+      "deadline": "2027-01-31",
       "tags": [
-        "competition",
-        "focus:off-topic"
+        "research",
+        "internship",
+        "fellowship",
+        "microsoft",
+        "india",
+        "paid",
+        "in-season",
+        "focus:internship",
+        "eligibility:verify"
       ],
-      "ai_summary": "Elite AI hackathon (XLRI/TeXLence) creates international network, AI agent prototypes, and signals top-tier potential",
+      "ai_summary": "Top‑tier Microsoft research fellowship, huge resume signal and skill growth · ⚠ verify eligibility: requires fresh graduate; Mohith is still",
       "action_plan": [
-        "Apply by Jan 5 2027",
-        "Form team with AI expertise",
-        "Build agentic prototype using Nova"
+        "Verify eligibility (1h)",
+        "Prepare CV & statement (4h)",
+        "Gather references (2h)",
+        "Submit application (1d)"
       ]
     },
     {
@@ -642,6 +721,25 @@
       ]
     },
     {
+      "key": "f834bea7ac2c",
+      "title": "Autonomous Control through Reinforcement Learning Workshop",
+      "company": "Indian Institute of Space Science and Technology (IIST), Kerala",
+      "url": "https://unstop.com/workshops-webinars/autonomous-control-through-reinforcement-learning-workshop-indian-institute-of-space-science-and-tech-1826278",
+      "source": "unstop",
+      "score": 7,
+      "deadline": "2027-01-09",
+      "tags": [
+        "workshop",
+        "focus:off-topic"
+      ],
+      "ai_summary": "RL for autonomous control aligns with AI agents, high‑skill, limited slots.",
+      "action_plan": [
+        "Apply by 2027‑01‑09 (1 hr)",
+        "Prepare brief RL project demo (2 days)",
+        "Attend workshop, code PPO demo (2 days)"
+      ]
+    },
+    {
       "key": "b268b09cff29",
       "title": "Synopsys — AI for Power and Ground Design Intern",
       "company": "Synopsys",
@@ -659,25 +757,6 @@
         "Study Synopsys AI for power design (1h)",
         "Highlight relevant projects (2h)",
         "Submit application (1h)"
-      ]
-    },
-    {
-      "key": "9773a16017c9",
-      "title": "Machine Learning Internship",
-      "company": "RootedAI",
-      "url": "https://unstop.com/internships/machine-learning-internship-rootedai-1877970",
-      "source": "unstop",
-      "score": 7,
-      "deadline": "2027-01-01",
-      "tags": [
-        "internship",
-        "focus:internship"
-      ],
-      "ai_summary": "Hands‑on CV product building aligns with AI engineering goals",
-      "action_plan": [
-        "Day1: apply, attach TaskFlow repo",
-        "Day2: prepare 5‑min pitch video",
-        "Week1: start on image capture pipeline"
       ]
     },
     {
@@ -762,23 +841,43 @@
       ]
     },
     {
-      "key": "342a581d920a",
-      "title": "When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space",
-      "company": "",
-      "url": "https://arxiv.org/abs/2612.35476v1",
-      "source": "arxiv",
+      "key": "83767af55515",
+      "title": "Computer Vision Internship",
+      "company": "Ferrynoxis Private Limited",
+      "url": "https://unstop.com/internships/computer-vision-internship-ferrynoxis-private-limited-1882105",
+      "source": "unstop",
       "score": 7,
-      "deadline": null,
+      "deadline": "2027-01-05",
       "tags": [
-        "research",
-        "focus:off-topic"
+        "internship",
+        "focus:internship"
       ],
-      "ai_summary": "Cutting‑edge LLM safety research aligns with his AI focus and builds reputation.",
+      "ai_summary": "Relevant AI CV work, builds portfolio, but not elite prestige",
       "action_plan": [
-        "Read paper (2h)",
-        "Identify open research questions (4h)",
-        "Draft a short critique (6h)",
-        "Reach out to authors for collaboration (1d)"
+        "Week1: read company repo, set up dev env",
+        "Week2: implement a simple CV model",
+        "Week3: iterate with mentor feedback",
+        "Week4: finalize report and demo"
+      ]
+    },
+    {
+      "key": "b60381d18614",
+      "title": "Software Internship",
+      "company": "Tringflow Private Limited",
+      "url": "https://unstop.com/internships/software-internship-tringflow-private-limited-1881977",
+      "source": "unstop",
+      "score": 7,
+      "deadline": "2027-01-05",
+      "tags": [
+        "internship",
+        "focus:internship"
+      ],
+      "ai_summary": "Software intern aligns with building skills, decent resume value",
+      "action_plan": [
+        "Set up repo, read specs",
+        "Implement first feature in 1 week",
+        "Code review cycle",
+        "Deploy demo"
       ]
     },
     {
@@ -819,46 +918,6 @@
         "Showcase CV vision projects (2h)",
         "Prepare short video intro (1h)",
         "Submit (1h)"
-      ]
-    },
-    {
-      "key": "b8b0798e3c27",
-      "title": "Humanoid AI Research Associate",
-      "company": "World Trade Factory",
-      "url": "https://unstop.com/internships/humanoid-ai-research-associate-world-trade-factory-1883034",
-      "source": "unstop",
-      "score": 7,
-      "deadline": "2027-01-06",
-      "tags": [
-        "internship",
-        "focus:internship"
-      ],
-      "ai_summary": "Remote AI robotics research aligns with his AI engineering & prestige goals.",
-      "action_plan": [
-        "Week1: Read the internship brief, list required skills.",
-        "Week2: Set up MuJoCo & Isaac Sim, run sample tutorials (5h).",
-        "Week3: Draft a short research proposal on perception confidence (8h).",
-        "Week4: Submit application with proposal and a demo repo (4h)."
-      ]
-    },
-    {
-      "key": "0453a178b00c",
-      "title": "Machine Learning Internship",
-      "company": "InLighnX Global Pvt. Ltd.",
-      "url": "https://unstop.com/internships/machine-learning-internship-inlighnx-global-pvt-ltd-1885003",
-      "source": "unstop",
-      "score": 7,
-      "deadline": "2027-01-06",
-      "tags": [
-        "internship",
-        "focus:internship"
-      ],
-      "ai_summary": "Remote ML intern matches his AI building focus and adds resume weight.",
-      "action_plan": [
-        "Read internship posting (1h)",
-        "Prepare resume highlighting ML projects (2h)",
-        "Submit application (30m)",
-        "Follow up email (15m)"
       ]
     },
     {
@@ -1021,6 +1080,25 @@
       ]
     },
     {
+      "key": "4dbfd6a2903f",
+      "title": "AI Internship",
+      "company": "ZenoTalent",
+      "url": "https://unstop.com/internships/ai-internship-zenotalent-1888492",
+      "source": "unstop",
+      "score": 7,
+      "deadline": "2027-01-07",
+      "tags": [
+        "internship",
+        "focus:internship"
+      ],
+      "ai_summary": "AI internship aligns with interests, modest prestige, but remote and low urgency",
+      "action_plan": [
+        "Day1: read internship brief (1h)",
+        "Day2: submit application (1h)",
+        "Week1: start small AI task (3h)"
+      ]
+    },
+    {
       "key": "59e88bc26985",
       "title": "Evolve Technology — Applied Scientist Intern - CV & Sensor Fusion",
       "company": "Evolve Technology",
@@ -1038,25 +1116,6 @@
         "Check visa eligibility (1d)",
         "Contact recruiter for details (1d)",
         "Prepare CV & project demo (3d)"
-      ]
-    },
-    {
-      "key": "286141b5b03e",
-      "title": "Zyrelyx Global AI Hackathon",
-      "company": "",
-      "url": "https://zyrelyx-global-ai-hackathon.devpost.com/",
-      "source": "devpost",
-      "score": 7,
-      "deadline": null,
-      "tags": [
-        "hackathon",
-        "focus:off-topic"
-      ],
-      "ai_summary": "AI hackathon aligns with interests; prize modest, but visibility good.",
-      "action_plan": [
-        "Form a team (2h)",
-        "Define project scope (1h)",
-        "Build prototype (2‑3 weeks)"
       ]
     },
     {
@@ -1220,6 +1279,25 @@
       ]
     },
     {
+      "key": "02444e02c865",
+      "title": "AI & Data Internship | Faculty-Verified · Remote · Open Worldwide",
+      "company": "OfPeople Foundation",
+      "url": "https://unstop.com/internships/ai-internship-ofpeople-foundation-1892272",
+      "source": "unstop",
+      "score": 7,
+      "deadline": "2027-01-25",
+      "tags": [
+        "internship",
+        "focus:internship"
+      ],
+      "ai_summary": "AI‑helpdesk project matches interests; prestige moderate if completed · ⚠ verify eligibility: non‑engineering students allowed; unclear if B",
+      "action_plan": [
+        "Day1: define problem scope and data sources (2h)",
+        "Week1: prototype simple FAQ bot (5h)",
+        "Week2: test and iterate with real queries (6h)"
+      ]
+    },
+    {
       "key": "c1d1b4390b66",
       "title": "Trench Group — Artificial Intelligence & Machine Learning Intern - Applied Sciences",
       "company": "Trench Group",
@@ -1261,6 +1339,23 @@
       ]
     },
     {
+      "key": "c53b5c5fa5a8",
+      "title": "AI Internship",
+      "company": "Vortizo AI",
+      "url": "https://unstop.com/internships/ai-internship-vortizo-ai-1893798",
+      "source": "unstop",
+      "score": 7,
+      "deadline": "2027-01-09",
+      "tags": [
+        "internship",
+        "focus:internship"
+      ],
+      "ai_summary": "AI‑focused internship directly supports his AI engineering path.",
+      "action_plan": [
+        "Tailor resume to AI projects, submit, prepare a short AI demo."
+      ]
+    },
+    {
       "key": "835103dd1c48",
       "title": "Applied Technical Services — Agentic AI Developer Intern",
       "company": "Applied Technical Services",
@@ -1278,25 +1373,6 @@
         "Week 1: Update resume with TaskFlow/Nova projects (2h).",
         "Week 2: Draft cover letter highlighting agentic AI work (3h).",
         "Week 3: Submit application and follow up email (1h)."
-      ]
-    },
-    {
-      "key": "ec1aa8f57630",
-      "title": "AI/ML Engineer Internship",
-      "company": "Meritixlabs.ai",
-      "url": "https://unstop.com/internships/aiml-engineer-internship-meritixlabsai-1896052",
-      "source": "unstop",
-      "score": 7,
-      "deadline": "2027-01-10",
-      "tags": [
-        "internship",
-        "focus:internship"
-      ],
-      "ai_summary": "Direct AI/ML role boosts skills and signals to top labs",
-      "action_plan": [
-        "Map AI/ML projects to job description (2h)",
-        "Tailor CV highlighting ML work (3h)",
-        "Submit (1h)"
       ]
     },
     {
@@ -1420,6 +1496,25 @@
       ]
     },
     {
+      "key": "edf589a6312f",
+      "title": "Robotics Platform Internship",
+      "company": "World Trade Factory",
+      "url": "https://unstop.com/internships/robotics-platform-internship-world-trade-factory-1900430",
+      "source": "unstop",
+      "score": 7,
+      "deadline": "2027-01-12",
+      "tags": [
+        "internship",
+        "focus:internship"
+      ],
+      "ai_summary": "Robotics platform builds systems, high skill growth, strong builder vibe",
+      "action_plan": [
+        "1d: read Open‑RMF docs",
+        "2d: outline adapter prototype",
+        "1w: apply with mini‑project demo"
+      ]
+    },
+    {
       "key": "938b45734bee",
       "title": "Qualitest — Enablement Intern - AI Center of Excellence",
       "company": "Qualitest",
@@ -1502,6 +1597,25 @@
       ]
     },
     {
+      "key": "fcc6b164c4e3",
+      "title": "kAIzen - A GenAI Product Hackathon",
+      "company": "Xavier School of Management (XLRI)",
+      "url": "https://unstop.com/competitions/kaizen-a-genai-product-hackathon-texlence-2027-techno-product-management-festival-xavier-school-of-manageme-1907788",
+      "source": "unstop",
+      "score": 7,
+      "deadline": "2027-01-08",
+      "tags": [
+        "competition",
+        "focus:off-topic"
+      ],
+      "ai_summary": "Elite AI hackathon (XLRI/TeXLence) creates international network, AI agent prototypes, and signals top-tier potential",
+      "action_plan": [
+        "Apply by Jan 5 2027",
+        "Form team with AI expertise",
+        "Build agentic prototype using Nova"
+      ]
+    },
+    {
       "key": "585919335bfa",
       "title": "Kaggle Clash",
       "company": "Indian Institute of Information Technology (IIIT), Una",
@@ -1522,21 +1636,117 @@
       ]
     },
     {
-      "key": "f0a286bd5a8e",
-      "title": "Neural Network Workshop",
-      "company": "Indian Institute of Space Science and Technology (IIST), Kerala",
-      "url": "https://unstop.com/workshops-webinars/neural-network-workshop-indian-institute-of-space-science-and-technology-iist-kerala-1823193",
+      "key": "76b0655e09f8",
+      "title": "App Developer Internship",
+      "company": "MomSafe AI",
+      "url": "https://unstop.com/internships/app-developer-intern-momsafe-ai-1876758",
       "source": "unstop",
       "score": 6,
-      "deadline": "2027-01-09",
+      "deadline": "2027-01-05",
       "tags": [
-        "workshop",
-        "focus:off-topic"
+        "internship",
+        "focus:internship"
       ],
-      "ai_summary": "Neural‑net basics useful for generative AI, hands‑on coding.",
+      "ai_summary": "Healthcare AI startup gives modest AI exposure, but low prestige.",
       "action_plan": [
-        "Submit application (30 min)",
-        "Complete MNIST project on Colab (1 day)"
+        "Week1: Apply, update resume with AI project",
+        "Week2: Prepare brief intro video",
+        "Week3: Follow up if no reply"
+      ]
+    },
+    {
+      "key": "c57ad3831193",
+      "title": "Python Development Internship",
+      "company": "IntelleQAcademy",
+      "url": "https://unstop.com/internships/python-development-intern-intelleqacademy-1876781",
+      "source": "unstop",
+      "score": 6,
+      "deadline": "2027-01-18",
+      "tags": [
+        "internship",
+        "focus:internship"
+      ],
+      "ai_summary": "Python dev role builds core skills useful for AI engineering.",
+      "action_plan": [
+        "Day1: Tailor CV highlighting Python projects",
+        "Day2: Submit application",
+        "Day3: Prepare coding test samples"
+      ]
+    },
+    {
+      "key": "5bc6a55afd42",
+      "title": "Java Development Internship",
+      "company": "IntelleQAcademy",
+      "url": "https://unstop.com/internships/java-development-intern-intelleqacademy-1876773",
+      "source": "unstop",
+      "score": 6,
+      "deadline": "2027-01-18",
+      "tags": [
+        "internship",
+        "focus:internship"
+      ],
+      "ai_summary": "Java experience less aligned with his AI focus, low prestige.",
+      "action_plan": [
+        "Day1: Update resume with Java basics",
+        "Day2: Apply",
+        "Day3: Set reminder for follow‑up"
+      ]
+    },
+    {
+      "key": "e0e9a22aa1d2",
+      "title": "Campus Ambassador Internship",
+      "company": "RedDora Labs Private Limited",
+      "url": "https://unstop.com/internships/campus-ambassador-internship-reddora-labs-private-limited-1874240",
+      "source": "unstop",
+      "score": 6,
+      "deadline": "2027-01-02",
+      "tags": [
+        "internship",
+        "focus:internship"
+      ],
+      "ai_summary": "Remote campus role, low AI relevance, modest resume boost",
+      "action_plan": [
+        "Week1: register on unstop, draft intro email",
+        "Week2: outline campus event ideas",
+        "Week3: launch first session"
+      ]
+    },
+    {
+      "key": "df3788e7e6c6",
+      "title": "AI Engineer Intern (India) — HypeOn AI",
+      "company": "HypeOn AI",
+      "url": "https://himalayas.app/companies/hypeon-ai/jobs/ai-engineer-intern-india?utm_source=api",
+      "source": "remote",
+      "score": 6,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship"
+      ],
+      "ai_summary": "Paid remote AI marketing intern, modest prestige, decent skill gain",
+      "action_plan": [
+        "Day1: apply via Himalayas",
+        "Day2: prepare brief on AI marketing trends",
+        "Week1: start on campaign analytics task"
+      ]
+    },
+    {
+      "key": "3fa710e03239",
+      "title": "Startup Operations Internship",
+      "company": "GramBasket",
+      "url": "https://unstop.com/internships/startup-operations-internship-grambasket-1877989",
+      "source": "unstop",
+      "score": 6,
+      "deadline": "2027-01-04",
+      "tags": [
+        "internship",
+        "focus:internship"
+      ],
+      "ai_summary": "Early‑stage startup ops gives product exposure but low AI depth",
+      "action_plan": [
+        "Day1: submit resume highlighting TaskFlow",
+        "Day2: propose a small automation project",
+        "Week1: deliver ops report"
       ]
     },
     {
@@ -1560,6 +1770,46 @@
       ]
     },
     {
+      "key": "50414efe1599",
+      "title": "Airbnb — Data Science Intern - Guest & Host",
+      "company": "Airbnb",
+      "url": "https://careers.airbnb.com/positions/8506861?gh_jid=8506861",
+      "source": "internships",
+      "score": 6,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "Data science at Airbnb adds brand value, aligns with ML interest",
+      "action_plan": [
+        "Tailor resume to data science (1h)",
+        "Submit application (30m)",
+        "Practice SQL/Python (2d)"
+      ]
+    },
+    {
+      "key": "82d8b8f6610d",
+      "title": "Applied Research Associates — Data Science Intern",
+      "company": "Applied Research Associates",
+      "url": "https://recruiting.ultipro.com/APP1010ARAI/JobBoard/07442cec-d18e-4589-ab15-8342edc29af7/OpportunityDetail?opportunityId=39e9c79b-2e4c-4cdb-acc4-6d02f7457b90",
+      "source": "internships",
+      "score": 6,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "Research‑oriented data role, good for AI engineering skill growth",
+      "action_plan": [
+        "Highlight research projects (1h)",
+        "Apply (30m)",
+        "Brush up on stats (2d)"
+      ]
+    },
+    {
       "key": "27ad70386646",
       "title": "SPAICE Technology — Computer Vision Intern",
       "company": "SPAICE Technology",
@@ -1580,30 +1830,30 @@
       ]
     },
     {
-      "key": "83767af55515",
-      "title": "Computer Vision Internship",
-      "company": "Ferrynoxis Private Limited",
-      "url": "https://unstop.com/internships/computer-vision-internship-ferrynoxis-private-limited-1882105",
-      "source": "unstop",
+      "key": "733072baee21",
+      "title": "Software Engineer Intern — Asana",
+      "company": "Asana",
+      "url": "https://www.asana.com/jobs/apply/8443383?gh_jid=8443383",
+      "source": "ats",
       "score": 6,
-      "deadline": "2027-01-05",
+      "deadline": null,
       "tags": [
         "internship",
-        "focus:internship"
+        "focus:internship",
+        "eligibility:verify"
       ],
-      "ai_summary": "Relevant AI CV work, builds portfolio, but not elite prestige",
+      "ai_summary": "Internship at a reputable SaaS firm, good resume boost but not AI focus.",
       "action_plan": [
-        "Week1: read company repo, set up dev env",
-        "Week2: implement a simple CV model",
-        "Week3: iterate with mentor feedback",
-        "Week4: finalize report and demo"
+        "Update resume (1h)",
+        "Apply via Greenhouse (15m)",
+        "Prepare basic product questions (2h)"
       ]
     },
     {
-      "key": "b60381d18614",
-      "title": "Software Internship",
-      "company": "Tringflow Private Limited",
-      "url": "https://unstop.com/internships/software-internship-tringflow-private-limited-1881977",
+      "key": "5cb6c725f7a9",
+      "title": "API Tester Internship",
+      "company": "Corivo Tech",
+      "url": "https://unstop.com/internships/api-tester-internship-corivo-tech-1881979",
       "source": "unstop",
       "score": 6,
       "deadline": "2027-01-05",
@@ -1611,12 +1861,71 @@
         "internship",
         "focus:internship"
       ],
-      "ai_summary": "Software intern aligns with building skills, decent resume value",
+      "ai_summary": "API testing adds QA skill, modest portfolio boost",
       "action_plan": [
-        "Set up repo, read specs",
-        "Implement first feature in 1 week",
-        "Code review cycle",
-        "Deploy demo"
+        "Day1: set up API testing tools",
+        "Day2-3: run basic test cases",
+        "Week2: document bugs and fixes",
+        "Week3: present findings"
+      ]
+    },
+    {
+      "key": "f17fb784285c",
+      "title": "IBM Edufyi Industrial Training & Internship",
+      "company": "Edufyi Tech Solutions",
+      "url": "https://unstop.com/internships/ibm-edufyi-industrial-training-internship-edufyi-tech-solutions-1881149",
+      "source": "unstop",
+      "score": 6,
+      "deadline": "2027-01-05",
+      "tags": [
+        "internship",
+        "focus:internship"
+      ],
+      "ai_summary": "IBM‑linked program adds brand signal and industrial AI exposure",
+      "action_plan": [
+        "Apply with resume & project demo",
+        "Complete onboarding week",
+        "Work on assigned IBM AI task",
+        "Submit final report"
+      ]
+    },
+    {
+      "key": "9114e2c622bb",
+      "title": "Cyber Security Internship",
+      "company": "Xyron.one",
+      "url": "https://unstop.com/internships/cyber-security-internship-xyronone-1882291",
+      "source": "unstop",
+      "score": 6,
+      "deadline": "2027-01-05",
+      "tags": [
+        "internship",
+        "focus:internship"
+      ],
+      "ai_summary": "Cyber‑security skills useful for AI safety, modest prestige.",
+      "action_plan": [
+        "Read internship brief (15m)",
+        "Set up a test environment (2h)",
+        "Complete first security task (1d)"
+      ]
+    },
+    {
+      "key": "2896c7d93cfc",
+      "title": "Encepta — Software Developer Co-op",
+      "company": "Encepta",
+      "url": "https://encepta.bamboohr.com/careers/189/",
+      "source": "internships",
+      "score": 6,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "Canadian co‑op offers solid software experience, decent resume boost",
+      "action_plan": [
+        "Check Encepta eligibility (30m)",
+        "Tailor resume to highlight AI projects (2h)",
+        "Apply (1h)"
       ]
     },
     {
@@ -1640,6 +1949,26 @@
       ]
     },
     {
+      "key": "aeb4324e27ed",
+      "title": "Savannah River National Laboratory — Global Security Software Engineer ASPIRE Undergraduate Intern",
+      "company": "Savannah River National Laboratory",
+      "url": "https://ewvl.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2274",
+      "source": "internships",
+      "score": 6,
+      "deadline": null,
+      "tags": [
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "National lab offers research exposure, decent resume signal for AI security",
+      "action_plan": [
+        "Read ASPIRE intern details (20m)",
+        "Highlight security ML projects in CV (1h)",
+        "Apply (1h)"
+      ]
+    },
+    {
       "key": "97b5133c227c",
       "title": "Bosch Home Comfort — AI/ML: Foundation Models Intern",
       "company": "Bosch Home Comfort",
@@ -1657,336 +1986,6 @@
         "Research Bosch AI team (1h)",
         "Prepare CV & cover letter (2h)",
         "Submit application (30m)"
-      ]
-    },
-    {
-      "key": "e4bf5eea881f",
-      "title": "Nebius AI Builder Hackathon",
-      "company": "",
-      "url": "https://nebiusaibuilderhackathon.devpost.com/",
-      "source": "devpost",
-      "score": 6,
-      "deadline": "2027-03-11",
-      "tags": [
-        "hackathon",
-        "focus:off-topic"
-      ],
-      "ai_summary": "Hackathon can produce showcase project, moderate prestige, deadline soon.",
-      "action_plan": [
-        "Form team (1h)",
-        "Define project scope (2h)",
-        "Build MVP (1 week)"
-      ]
-    },
-    {
-      "key": "aed37f92cf77",
-      "title": "Campus Builder Internship",
-      "company": "Algobic",
-      "url": "https://unstop.com/internships/campus-builder-internship-algobic-1883137",
-      "source": "unstop",
-      "score": 6,
-      "deadline": "2027-01-06",
-      "tags": [
-        "internship",
-        "focus:internship"
-      ],
-      "ai_summary": "Builder‑focused role boosts portfolio and network, decent prestige.",
-      "action_plan": [
-        "Apply (20m)",
-        "Create campus outreach plan (2h)",
-        "Start community post (1d)"
-      ]
-    },
-    {
-      "key": "4dbfd6a2903f",
-      "title": "AI Internship",
-      "company": "ZenoTalent",
-      "url": "https://unstop.com/internships/ai-internship-zenotalent-1888492",
-      "source": "unstop",
-      "score": 6,
-      "deadline": "2027-01-07",
-      "tags": [
-        "internship",
-        "focus:internship"
-      ],
-      "ai_summary": "AI internship aligns with interests, modest prestige, but remote and low urgency",
-      "action_plan": [
-        "Day1: read internship brief (1h)",
-        "Day2: submit application (1h)",
-        "Week1: start small AI task (3h)"
-      ]
-    },
-    {
-      "key": "a0630bdcc776",
-      "title": "CodeOrCope Hackathon",
-      "company": "JustCode",
-      "url": "https://unstop.com/hackathons/codeorcope-hackathon-justcode-1887116",
-      "source": "unstop",
-      "score": 6,
-      "deadline": "2027-01-24",
-      "tags": [
-        "hackathon",
-        "focus:off-topic"
-      ],
-      "ai_summary": "Hackathon with AI product focus, paid internship prize, strong skill growth.",
-      "action_plan": [
-        "Define problem statement (1h)",
-        "Form team (1h)",
-        "Build MVP (8h)",
-        "Submit (30m)"
-      ]
-    },
-    {
-      "key": "0034a00ea50f",
-      "title": "Lockheed Martin — Software Engineer Intern - Simulation, RMS Core",
-      "company": "Lockheed Martin",
-      "url": "https://lockheedmartin.eightfold.ai/careers/job/996478289395",
-      "source": "internships",
-      "score": 6,
-      "deadline": null,
-      "tags": [
-        "internship",
-        "focus:internship",
-        "eligibility:verify"
-      ],
-      "ai_summary": "Simulation core uses AI/ML; high prestige, solid skill growth.",
-      "action_plan": [
-        "Research simulation projects (1d)",
-        "Prepare ML portfolio (2d)",
-        "Apply (1d)"
-      ]
-    },
-    {
-      "key": "15bb66fcd49b",
-      "title": "RE:RISE",
-      "company": "Great Lakes Institute of Management (GLIM), Chennai",
-      "url": "https://unstop.com/competitions/rerise-great-lakes-institute-of-management-glim-chennai-1884601",
-      "source": "unstop",
-      "score": 6,
-      "deadline": "2027-01-08",
-      "tags": [
-        "competition",
-        "focus:off-topic"
-      ],
-      "ai_summary": "Case competition on product revival, strong entrepreneurship signal",
-      "action_plan": [
-        "Read competition brief (30m)",
-        "Pick a failed AI product (1h)",
-        "Prepare analysis deck (3d)"
-      ]
-    },
-    {
-      "key": "02444e02c865",
-      "title": "AI & Data Internship | Faculty-Verified · Remote · Open Worldwide",
-      "company": "OfPeople Foundation",
-      "url": "https://unstop.com/internships/ai-internship-ofpeople-foundation-1892272",
-      "source": "unstop",
-      "score": 6,
-      "deadline": "2027-01-25",
-      "tags": [
-        "internship",
-        "focus:internship"
-      ],
-      "ai_summary": "AI‑helpdesk project matches interests; prestige moderate if completed · ⚠ verify eligibility: non‑engineering students allowed; unclear if B",
-      "action_plan": [
-        "Day1: define problem scope and data sources (2h)",
-        "Week1: prototype simple FAQ bot (5h)",
-        "Week2: test and iterate with real queries (6h)"
-      ]
-    },
-    {
-      "key": "dd71da4f241d",
-      "title": "Fishbeck — Data Science and AI/Machine Learning Intern",
-      "company": "Fishbeck",
-      "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7882675847984a01586a96a318115f&id=8a7887a8a0abfc8001a0b5c434900421",
-      "source": "internships",
-      "score": 6,
-      "deadline": null,
-      "tags": [
-        "internship",
-        "focus:internship",
-        "eligibility:verify"
-      ],
-      "ai_summary": "Data science/ML intern, good skill growth, some relevance",
-      "action_plan": [
-        "Gather ML project portfolio (2h)",
-        "Write targeted resume (1h)",
-        "Submit application (15m)"
-      ]
-    },
-    {
-      "key": "bf00ece458e2",
-      "title": "Simon-Kucher — Data Science Intern - Elevate",
-      "company": "Simon-Kucher",
-      "url": "https://simon-kucher.csod.com/ux/ats/careersite/6/requisition/4235/application?c=simon-kucher",
-      "source": "internships",
-      "score": 6,
-      "deadline": null,
-      "tags": [
-        "internship",
-        "focus:internship",
-        "eligibility:verify"
-      ],
-      "ai_summary": "Data science role at consulting firm, international exposure, decent signal",
-      "action_plan": [
-        "Research Simon-Kucher case studies (1h)",
-        "Polish resume for consulting (1h)",
-        "Apply before summer deadline (30m)"
-      ]
-    },
-    {
-      "key": "baa920b7994b",
-      "title": "Trench Group — AI & ML Developer Intern",
-      "company": "Trench Group",
-      "url": "https://trench.csod.com/ux/ats/careersite/1/requisition/1720/application?c=trench",
-      "source": "internships",
-      "score": 6,
-      "deadline": null,
-      "tags": [
-        "internship",
-        "focus:internship",
-        "eligibility:verify"
-      ],
-      "ai_summary": "AI/ML intern in Canada, adds international exposure and AI work.",
-      "action_plan": [
-        "Research Trench Group projects (1h)",
-        "Customize resume for AI/ML (2h)",
-        "Apply (30m)",
-        "Prep ML interview (1 week)"
-      ]
-    },
-    {
-      "key": "3791b7303ecb",
-      "title": "Trench Group — AI & Robotics Intern",
-      "company": "Trench Group",
-      "url": "https://trench.csod.com/ux/ats/careersite/1/requisition/1722/application?c=trench",
-      "source": "internships",
-      "score": 6,
-      "deadline": null,
-      "tags": [
-        "internship",
-        "focus:internship",
-        "eligibility:verify"
-      ],
-      "ai_summary": "AI & Robotics aligns with generative AI interests, international signal.",
-      "action_plan": [
-        "Identify robotics projects on site (1h)",
-        "Highlight relevant coursework (2h)",
-        "Submit application (30m)",
-        "Study robotics basics (1 week)"
-      ]
-    },
-    {
-      "key": "684c06125112",
-      "title": "Trench Group — AI & ML Intern",
-      "company": "Trench Group",
-      "url": "https://trench.csod.com/ux/ats/careersite/1/requisition/1759/application?c=trench",
-      "source": "internships",
-      "score": 6,
-      "deadline": null,
-      "tags": [
-        "internship",
-        "focus:internship",
-        "eligibility:verify"
-      ],
-      "ai_summary": "Winter term AI/ML intern, decent relevance, but no unique prestige.",
-      "action_plan": [
-        "Update resume with recent AI work (1h)",
-        "Apply (30m)",
-        "Prepare for technical interview (1 week)"
-      ]
-    },
-    {
-      "key": "c53b5c5fa5a8",
-      "title": "AI Internship",
-      "company": "Vortizo AI",
-      "url": "https://unstop.com/internships/ai-internship-vortizo-ai-1893798",
-      "source": "unstop",
-      "score": 6,
-      "deadline": "2027-01-09",
-      "tags": [
-        "internship",
-        "focus:internship"
-      ],
-      "ai_summary": "AI‑focused internship directly supports his AI engineering path.",
-      "action_plan": [
-        "Tailor resume to AI projects, submit, prepare a short AI demo."
-      ]
-    },
-    {
-      "key": "153067c41933",
-      "title": "Milwaukee Bucks — Digital Platforms Developer Intern",
-      "company": "Milwaukee Bucks",
-      "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=035c77cb-5b5c-4e48-b858-605ab1663076&jobId=9201893806172_38&requisitionId=9201893806172_38",
-      "source": "internships",
-      "score": 6,
-      "deadline": null,
-      "tags": [
-        "internship",
-        "focus:internship",
-        "eligibility:verify"
-      ],
-      "ai_summary": "NBA team internship high prestige, but visa uncertainty. · ⚠ verify eligibility: US work visa likely required for Indian student",
-      "action_plan": [
-        "Check visa eligibility (15m)",
-        "If eligible, prepare portfolio (2d)"
-      ]
-    },
-    {
-      "key": "3d3a8febb982",
-      "title": "Boston Public Health Commission — AI Engineer Intern",
-      "company": "Boston Public Health Commission",
-      "url": "https://myjobs.adp.com/bphccareers/cx/job-details?reqId=5001241313006",
-      "source": "internships",
-      "score": 6,
-      "deadline": null,
-      "tags": [
-        "internship",
-        "focus:internship",
-        "eligibility:verify"
-      ],
-      "ai_summary": "AI health project aligns with ML interest, adds sector diversity.",
-      "action_plan": [
-        "Find posting details, 30m; tailor cover letter, 1h; submit, 30m"
-      ]
-    },
-    {
-      "key": "edf589a6312f",
-      "title": "Robotics Platform Internship",
-      "company": "World Trade Factory",
-      "url": "https://unstop.com/internships/robotics-platform-internship-world-trade-factory-1900430",
-      "source": "unstop",
-      "score": 6,
-      "deadline": "2027-01-12",
-      "tags": [
-        "internship",
-        "focus:internship"
-      ],
-      "ai_summary": "Robotics platform builds systems, high skill growth, strong builder vibe",
-      "action_plan": [
-        "1d: read Open‑RMF docs",
-        "2d: outline adapter prototype",
-        "1w: apply with mini‑project demo"
-      ]
-    },
-    {
-      "key": "53951bbae399",
-      "title": "Woven — Software Engineer Intern - Full Stack",
-      "company": "Woven",
-      "url": "https://jobs.lever.co/woven-by-toyota/8a2a89e6-21ea-48ae-b62e-fec680b8aedd/apply",
-      "source": "internships",
-      "score": 6,
-      "deadline": null,
-      "tags": [
-        "internship",
-        "focus:internship",
-        "eligibility:verify"
-      ],
-      "ai_summary": "Woven (Toyota) offers AI‑related full‑stack work, strong international signal",
-      "action_plan": [
-        "Research Woven projects, 30m",
-        "Align CV to full‑stack AI, 45m",
-        "Submit application, 15m"
       ]
     }
   ]
