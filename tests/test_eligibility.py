@@ -442,6 +442,12 @@ from resume.eligibility import title_rules
 check("Y5. a New Grad job is not for a 2nd-year", [l for l, _ in title_rules("Machine Learning Engineer - New Grad — SambaNova", C)] == [NO]
       and [l for l, _ in title_rules("Software Engineer, University Graduate 2027", C)] == [NO])
 check("Y5b. ...an internship naming new grads still is", title_rules("Software Engineer Intern / New Grad", C) == [])
+verdicts = lambda titles: [[l for l, _ in title_rules(t, C)] for t in titles]
+check("Y6. Graduate, Early Career and full-time campus jobs are for people who finish this year",
+      verdicts(["Graduate Software Engineer", "Software Engineer, Early Career", "Campus Software Engineer (Full-Time)"]) == [[NO]] * 3,
+      verdicts(["Graduate Software Engineer", "Software Engineer, Early Career", "Campus Software Engineer (Full-Time)"]))
+ok_for_him = ["Undergraduate Research Intern", "Graduate Intern, ML", "Campus Ambassador Program", "Early Career Fellowship Program", "Software Engineer Intern", "Undergraduate Software Developer"]
+check("Y6b. ...an internship, a programme or anything for undergraduates is not ruled out by its title", verdicts(ok_for_him) == [[]] * 6, verdicts(ok_for_him))
 
 print("=" * 72)
 for name, ok, detail in R:

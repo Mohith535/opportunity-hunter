@@ -381,12 +381,12 @@
     line.appendChild(btn("Undo", function () { act(key, "undo"); line.replaceWith(row); row.open = false; }));
     row.replaceWith(line);
   }
-  function packBtn(key) {
-    var b = btn("📦 Pack", function () {
+  function packBtn(key, label) {
+    var b = btn(label, function () {
       b.disabled = true; b.textContent = "Starting…";
       api("POST", "/app/api/pack", { key: key }).then(function (r) {
         if (r.status === 200) { b.textContent = "✓ Coming"; toast("Building. It arrives in this chat in about 2 minutes"); try { tg.HapticFeedback.notificationOccurred("success"); } catch (e) {} }
-        else { b.disabled = false; b.textContent = "📦 Pack"; toast((r.body && r.body.error) || "Couldn't start it"); }
+        else { b.disabled = false; b.textContent = label; toast((r.body && r.body.error) || "Couldn't start it"); }
       });
     });
     return b;
@@ -422,7 +422,7 @@
       b.appendChild(div("sub", c.trust + (c.check ? ". " + c.check : "")));
       var a = div("acts", "");
       if (c.url) a.appendChild(btn("Open ↗", function () { openUrl(c.url); }, "primary"));
-      if (c.job) a.appendChild(packBtn(c.key));
+      if (c.build) a.appendChild(packBtn(c.key, c.build));
       a.appendChild(btn("✅ Applied", function () { did(d, c.key, "applied"); }));
       a.appendChild(btn("➕ Plan", function () { did(d, c.key, "plan"); }));
       a.appendChild(btn("⏭ Skip", function () { did(d, c.key, "skip"); }));
@@ -518,7 +518,8 @@
       box.appendChild(row(o, [[o.title.indexOf(o.company) < 0 ? o.company : ""], [(NAMES[o.kind] || o.kind).replace(/s$/, "")], ["found " + dayText(o.found)], [o.deadline ? (closed ? "closed " : "closes ") + dayText(o.deadline) : ""]], function (b, d) {
         var a = div("acts", "");
         if (o.url) a.appendChild(btn("Open ↗", function () { openUrl(o.url); }, "primary"));
-        if (/^(internship|job|fellowship)$/.test(o.kind)) a.appendChild(packBtn(o.key));
+        if (/^(internship|job|fellowship)$/.test(o.kind)) a.appendChild(packBtn(o.key, "📦 Pack"));
+        else if (!closed && /^(hackathon|contest|program|scholarship|grant|startup|ambassador)$/.test(o.kind)) a.appendChild(packBtn(o.key, "🗺 Prep"));
         a.appendChild(btn("✅ Applied", function () { did(d, o.key, "applied", o); }));
         if (!closed) a.appendChild(btn("➕ Plan", function () { did(d, o.key, "plan", o); }));
         b.appendChild(a);

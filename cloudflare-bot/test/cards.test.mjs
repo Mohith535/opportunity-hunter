@@ -1,6 +1,7 @@
 // Tests for src/cards.js — run: node test/cards.test.mjs
 import assert from "node:assert/strict";
-import { istDate, hookOf, when, card, todayScreen, pipeline, applyActs, connectNote, stuckText, ics } from "../src/cards.js";
+import { readFileSync } from "node:fs";
+import { istDate, hookOf, when, card, todayScreen, pipeline, applyActs, connectNote, stuckText, ics, buildLabel } from "../src/cards.js";
 
 let n = 0;
 const t = (name, fn) => { fn(); n++; console.log("  PASS", name); };
@@ -146,5 +147,15 @@ t("the calendar file has each planned deadline, a three-day warning and each rem
   assert.equal(odd.match(/^END:VCALENDAR/gm).length, 1);                                // a title can't end the file early
   assert.ok(odd.split("\r\n").every((l) => new TextEncoder().encode(l).length <= 75));  // RFC 5545 line length
   assert.ok(odd.includes("Café\\, Tea\\; x"));
+});
+t("a job builds a resume pack, a hackathon a prep sheet, a paper nothing", () => {
+  const c = (kind) => card({ key: "k", title: "T", kind, url: "https://x.co" }, "2027-01-01").build;
+  assert.deepEqual(["internship", "fellowship", "hackathon", "program", "research", "news", undefined].map(c), ["📦 Pack", "📦 Pack", "🗺 Prep", "🗺 Prep", "", "", ""]);
+});
+t("the bot and the app offer a prep sheet for exactly the kinds resume/prep.py builds", () => {
+  const kinds = [...readFileSync(new URL("../../resume/prep.py", import.meta.url), "utf8").match(/^KINDS = \{(.*)\}/m)[1].matchAll(/"(\w+)"/g)].map((m) => m[1]).sort();
+  for (const k of kinds) assert.equal(buildLabel(k), "🗺 Prep");
+  const app = readFileSync(new URL("../src/app.html", import.meta.url), "utf8").match(/\/\^\((hackathon\|[\w|]+)\)\$\//)[1].split("|").sort();
+  assert.deepEqual(app, kinds);
 });
 console.log(`${n}/${n} passed`);

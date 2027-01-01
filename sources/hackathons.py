@@ -13,6 +13,7 @@ makes items genuinely dump-worthy (TaskFlow path).
 import html
 import json
 import re
+from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime, timedelta, timezone
 
 import requests
@@ -185,12 +186,34 @@ def _ist_date(ts) -> date | None:
     return t.astimezone(IST).date() if t else None
 
 
+def _closing_day(ts) -> date | None:
+    """The last day he can still apply. "2 Jan 00:00" is the START of 2 January, so 1 January is the last day:
+    116 of 181 open Unstop listings closed at midnight on 1 Jan 2027, and all 8 saved ones dated
+    "1 Jan 00:00" already said FINISHED that day, when the app still read "closes today"."""
+    t = _parse_iso(str(ts or ""))
+    if t and t.tzinfo is None:
+        t = t.replace(tzinfo=IST)
+    return (t.astimezone(IST) - timedelta(minutes=1)).date() if t else None
+
+
+def _devfolio_record(slug: str) -> dict:
+    """The event's own record: description, team size, how many registered. {} when it can't be read."""
+    try:
+        r = requests.get(f"{DEVFOLIO_API}/{slug}", headers=_HEADERS, timeout=config.REQUEST_TIMEOUT)
+        return r.json() if r.ok else {}
+    except (requests.RequestException, ValueError):
+        return {}
+
+
 def fetch_devfolio() -> list[Opportunity]:
     """Hackathons on Devfolio with registration open, from its JSON API.
 
     The deadline is reg_ends_at, the day registration closes. Until 1 Jan 2027 the event's START was used:
     Innerve 11.0 read "29 Jan" while registration closed on 2 Jan, and a date that far off also lost it its
     place in the day's 40. Only page 1 was read, 20 of the 32 open that day.
+
+    The list itself says nothing about an event but "themes: No Restrictions", so Unstop's hackathons, which
+    come with a description, took every place. Each event's own record fills that in.
     """
     items: list[Opportunity] = []
     now, page, pages = datetime.now(timezone.utc), 1, 1
@@ -213,11 +236,16 @@ def fetch_devfolio() -> list[Opportunity]:
                 url=f"https://{slug}.devfolio.co" if slug else "https://devfolio.co",
                 source="devfolio",
                 description=f"hackathon | {location} | starts {starts} | themes: {themes}",
-                deadline=closes.astimezone(IST).date() if closes else starts,
+                deadline=_closing_day(closes.isoformat()) if closes else starts,
                 native_id=h.get("uuid") or slug,
                 tags=["hackathon"],
                 raw={"platform": "Devfolio", "remote": online, "location": "" if online else location},
             ))
+    with ThreadPoolExecutor(max_workers=6) as ex:
+        for it, d in zip(items, ex.map(lambda i: _devfolio_record(i.url.split("//")[1].split(".")[0]), items)):
+            lo, hi, n = d.get("team_min"), d.get("team_size"), d.get("participants_count")
+            extra = [f"Team size: {lo or 1}-{hi}" if hi else "", f"{n:,} registered" if isinstance(n, int) and n else "", _strip(d.get("desc"))[:500]]
+            it.description = " | ".join([it.description.removesuffix(" | themes: No Restrictions"), *filter(None, extra)])
     return items
 
 
@@ -361,7 +389,7 @@ def _unstop_deadline(o: dict):
         if not raw:
             continue
         try:
-            return datetime.fromisoformat(str(raw)).date()
+            return _closing_day(datetime.fromisoformat(str(raw)).isoformat())
         except (ValueError, TypeError):
             continue
     return None

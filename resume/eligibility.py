@@ -355,8 +355,9 @@ def title_rules(title: str, c: Candidate) -> list[tuple[str, str]]:
     if _SENIOR.search(t) and not _STUDENT_TITLE.search(t):
         return [(NO, f"a senior role ({_SENIOR.search(t).group(1)}) — it expects years of experience")]
     # "Machine Learning Engineer - New Grad" (SambaNova, 1 Jan 2027) is a full-time job for someone who has finished.
-    if re.search(r"\bnew[- ]?grad(?:uate)?s?\b|\b(?:university|recent) grad(?:uate)?s?\b", t, re.I) and \
-            not re.search(r"\bintern(?:ship)?\b|\bco-?op\b", t, re.I) and date.today().year < c.grad_year - 1:
+    # So is "Graduate Software Engineer (2027)" (IMC) or "Campus Systems Engineer (Full-Time)" (Jump), the same day.
+    if re.search(r"\bgrad(?:uate)?s?\b(?! (?:student|school))|\bearly[- ]career\b|\bcampus\b.*\bfull[- ]time\b", t, re.I) and \
+            not re.search(r"\bintern(?:ship)?s?\b|\bco-?op\b|\bstudents?\b|\bprogram|\bfellow|\bundergrad", t, re.I) and date.today().year < c.grad_year - 1:
         return [(NO, f"a full-time job for new graduates; you graduate {c.grad_year}")]
     # The big-company boards (21 Oct) name the degree in the title: "Software Engineering PhD Intern"
     # (Google), "AI/ML Software Engineer Intern (… - Masters - …)" (EA). He is in a bachelor's.

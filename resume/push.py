@@ -296,6 +296,27 @@ def pack_one(item: dict, score: int, profile: dict, dry: bool = False, requested
     return "sent"
 
 
+def prep_one(item: dict, profile: dict, dry: bool = False) -> str:
+    """A prep sheet (resume/prep.py) for what needs no resume: a hackathon, a contest, a program."""
+    from . import prep  # noqa: PLC0415
+    from .apply import APPLICATIONS_DIR, _slug, eligibility_of, fetch_full_jd  # noqa: PLC0415
+    full = fetch_full_jd(item)
+    md, caption = prep.build(item, full, eligibility_of(item, full), profile)
+    out = APPLICATIONS_DIR / _slug("prep", item.get("title", ""), date.today().isoformat())
+    out.mkdir(parents=True, exist_ok=True)
+    (out / "prep.md").write_text(md, encoding="utf-8")
+    if dry:
+        print("[push] built a prep sheet" + ("" if config.PUBLIC_LOGS else f": {out / 'prep.md'}\n{caption}"))
+        return "built"
+    sent: list = []
+    if _send_document(out / "prep.md", f"{out.name}.md", html.escape(caption), buttons(item, {}), record=sent) is None:
+        print("[push] could not send the prep sheet")
+        return "failed"
+    record_pack(item, out.name, sent)
+    print("[push] sent a prep sheet")
+    return "sent"
+
+
 def record_pack(item: dict, slug: str, files: list[dict]) -> bool:
     """Tell the bot which Telegram files make up this pack, so `py -m resume.sync` on the laptop can
     put them in applications/<slug>/. His words, 4 Oct: "when I went back to the application folders
@@ -400,7 +421,12 @@ def run_key(key: str, dry: bool = False) -> int:
         if not dry:
             _send_text("📦 Couldn't build that pack: the item is no longer in recent history.")
         return 0
-    return 1 if pack_one(item, rescore(item), profile, dry, requested=True) in ("sent", "built") else 0
+    from filters import focus  # noqa: PLC0415
+    from . import prep  # noqa: PLC0415
+    from .apply import _as_opp  # noqa: PLC0415
+    done = (prep_one(item, profile, dry) if focus.kind_of(_as_opp(item)) in prep.KINDS
+            else pack_one(item, rescore(item), profile, dry, requested=True))
+    return 1 if done in ("sent", "built") else 0
 
 def run(n: int = DEFAULT_N, min_score: int = DEFAULT_MIN_SCORE, dry: bool = False,
         any_day: bool = False) -> int:
