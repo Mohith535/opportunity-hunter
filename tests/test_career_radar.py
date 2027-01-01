@@ -392,6 +392,22 @@ check("11f. Unstop: the organiser is the item's company, and lands in history's 
       us[0].raw["company"] == "Zenotalent" and us[0].to_dict()["facts"]["company"] == "Zenotalent"
       and "company" not in (us[1].to_dict().get("facts") or {}), [u.raw.get("company") for u in us])
 
+# ── a round that closed last month is closed, whatever the calendar year (UTRIP, 25 Dec 2026 → 1 Jan 2027) ──
+import json as _json, tempfile as _tf  # noqa: E401,E402
+from datetime import date as _d, timedelta as _td  # noqa: E402
+from pathlib import Path as _P  # noqa: E402
+from sources import programs as _prog  # noqa: E402
+_keep, _prog.PROGRAMS_FILE = _prog.PROGRAMS_FILE, _P(_tf.mkdtemp()) / "p.json"
+try:
+    _month = _prog._MONTH_ABBR[_d.today().month - 1]
+    _prog.PROGRAMS_FILE.write_text(_json.dumps([{"title": n, "url": "u", "window": f"~{_month}", "round_closed": (_d.today() - _td(days=k)).isoformat()}
+                                                for n, k in (("just", 7), ("lastyear", 340))]), encoding="utf-8")
+    _got = {o.title: o.tags[-1] for o in _prog.fetch()}
+    check("R1. closed a week ago = closed; closed 11 months ago = this year's window is open",
+          _got == {"just": "round-closed", "lastyear": "in-season"}, str(_got))
+finally:
+    _prog.PROGRAMS_FILE = _keep
+
 print("=" * 72)
 for name, ok, detail in R:
     print(f"  {'PASS' if ok else 'FAIL'}  {name}" + (f"   [{detail}]" if detail and not ok else ""))

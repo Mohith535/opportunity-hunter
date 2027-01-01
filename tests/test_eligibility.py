@@ -434,6 +434,11 @@ check("12c. 'onsite interviews' and 'our office is in Mumbai' are not attendance
       and not attendance_rule("Fully remote. Our office is in Mumbai.", "Remote", None))
 check("12d. an office job saying 'hybrid' is not a mismatch", not attendance_rule("A hybrid role.", "Mumbai", None))
 
+from resume.eligibility import title_rules
+check("Y5. a New Grad job is not for a 2nd-year", [l for l, _ in title_rules("Machine Learning Engineer - New Grad — SambaNova", C)] == [NO]
+      and [l for l, _ in title_rules("Software Engineer, University Graduate 2027", C)] == [NO])
+check("Y5b. ...an internship naming new grads still is", title_rules("Software Engineer Intern / New Grad", C) == [])
+
 print("=" * 72)
 for name, ok, detail in R:
     print(f"  {'PASS' if ok else 'FAIL'}  {name}" + (f"   [{detail}]" if detail and not ok else ""))

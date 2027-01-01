@@ -114,7 +114,9 @@ def fetch() -> list[Opportunity]:
         # exact kind of false urgency that teaches you to ignore your own alerts.
         months = _window_months(window or "")
         closed = _parse_deadline(p.get("round_closed"))
-        this_round_over = bool(closed and closed <= today and closed.year == today.year)
+        # 270 days, not "this calendar year": UTRIP closed 25 Dec 2026 and read as open on 1 Jan 2027. A yearly
+        # window opens again about 11 months after it closed.
+        this_round_over = bool(closed and 0 <= (today - closed).days < 270)
         status = ""
         if not deadline and months:
             if today.month in months and not this_round_over:
