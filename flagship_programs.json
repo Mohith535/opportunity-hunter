@@ -9,12 +9,12 @@
  ],
  "programs": [
   {
-   "id": "gsoc",
-   "title": "Google Summer of Code (GSoC)",
+   "id": "gsoc-2027",
+   "title": "Google Summer of Code (GSoC) 2027",
    "org": "Google",
    "url": "https://summerofcode.withgoogle.com/",
-   "deadline": null,
-   "window": "Org list ~Feb, applications ~Mar-Apr",
+   "deadline": "2027-03-30",
+   "window": "Org list 18 Feb, applications 15-30 March 2027",
    "tags": [
     "program",
     "internship",
@@ -22,7 +22,7 @@
     "google",
     "remote"
    ],
-   "description": "Global remote open-source program with a stipend. Contribute to a major org over the summer. Elite resume credential for an AI/ML builder. Applications typically open March-April; org list lands in February."
+   "description": "Global remote open-source program with a stipend. Contribute to a major org over the summer. Elite resume credential for an AI/ML builder. Official timeline (read 1 Jan 2027): organisations are published 18 February, applications run 15-30 March, results 29 April. Stipend for India: $750 small, $1,500 medium, $3,000 large project. Proposals are judged by the organisation, so start contributing before applications open."
   },
   {
    "id": "outreachy",
@@ -870,14 +870,14 @@
    "org": "IIT Kanpur",
    "url": "https://surge.iitk.ac.in/",
    "deadline": null,
-   "window": "Registration ~Feb (2026 cycle: 2-22 Feb); internship May-July",
+   "window": "Once a year; students of other colleges only in semester 5 or 6",
    "tags": [
     "research",
     "internship",
     "india",
     "iit"
    ],
-   "description": "A two-month summer research internship at IIT Kanpur. Funding depends on the category: institute-funded, mentor-funded or self-funded (self-funded gets nothing) — read the 2027 notice before counting on a stipend. 2027 dates not announced as of 22 Oct 2026."
+   "description": "A two-month summer research internship at IIT Kanpur. Funding depends on the category: institute-funded, mentor-funded or self-funded (self-funded gets nothing) — read the 2027 notice before counting on a stipend. Official page (read 1 Jan 2027): B.Tech students of other colleges must be in semester V or VI with CPI 6.0+; Rs 750 to apply, Rs 4,000 if selected, Rs 16,000 stipend."
   },
   {
    "id": "iitgn-srip",
@@ -895,6 +895,71 @@
     "stipend"
    ],
    "description": "Eight-plus weeks of research at IIT Gandhinagar; 1st-3rd year undergraduates were encouraged to apply in 2026, at Rs 2,000 a week (a Rs 50,000 award for the best). 2027 dates not announced as of 22 Oct 2026."
+  },
+  {
+   "id": "riscv-mentorship-spring-2027",
+   "title": "RISC-V Mentorship, Spring 2027 (Linux Foundation LFX)",
+   "org": "RISC-V International",
+   "url": "https://riscv.org/community/mentorship/",
+   "deadline": "2027-02-07",
+   "window": "Applications 8 January - 7 February 2027; runs 1 March - 31 May",
+   "tags": [
+    "program",
+    "internship",
+    "open source",
+    "remote",
+    "stipend"
+   ],
+   "description": "Remote, mentored open-source work on RISC-V projects through LFX Mentorship; the first mentee selected for a project is paid, further mentees may not be. Official page read 1 Jan 2027. Other Linux Foundation projects list spring mentorships on LFX around the same time."
+  },
+  {
+   "id": "epfl-summer",
+   "title": "Summer@EPFL - computer science research fellowship (Switzerland)",
+   "org": "EPFL School of Computer and Communication Sciences",
+   "url": "https://summer.epfl.ch/",
+   "deadline": null,
+   "window": "Applications ~Nov (next deadline 28 November 2027)",
+   "round_closed": "2026-11-29",
+   "tags": [
+    "research",
+    "internship",
+    "fellowship",
+    "international",
+    "paid"
+   ],
+   "description": "Two to three months in an EPFL computer science lab. CHF 1,800 a month and travel costs refunded. For BTech/BSc students from their 2nd year, and master's students. Official page read 1 Jan 2027: the deadline is the Sunday closest to 1 December."
+  },
+  {
+   "id": "utrip-tokyo",
+   "title": "UTRIP - University of Tokyo Research Internship Program",
+   "org": "University of Tokyo, Graduate School of Science",
+   "url": "https://www.s.u-tokyo.ac.jp/en/utrip/",
+   "deadline": null,
+   "window": "Applications ~Nov-Dec (2027 round: 12 Nov - 25 Dec 2026)",
+   "round_closed": "2026-12-25",
+   "tags": [
+    "research",
+    "internship",
+    "international",
+    "japan"
+   ],
+   "description": "Summer research in Tokyo for undergraduates outside Japan who have finished at least one full year of their degree. Needs a recommendation by the same deadline. Official page read 1 Jan 2027."
+  },
+  {
+   "id": "summer-of-bitcoin",
+   "title": "Summer of Bitcoin",
+   "org": "Summer of Bitcoin",
+   "url": "https://www.summerofbitcoin.org/",
+   "deadline": null,
+   "window": "Applications ~Feb (2026 round closed 15 Feb)",
+   "tags": [
+    "program",
+    "internship",
+    "open source",
+    "remote",
+    "stipend"
+   ],
+   "description": "A 12-week, full-time open-source summer internship for university students, paid in bitcoin; the amount depends on the country. 2027 dates not announced as of 1 Jan 2027."
   }
  ]
 }

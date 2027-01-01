@@ -254,6 +254,18 @@ check("45. without open_to_relocate the old miss still applies",
       any("not on your list" in w for w, _ in target.reasons(pune)))
 clear_target()
 
+
+# ── a date that has passed (1 Jan 2027) ── his was 5 Dec 2026: from 6 Dec all 1,077 listings with a deadline lost
+# 3 points for closing "after your date", while US internships, which carry no deadline, lost nothing.
+set_target(by=(date.today() - timedelta(days=1)).isoformat(), locations=[], min_pay_per_month=0)
+check("P1. a passed date stops penalising deadlines", target.adjustment(intern(deadline=SOON)) == 0,
+      str(target.reasons(intern(deadline=SOON))))
+check("P2. ...and the digest asks for a new one", "passed" in target.date_passed())
+set_target(by=date.today().isoformat(), locations=[], min_pay_per_month=0)
+check("P3. today is not passed", target.adjustment(intern(deadline=SOON)) == -3 and not target.date_passed())
+clear_target()
+check("P4. no target, nothing to ask", target.date_passed() == "")
+
 print("=" * 72)
 for name, ok, detail in R:
     print(f"  {'PASS' if ok else 'FAIL'}  {name}" + (f"   [{detail}]" if detail and not ok else ""))

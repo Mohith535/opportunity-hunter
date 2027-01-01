@@ -121,11 +121,10 @@ try:
               (out, slept, [u for u, _ in got]))
 
         slept.clear()
-        L.requests.post, got = script(_H(429, headers={"retry-after": "1"}), _H(429, headers={"retry-after": "1"}),
-                                      _H(200, "LINE: from openrouter."))
+        L.requests.post, got = script(*[_H(429, headers={"retry-after": "1"})] * 4, _H(200, "LINE: from openrouter."))
         out = L.complete("p")
-        check("10. one wait only: a second 429 moves on to the next provider",
-              out == "LINE: from openrouter." and [u[:9] for u, _ in got] == ["https://g"] * 2 + ["https://o"],
+        check("10. three waits, then the next provider (1 Jan 2027: one wait still lost 1 batch in 7)",
+              out == "LINE: from openrouter." and [u[:9] for u, _ in got] == ["https://g"] * 4 + ["https://o"] and slept == [1.0] * 3,
               [u for u, _ in got])
 
         slept.clear()
@@ -163,6 +162,19 @@ try:
         L.time.sleep = _old_sleep
 finally:
     L.requests.post, config.active_llm_providers, config.USE_LLM_SCORING = _old_post, _old_prov, _old_use
+
+from models import Opportunity  # noqa: E402
+_posting = ("**About Karya** " + "Karya builds better AI for the Global Majority. " * 30 + "\n## About the Role:\nYou will build and run "
+            "evaluations of AI models. " + "Strong Python. " * 40)
+_o = Opportunity("Research Engineering Intern, AI Evaluations — Karya", "https://x", "ats", "Karya | Bengaluru, India | via Greenhouse")
+check("16. without the posting the model sees the listing line only", L._item_payload(0, _o)["description"] == _o.description)
+_o.raw["role_text"] = L.role_text(_posting)
+check("17. with it, the model reads what the job is, not the company's story",
+      "build and run evaluations" in L._item_payload(0, _o)["description"][:140] and "Global Majority" not in _o.raw["role_text"],
+      L._item_payload(0, _o)["description"][:160])
+check("18. the posting text never reaches history (data/ is public, and it is long)", "role_text" not in str(_o.to_dict()))
+check("19. a posting without headings still gives its start", L.role_text("We need a backend intern who writes Python.") ==
+      "We need a backend intern who writes Python.")
 
 print("=" * 72)
 for name, ok, detail in R:

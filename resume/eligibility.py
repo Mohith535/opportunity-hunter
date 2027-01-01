@@ -127,6 +127,43 @@ def _sentences(text: str) -> list[str]:
     return [s.strip() for s in re.split(r"(?<=[.;!?])\s+|\n+", text or "") if s.strip()]
 
 
+# "Pre-final year" is the 3rd of a 4-year B.Tech. Until 1 Jan 2027 it was listed as good news for a 2nd-year.
+_ORD = {"1st": 1, "first": 1, "2nd": 2, "second": 2, "3rd": 3, "third": 3, "prefinal": 3, "penultimate": 3,
+        "4th": 4, "fourth": 4, "final": 4}
+_ORD_RE = r"(?:1st|first|2nd|second|3rd|third|4th|fourth|pre[- ]?final|pen-?ultimate|final)"
+_YEARS_RE = re.compile(rf"\b{_ORD_RE}(?:(?:[\s-]*years?)?\s*(?:,|/|&|\band\b|\bor\b|\bto\b|\bthrough\b|–|-|\s)+{_ORD_RE})*"
+                       r"[\s-]*years?\b", re.I)
+_US_YEARS = {r"freshm[ae]n": 1, r"sophomores?": 2, r"rising juniors?": 2, r"junior year|rising seniors?": 3,
+             r"senior year": 4}
+
+
+def year_rules(text: str, study_year: int) -> list[tuple[str, str]]:
+    """Which years of study a posting names, against his. Only a sentence about students counts ("for the third
+    year in a row" is not a rule), and a year that is merely preferred is not one either.
+    ponytail: semesters ("V/VI sem") are not read; add them when a feed that carries them turns up."""
+    named: set[int] = set()
+    for s in _sentences(text):
+        sl = s.lower()
+        if not re.search(r"student|undergrad|bachelor|b\.?\s?tech|b\.?e\b|degree|enrol|pursuing|eligib|apply", sl) or \
+                re.search(r"in a row|consecutive|prefer|ideally|(?:complet|finish)\w* (?:\w+ ){0,4}(?:first|1st)|year of (?:our|the|this|operat)", sl):
+            continue
+        for m in _YEARS_RE.finditer(sl):
+            got = [_ORD[re.sub(r"[\s-]", "", w)] for w in re.findall(_ORD_RE, m.group(0))]
+            before, after = sl[max(0, m.start() - 12):m.start()], sl[m.end():m.end() + 14]
+            if re.search(r"(?:from|at least|minimum|min\.?)\s*(?:the |their )?$", before) or \
+                    re.match(r"\s*(?:\+|onwards?|(?:or|and) (?:above|higher|later|beyond|up))", after):
+                got += range(min(got), 5)
+            elif len(got) > 1 and re.search(r"\bto\b|through|–|(?:st|nd|rd|th)-", m.group(0)):
+                got += range(min(got), max(got) + 1)
+            named.update(got)
+        named.update(y for rx, y in _US_YEARS.items() if re.search(rf"\b(?:{rx})\b", sl))
+    if study_year in named:
+        return [(YES, f"open to your year of study (year {study_year})")]
+    if named and min(named) > study_year:
+        return [(NO, f"wants year {min(named)} students{' or later' if min(named) < 4 else ''}; you are in year {study_year}")]
+    return []
+
+
 def text_rules(text: str, c: Candidate) -> list[tuple[str, str]]:
     out: list[tuple[str, str]] = []
     low = (text or "").lower()
@@ -142,11 +179,10 @@ def text_rules(text: str, c: Candidate) -> list[tuple[str, str]]:
                 elif c.grad_year in years:
                     out.append((YES, f"graduation {c.grad_year} is accepted"))
 
-    if re.search(r"\b(junior year|rising senior|senior year|final[- ]year|penultimate year|"
-                 r"final internship before graduating)\b", low) and c.study_year <= 2:
+    out += year_rules(text, c.study_year)
+    if "final internship before graduating" in low and c.study_year <= 2:
         out.append((NO, f"wants a junior/final-year student; you are in year {c.study_year}"))
-    if re.search(r"\b(first[- ]or second[- ]year|freshman|sophomore|1st or 2nd year|first[- ]year or "
-                 r"second[- ]year|early[- ]career students?|pre-final year)\b", low) and c.study_year <= 2:
+    if re.search(r"\bearly[- ]career students?\b", low) and c.study_year <= 2:
         out.append((YES, f"open to early-year students like you (year {c.study_year})"))
 
     if re.search(r"\b(pursuing a ph\.?d|phd (student|candidate|intern)|doctoral)\b", low) and \
@@ -311,6 +347,10 @@ def title_rules(title: str, c: Candidate) -> list[tuple[str, str]]:
     t = title or ""
     if _SENIOR.search(t) and not _STUDENT_TITLE.search(t):
         return [(NO, f"a senior role ({_SENIOR.search(t).group(1)}) — it expects years of experience")]
+    # "Machine Learning Engineer - New Grad" (SambaNova, 1 Jan 2027) is a full-time job for someone who has finished.
+    if re.search(r"\bnew[- ]?grad(?:uate)?s?\b|\b(?:university|recent) grad(?:uate)?s?\b", t, re.I) and \
+            not re.search(r"\bintern(?:ship)?\b|\bco-?op\b", t, re.I) and date.today().year < c.grad_year - 1:
+        return [(NO, f"a full-time job for new graduates; you graduate {c.grad_year}")]
     # The big-company boards (21 Oct) name the degree in the title: "Software Engineering PhD Intern"
     # (Google), "AI/ML Software Engineer Intern (… - Masters - …)" (EA). He is in a bachelor's.
     if c.degree == "bachelor" and not re.search(r"bachelor|undergrad|b\.?tech|b\.?s\.?\b|or master|/master", t, re.I):

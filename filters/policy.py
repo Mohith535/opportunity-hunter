@@ -18,13 +18,21 @@ class Decision:
     dump_to_taskflow: bool  # auto-create a TaskFlow task?
 
 
-def effective_score(item) -> int:
-    """The score decisions are based on.
+def blend(ai: int, rule: int) -> int:
+    """Two parts model, one part rules. The model alone threw away his target (cities, pay floor, role lists), which
+    only the rule score knows. Marked against his 50 answers on 1 Jan 2027, over five model runs: model alone agreed
+    with him 64-83% of the time, this 77-87%, better in all five. With the rule scorer as it was BEFORE his answers
+    (the fair check): 66-87%, better in four of the five.
+    Rounded down, so a middling job is not lifted to HIGH by keywords. A 0-2 stays: that is the model saying
+    "not eligible" or the fee check saying "pay to work", which no keyword may undo."""
+    if ai < 0:
+        return rule
+    return ai if ai <= 2 else (2 * ai + rule) // 3
 
-    Phase 1: rule-based score. Phase 2: prefer item.ai_score when it's been
-    computed (>= 0). This is the single switch-over point.
-    """
-    base = item.ai_score if item.ai_score >= 0 else item.score
+
+def effective_score(item) -> int:
+    """The score decisions are based on: the model's and the rules' together, or the rules' when no model read it."""
+    base = blend(item.ai_score, item.score)
     if not getattr(config, "LEDGER_ENABLED", False):
         return base
     # Phase 3: nudge by how useful this source has actually proven to be. Bounded to +/-1 so a

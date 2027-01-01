@@ -336,14 +336,23 @@ def reasons(item) -> list[tuple[str, int]]:
 
     # ── time ── only the penalty. No bonus: scorer.py already rewards a near deadline, and
     # paying for it twice handed a free +2 to everything with a date on it.
+    # A date already behind us says nothing about a listing: every open deadline is after it. His was 5 Dec
+    # 2026, and from 6 Dec all 1,077 listings with a deadline lost 3 points while dateless US ones lost none.
     by = deadline_by()
     dl = getattr(item, "deadline", None)
-    if by and isinstance(dl, (date, datetime)):
+    if by and by >= date.today() and isinstance(dl, (date, datetime)):
         dl = dl.date() if isinstance(dl, datetime) else dl
         if dl > by:
             out.append((f"closes {dl}, after your {by} date", w["too_late"]))
 
     return out
+
+
+def date_passed() -> str:
+    """A line for the digest once his date is behind him, or "": a goal nobody renews quietly stops aiming."""
+    by = deadline_by()
+    return (f"⏰ Your target date ({by:%d %b %Y}) has passed. Set a new one: OPH → Target."
+            if by and by < date.today() else "")
 
 
 def adjustment(item) -> int:

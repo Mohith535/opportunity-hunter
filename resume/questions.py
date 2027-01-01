@@ -139,7 +139,7 @@ def answer(q: str, profile: dict, match_rows: list | None = None, options: list 
     if re.search(r"salary|compensation|stipend|expected pay|ctc", low):
         return "YOU DECIDE — your target floor is in hunt_target.json.", "a number only you should give"
     if re.search(r"\bwhy\b|interest|motivat|excite", low) and match_rows:
-        asks = [(l, ev, p) for _, l, ev, p in match_rows if ev and not ev.startswith("(skills")][:2]
+        asks = [(l, ev, p) for _, l, ev, p in match_rows if ev and not ev.startswith("(")][:2]
         if asks:
             what = " and ".join(f"“{l.rstrip('.')}”" for l, _, _ in asks)
             return (f"DRAFT — make it yours: it asks for {what}, which is the work I already do — "

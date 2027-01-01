@@ -10,7 +10,7 @@ import re
 from datetime import date
 
 import config
-from filters import focus
+from filters import focus, target
 
 _INTEREST_RE = [re.compile(r"\b" + re.escape(k.lower()) + r"\b") for k in config.INTERESTS]
 _COMPANY_RE = [re.compile(r"\b" + re.escape(k.lower()) + r"\b") for k in config.KNOWN_COMPANIES]
@@ -75,6 +75,20 @@ _OFF_DOMAIN_STRONG = re.compile(
 # remote, student, stipend). At 4 a Video Editor internship still outranked a real hackathon.
 OFF_DOMAIN_PENALTY = 6
 
+# A JOB whose title names no technical role scores 3 at most (1 Jan 2027). The off-domain list above can only name
+# what it has met: "Human Resource", "Lead Generation", "Medical Representative" and "Campus Relations" Internship
+# all reached 9-10 on remote + deadline + stipend alone, and took 222 of the 374 Unstop jobs the model read after
+# 6 Dec. So for jobs the question is turned round: does the title name work a CSE student would do? _TECH_ROLE_RE is
+# for titles that do so without a _DOMAIN_RE word; his own role list (hunt_target.json) counts too.
+NO_ROLE_CAP = 3
+_TECH_ROLE_RE = re.compile(
+    r"\b(tech|technology|technical|scien(?:ce|ces|tist|tists)|research(?:er)?|intelligence|automation|informatics|"
+    r"bioinformatics|data|analytics|security|sde|swe|sdet|qa|test(?:er|ing)|ui|ux|hci|web|website|mobile|"
+    r"cto['’]?s?|hpc|gpu|firmware|hardware|vlsi|fpga|semiconductor|network engineer|systems?|"
+    r"infrastructure|platform|product (?:manage(?:r|ment)|develop(?:er|ment)|analyst|design(?:er)?|intern(?:ship)?)|"
+    r"quant(?:itative)?|hiring (?:drive|challenge)|fellow(?:ship)?|artif\w+ int\w+|"      # "Artifical Inteligence Internship" is real
+    r"cyber|threat|infosec|penetration)\b", re.I)
+
 # Kinds that count as a genuine opportunity for a CSE/AI student. Ranking BETWEEN them is
 # FOCUS's job, not this list's — all this does is stop a kind being punished for its naming.
 OPPORTUNITY_KINDS = {"hackathon", "fellowship", "grant", "ambassador",
@@ -138,6 +152,11 @@ def score_item(item, today: date | None = None) -> int:
         score += 1   # domain only in the body: weaker evidence, smaller credit
     if forced_off or (_OFF_DOMAIN_RE.search(title) and not title_domain):
         score -= OFF_DOMAIN_PENALTY
+
+    # "programs" is a hand-picked list (GSoC, STEP, MLH...): chosen already, whatever the title says.
+    if item.source != "programs" and focus.kind_of(item) in target.EMPLOYMENT_KINDS and not title_domain and not _TECH_ROLE_RE.search(title) \
+            and (target.role_of(item) or ("avoid",))[0] == "avoid":
+        score = min(score, NO_ROLE_CAP)
 
     return max(0, min(score, 10))
 

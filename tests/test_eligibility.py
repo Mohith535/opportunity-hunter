@@ -434,9 +434,34 @@ check("12c. 'onsite interviews' and 'our office is in Mumbai' are not attendance
       and not attendance_rule("Fully remote. Our office is in Mumbai.", "Remote", None))
 check("12d. an office job saying 'hybrid' is not a mismatch", not attendance_rule("A hybrid role.", "Mumbai", None))
 
+from resume.eligibility import title_rules
+check("Y5. a New Grad job is not for a 2nd-year", [l for l, _ in title_rules("Machine Learning Engineer - New Grad — SambaNova", C)] == [NO]
+      and [l for l, _ in title_rules("Software Engineer, University Graduate 2027", C)] == [NO])
+check("Y5b. ...an internship naming new grads still is", title_rules("Software Engineer Intern / New Grad", C) == [])
+
 print("=" * 72)
 for name, ok, detail in R:
     print(f"  {'PASS' if ok else 'FAIL'}  {name}" + (f"   [{detail}]" if detail and not ok else ""))
+# ── year of study (1 Jan 2027) ── "pre-final year" said ✅ to a 2nd-year, and "3rd year" was not read at all:
+# Snowflake Berlin ("from 3rd year Bachelor") passed the check. Fixed years here: study_year moves every July.
+from resume.eligibility import year_rules
+def yr(text, year=2):
+    return [lvl for lvl, _ in year_rules(text, year)]
+for t in ("Open to pre-final year B.Tech students.", "We hire students in their penultimate year of study.",
+          "Must be actively enrolled in a university program (from 3rd year Bachelor up to Master's levels).",
+          "Eligibility: 3rd and final year undergraduates only", "B.E/B.Tech students in third or fourth year can apply",
+          "Students in 3rd year or above", "For rising seniors enrolled in a CS degree"):
+    check(f"Y1. not for a 2nd-year: {t[:50]}", yr(t) == [NO], str(year_rules(t, 2)))
+for t in ("Open to 2nd, 3rd and final year B.Tech students", "Students from second year to final year may apply",
+          "Undergraduate students in first or second year", "2nd year onwards, any engineering degree",
+          "1st-3rd year undergraduates were encouraged to apply", "For rising juniors pursuing a BS degree"):
+    check(f"Y2. open to a 2nd-year: {t[:50]}", yr(t) == [YES], str(year_rules(t, 2)))
+for t in ("For the third year in a row we were named a great place to work for students.",
+          "This is the 3rd year of our student hackathon.", "Final-year students preferred; all students welcome.",
+          "Applicants must have completed the first year of their degree.", "Our third year of operation"):
+    check(f"Y3. not a rule: {t[:50]}", yr(t) == [], str(year_rules(t, 2)))
+check("Y4. the same pre-final posting opens up once he is in 3rd year", yr("Open to pre-final year B.Tech students.", 3) == [YES])
+
 print("=" * 72)
 passed = sum(1 for _, ok, _ in R if ok)
 print(f"{passed}/{len(R)} passed")

@@ -37,7 +37,7 @@ CAPABILITIES: list[tuple[str, str, str]] = [
      r"benchmarked my own thesis|refuted"),
     ("creative", r"creative|innovat|novel ideas|out of the box", r"not one lets you|instead of deleting|sealed"),
     ("backend", r"backend|back-end|server|distributed|infrastructure|cloud", r"always-on|cloudflare worker|aws lambda"),
-    ("ml", r"machine learning|\bml\b|deep learning|\bmodels?\b|\bllms?\b", r"benchmark|accuracy|escalation"),
+    ("ml", r"machine learning|\bml\b|deep learning|\bmodels?\b(?! serving)|\bllms?\b", r"benchmark|accuracy|escalation"),
     ("security", r"secur|privacy|encrypt|governance|compliance", r"sealed|public key|risk tiers|prompt-injection"),
     ("product", r"designers|product managers?|players?\b|user experience|\bux\b|customers?",
      r"mini app|rescue, not punishment|stranger on any device"),
@@ -49,9 +49,17 @@ _WEIGHT = {"agentic": 3, "performance": 3, "dsa": 3, "games": 2, "rest": 2, "ml"
 # Headings that introduce asks: 0 qualifications, 1 bonus, 2 duties. A qualification is about the
 # candidate, so it is answered first; a duty describes the job.
 _SECTIONS = [(r"qualifications?|requirements?|what you (need|bring|have)|must have|who you are|you have", 0),
-             (r"bonus|nice to have|preferred|plus\b|good to have", 1),
+             (r"bonus|nice to have|preferred|plus\b|good to have|differentiators?", 1),
              (r"responsibilit|what you('ll| will) do|you will|day to day|key duties", 2)]
-_STOP_SECTION = r"about (us|electronic|the company)|benefits|what this opportunity provides|equal opportunity|perks"
+_STOP_SECTION = r"about (us|electronic|the company)|benefits|what this opportunity provides|equal opportunity|perks|" \
+                r"submission guidelines|screening notice|how to apply|mindset"
+# Lines no candidate can answer. Karya's "without regard to race…" was "shown" by a Flappy Bird clone (1 Jan 2027).
+_BOILERPLATE = re.compile(r"equal opportunity|without regard to|applicants? will (?:be|receive)|application form|"
+                          r"review applications", re.I)
+# An ask about education is answered by his degree, never by a project: Karya's "Currently pursuing a Bachelor's…"
+# opened the cover letter with a benchmark story.
+_DEGREE = re.compile(r"\b(?:pursuing|enrolled|completed)\b.{0,40}\b(?:bachelor|master|b\.?\s?tech|b\.?\s?[se]\b|m\.?\s?s\b|ph\.?\s?d|"
+                     r"degree|undergraduate)|\b(?:bachelor|master)['’]?s?(?: degree)? in\b", re.I)
 # Headings that start prose ABOUT the company or the role. EA's posting opens with "Description &
 # Requirements" and then studio blurb; read as requirements, "Our teams are player-focused" became an ask.
 _NEUTRAL = r"description|overview|our team|who we are|general information|about the (role|team)|the studio"
@@ -68,8 +76,8 @@ def requirement_lines(jd: str, packet_req: dict | None = None) -> list[tuple[int
             return out
     out, prio = [], None
     for raw in (jd or "").splitlines():
-        s = raw.strip().lstrip("-*•·–— ").strip()
-        if not s:
+        s = raw.strip().strip("*").lstrip("-*•·–— ").strip()
+        if not s or _BOILERPLATE.search(s):
             continue
         low = s.lower()
         if len(s) <= 60 and not s.endswith("."):
@@ -190,6 +198,16 @@ def _skill_cover(line: str, profile: dict) -> str:
     return ", ".join(hits)
 
 
+def _degree_cover(line: str, profile: dict) -> str:
+    """"(studying: …)" when the ask accepts a bachelor's student, "" when it wants only a higher degree."""
+    if not re.search(r"bachelor|undergrad|b\.?\s?tech|\bb\.?\s?[se]\b|\bdegree\b", re.sub(r"master['’]?s? degree", "", line, flags=re.I), re.I):
+        return ""
+    for e in profile.get("education") or []:
+        if re.search(r"b\.?\s?tech|bachelor", e.get("studyType") or "", re.I):
+            return f"(studying: {e['studyType'].replace(' — ', ' ')}, {e.get('startDate', '')}–{e.get('endDate', '')})"
+    return ""
+
+
 def match(jd: str, profile: dict, packet_req: dict | None = None, limit: int = 4) -> dict:
     """{"bullets": [...], "rows": [(priority, requirement, evidence, project)], "caps": set}.
     Every requirement gets a row (the job.md table); the resume gets the `limit` strongest bullets —
@@ -202,6 +220,9 @@ def match(jd: str, profile: dict, packet_req: dict | None = None, limit: int = 4
     uses: dict[str, int] = {}
     for prio, line in sorted(requirement_lines(jd, packet_req), key=lambda r: r[0]):
         if _SOFT.search(line):
+            continue
+        if _DEGREE.search(line):
+            rows.append((prio, line, _degree_cover(line, profile), ""))
             continue
         found, cap = None, ""
         for c in capabilities_in(line):

@@ -88,6 +88,18 @@ def _chunks(seq, n):
         yield seq[i:i + n]
 
 
+_ROLE_START = re.compile(r"about (?:the|this) (?:role|job|position|internship|opportunity)|the role\b|what you(?:['’]ll| will) (?:do|be doing)|"
+                         r"(?:key |your )?responsibilities|job description|in this role|as an? [\w /&-]{0,40}intern\b", re.I)
+
+
+def role_text(posting: str, n: int = 800) -> str:
+    """The part of a full posting that says what the job is. Postings open with the company's story, so the first
+    800 characters of Karya's said nothing about the role."""
+    text = re.sub(r"[*#_]+|\s+", " ", posting or "").strip()
+    m = _ROLE_START.search(text)
+    return re.sub(r" {2,}", " ", text[m.start():] if m and len(text) - m.start() > 200 else text)[:n]
+
+
 def _item_payload(idx: int, it) -> dict:
     """The minimal, safe view of an opportunity we send to the model."""
     return {
@@ -98,7 +110,9 @@ def _item_payload(idx: int, it) -> dict:
         "tags": it.tags,
         # 800 not 500: eligibility criteria ("must be enrolled…", "US persons only") tend to
         # sit past the pitch paragraph — the gate needs to see them.
-        "description": (it.description or "")[:800],
+        # A company board's listing is only "Karya | Bengaluru, India | via Greenhouse": his best-fit role in India
+        # scored 5/10 on 1 Jan 2027. main._check_full_postings has read the posting; its role part goes along.
+        "description": " | ".join(x for x in ((it.description or "")[:800], it.raw.get("role_text", "")) if x),
     }
 
 
@@ -175,6 +189,11 @@ def _apply(it, result: dict) -> bool:
     return True
 
 
+# Short waits before the next provider gets the batch. Worth waiting for: on his 50 answers (1 Jan 2027) Groq's model
+# agreed with him 80-84% of the time, the NVIDIA fallback 61-72%, and one wait still lost 1 batch in 7.
+RATE_WAITS = 3
+
+
 def _call(provider: dict, prompt: str, json_mode: bool = True,
           max_tokens: int = 3000, temperature: float = 0.2, info: dict | None = None) -> str:
     """One OpenAI-compatible chat completion. Returns the message content string, and fills
@@ -201,23 +220,27 @@ def _call(provider: dict, prompt: str, json_mode: bool = True,
         return requests.post(url, headers=headers, json=body, timeout=config.LLM_TIMEOUT)
 
     resp = post()
-    if resp.status_code == 429:
-        # Wait out a short limit (Groq's tokens-per-minute) once; a long one (its requests-per-day) sits the
-        # provider out for the run. Before 31 Dec a 429 was resent at once, which was refused again: every
-        # daily run since at least 5 Dec lost its first batch of 8 — the 8 best items by rule score.
+    for tries_left in range(RATE_WAITS, -1, -1):
+        if resp.status_code != 429:
+            break
+        # Wait out a short limit (Groq's tokens-per-minute); a long one (its requests-per-day) sits the provider
+        # out for the run. Before 31 Dec a 429 was resent at once, which was refused again: every daily run since
+        # at least 5 Dec lost its first batch of 8 — the 8 best items by rule score.
         try:
             wait = float(resp.headers.get("retry-after", ""))
         except ValueError:
-            wait = None
+            break
         kind = _limit_kind(getattr(resp, "text", "")) or "rate limit"
-        if wait is not None and wait <= config.LLM_RETRY_MAX_WAIT:
-            log(f"[llm] {provider['name']} 429 ({kind}) — waiting {wait:g}s, then once more")
-            time.sleep(wait)
-            resp = post()
-        elif wait is not None:
+        if wait > config.LLM_RETRY_MAX_WAIT:
             _DEAD.add(provider["name"])
             log(f"[llm] {provider['name']} 429 ({kind}), retry in {wait:g}s — skipped for the rest of this run")
-    elif resp.status_code in (400, 422) and "response_format" in body:
+            break
+        if not tries_left:
+            break
+        log(f"[llm] {provider['name']} 429 ({kind}) — waiting {wait:g}s, then again")
+        time.sleep(wait)
+        resp = post()
+    if resp.status_code in (400, 422) and "response_format" in body:
         body.pop("response_format")              # some providers/models reject response_format
         resp = post()
     resp.raise_for_status()
