@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T08:51:04Z",
+  "updated_at": "2027-01-02T11:50:50Z",
   "hunted_at": "2027-01-02T02:32:35Z",
   "items": [
     {
@@ -1271,6 +1271,33 @@
         "Draft project idea using LLM API (2h)",
         "Update resume with AI keywords (1h)",
         "Apply (15m)"
+      ],
+      "found": "2027-01-02",
+      "kind": "internship",
+      "place": "Remote",
+      "abroad": false,
+      "pitch": "💰 ₹25,000/month\n🏠 remote",
+      "checked": ""
+    },
+    {
+      "key": "9b334ae7f87d",
+      "title": "AI/ML Internship",
+      "company": "Opal Code",
+      "url": "https://unstop.com/internships/aiml-internship-opal-code-1911709",
+      "source": "unstop",
+      "score": 8,
+      "deadline": "2027-02-01",
+      "tags": [
+        "internship",
+        "focus:internship"
+      ],
+      "ai_summary": "Boosts AI portfolio, aligns with ML interests, decent resume signal for future internships.",
+      "action_plan": [
+        "Day 1: Register on unstop, download application form (1h).",
+        "Day 2-3: Update CV with AI projects, tailor cover letter (2h).",
+        "Day 4: Submit application before deadline (0.5h).",
+        "Week 2: Prepare for possible interview by reviewing Python/Pandas basics (3h).",
+        "If accepted: Allocate 10h/week for project work, deliver a deployable model for portfolio."
       ],
       "found": "2027-01-02",
       "kind": "internship",
@@ -2574,32 +2601,6 @@
       "place": "Montreal",
       "abroad": false,
       "pitch": "📍 Montreal",
-      "checked": "2027-01-01"
-    },
-    {
-      "key": "a9d70400bc66",
-      "title": "Data Scientist Intern - 2027 — Hudson River Trading",
-      "company": "Hudson River Trading",
-      "url": "https://www.hudsonrivertrading.com/careers/job/?gh_jid=8257369",
-      "source": "ats",
-      "score": 7,
-      "deadline": null,
-      "tags": [
-        "internship",
-        "focus:internship",
-        "eligibility:verify"
-      ],
-      "ai_summary": "Data science role supports his AI/ML goals and builds production data skills.",
-      "action_plan": [
-        "Apply before deadline",
-        "Prepare data pipeline and ML project examples",
-        "Connect with HRT alumni"
-      ],
-      "found": "2027-01-01",
-      "kind": "internship",
-      "place": "New York, NY, United States",
-      "abroad": true,
-      "pitch": "📍 New York, Ny, United States",
       "checked": "2027-01-01"
     }
   ]

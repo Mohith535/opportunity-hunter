@@ -278172,6 +278172,52 @@
           "key": "83f099c52091"
         }
       ]
+    },
+    {
+      "date": "2027-01-02",
+      "items": [
+        {
+          "title": "AI/ML Internship",
+          "url": "https://unstop.com/internships/aiml-internship-opal-code-1911709",
+          "source": "unstop",
+          "description": "internship | online | Pay: Rs 15,000-25,000/month | Remote/WFH | Eligibility: open to: students, fresher | Team size: 1-1 | By Opal Code | Opal Code is hiring for the role of AI/ML Intern! Join Opal Code as an AI/ML Intern and build machine learning models that find patterns in data and make useful predictions. You will begin with data cleaning and analysis, move on to training and comparing models, and complete the internship with a deployed machine learning project for your portfolio. Location: Remote (company based in Bangalore) Responsibilities of the Intern Collect, clean, and prepare data using Python, Pandas, and NumPy. Explore data and present findings with clear charts. Create useful features from raw data. Train and compare models for classification, regression, and clustering using Scikit-learn. Build basic deep lear",
+          "deadline": "2027-02-01",
+          "tags": [
+            "internship",
+            "focus:internship"
+          ],
+          "native_id": "1911709",
+          "score": 10,
+          "ai_score": 7,
+          "ai_summary": "Boosts AI portfolio, aligns with ML interests, decent resume signal for future internships.",
+          "action_plan": [
+            "Day 1: Register on unstop, download application form (1h).",
+            "Day 2-3: Update CV with AI projects, tailor cover letter (2h).",
+            "Day 4: Submit application before deadline (0.5h).",
+            "Week 2: Prepare for possible interview by reviewing Python/Pandas basics (3h).",
+            "If accepted: Allocate 10h/week for project work, deliver a deployable model for portfolio."
+          ],
+          "dimensions": {
+            "career": 8,
+            "interest": 7,
+            "prestige": 5,
+            "deadline": 7,
+            "skill": 8,
+            "time": 5,
+            "eligible": "yes"
+          },
+          "pitch": "💰 ₹25,000/month\n🏠 remote",
+          "facts": {
+            "pay_min": 15000,
+            "pay_max": 25000,
+            "remote": true,
+            "company": "Opal Code",
+            "category": "internships",
+            "region": "online"
+          },
+          "key": "9b334ae7f87d"
+        }
+      ]
     }
   ]
 }
