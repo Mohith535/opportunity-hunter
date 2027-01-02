@@ -278041,6 +278041,91 @@
           "key": "b9f483d27d80"
         }
       ]
+    },
+    {
+      "date": "2027-01-02",
+      "items": [
+        {
+          "title": "AI Engineering Internship",
+          "url": "https://unstop.com/internships/ai-engineering-internship-broadcastwell-1911103",
+          "source": "unstop",
+          "description": "internship | online | Pay: Rs 30,000/month | Remote/WFH | Eligibility: open to: students, fresher; courses: allEngineering, btech, mtech, integrated, engOthers, bca (+5 more) | Team size: 1-1 | By Broadcastwell | Broadcastwell is hiring for the role of AI Engineering Intern! Internship Details Stipend: INR 30,000 gross per month. Work Mode: Remote (India). Duration: 12 weeks. Time Commitment: 20 hours per week. About the Role You will be paired with an engineer to test a small AI feature. You will compare a draft with its source, write a check for a missing fact and record the inputs so your supervisor can repeat the test. Responsibilities of the Intern Test a small AI feature in collaboration with an engineer. Compare AI-generated drafts with their sources. Write checks to identify missing facts or unsupported claims. Record test inputs so the supervisor can reproduce the tests. Work on identifying ",
+          "deadline": "2027-01-15",
+          "tags": [
+            "internship",
+            "focus:internship"
+          ],
+          "native_id": "1911103",
+          "score": 10,
+          "ai_score": 6,
+          "ai_summary": "AI Engineering aligns with his AI focus and adds portfolio value.",
+          "action_plan": [
+            "Tailor resume to AI tasks (1h)",
+            "Write brief on AI feature testing idea (2h)",
+            "Submit application (1h)"
+          ],
+          "dimensions": {
+            "career": 6,
+            "interest": 7,
+            "prestige": 5,
+            "deadline": 5,
+            "skill": 7,
+            "time": 5,
+            "regret": true,
+            "eligible": "yes"
+          },
+          "pitch": "💰 ₹30,000/month\n🏠 remote",
+          "facts": {
+            "pay_min": 30000,
+            "pay_max": 30000,
+            "remote": true,
+            "company": "Broadcastwell",
+            "category": "internships",
+            "region": "online"
+          },
+          "key": "136462cbdef7"
+        },
+        {
+          "title": "Full Stack Developer Internship",
+          "url": "https://unstop.com/internships/full-stack-developer-internship-vortizo-ai-1910601",
+          "source": "unstop",
+          "description": "internship | online | Pay: Rs 35,000/month | Remote/WFH | Eligibility: open to: fresher, students; courses: allEngineering | Team size: 1-1 | By Vortizo AI | Vortizo AI is hiring for Full Stack Developer Intern About the Company Vortizo AI works in the Information Technology space, building AI-focused products and digital solutions. The team values thoughtful engineering, collaboration, and practical learning. As a Full Stack Developer Intern, you will contribute to product development across the application stack while gaining hands-on experience working with a team that turns technical ideas into useful software. Responsibilities Help develop and maintain user-facing application features and supporting server-side functionality. Collaborate with engineering and product teammates to understand requirements and deliver reliable solutions. Write r",
+          "deadline": "2027-01-14",
+          "tags": [
+            "internship",
+            "focus:internship"
+          ],
+          "native_id": "1910601",
+          "score": 10,
+          "ai_score": 6,
+          "ai_summary": "Full‑stack AI product work builds relevant engineering experience.",
+          "action_plan": [
+            "Highlight full‑stack projects in CV (1h)",
+            "Prepare code sample (2h)",
+            "Apply (1h)"
+          ],
+          "dimensions": {
+            "career": 5,
+            "interest": 6,
+            "prestige": 6,
+            "deadline": 5,
+            "skill": 7,
+            "time": 5,
+            "regret": true,
+            "eligible": "yes"
+          },
+          "pitch": "💰 ₹35,000/month\n🏠 remote",
+          "facts": {
+            "pay_min": 35000,
+            "pay_max": 35000,
+            "remote": true,
+            "company": "Vortizo AI",
+            "category": "internships",
+            "region": "online"
+          },
+          "key": "4588716fefde"
+        }
+      ]
     }
   ]
 }
