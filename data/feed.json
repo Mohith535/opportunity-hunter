@@ -1,32 +1,30 @@
 {
-  "updated_at": "2027-01-01T12:51:04Z",
-  "hunted_at": "2027-01-01T08:10:41Z",
+  "updated_at": "2027-01-02T02:32:35Z",
+  "hunted_at": "2027-01-02T02:32:35Z",
   "items": [
     {
-      "key": "4e095bce704c",
-      "title": "Microsoft — Applied Scientist Intern - Multi-Person Tracking",
-      "company": "Microsoft",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557140133",
-      "source": "internships",
-      "score": 8,
-      "deadline": null,
+      "key": "cf07695dbab6",
+      "title": "5-Day AI Evaluation Intensive Course with Google",
+      "company": "",
+      "url": "https://www.kaggle.com/competitions/5-day-ai-evaluation-intensive-course-with-google",
+      "source": "kaggle",
+      "score": 9,
+      "deadline": "2027-01-25",
       "tags": [
-        "internship",
-        "focus:internship",
-        "eligibility:verify"
+        "live course",
+        "focus:off-topic"
       ],
-      "ai_summary": "Top AI company, applied‑scientist role aligns with his AI‑builder goals.",
+      "ai_summary": "Google‑branded intensive, strong resume signal, tight deadline",
       "action_plan": [
-        "Week 1: Update resume with TaskFlow/Nova, highlight AI projects.",
-        "Week 2: Draft cover letter linking Microsoft AI research to his work.",
-        "Week 3: Submit application, prepare for coding interview (LeetCode).",
-        "Week 4‑5: Mock system‑design interview focusing on multi‑person tracking."
+        "Reserve 5 days",
+        "Register",
+        "Complete pre‑course prep"
       ],
-      "found": "2026-12-21",
-      "kind": "internship",
-      "place": "Cambridge, UK",
-      "abroad": true,
-      "pitch": "🏢 Microsoft\n📍 Cambridge, Uk",
+      "found": "2027-01-02",
+      "kind": "program",
+      "place": "Remote",
+      "abroad": false,
+      "pitch": "🏢 Google",
       "checked": ""
     },
     {
@@ -53,31 +51,6 @@
       "place": "Edmonton, AB, Canada",
       "abroad": true,
       "pitch": "📍 Edmonton, Ab, Canada",
-      "checked": ""
-    },
-    {
-      "key": "9773a16017c9",
-      "title": "Machine Learning Internship",
-      "company": "RootedAI",
-      "url": "https://unstop.com/internships/machine-learning-internship-rootedai-1877970",
-      "source": "unstop",
-      "score": 8,
-      "deadline": "2027-01-01",
-      "tags": [
-        "internship",
-        "focus:internship"
-      ],
-      "ai_summary": "Hands‑on CV product building aligns with AI engineering goals",
-      "action_plan": [
-        "Day1: apply, attach TaskFlow repo",
-        "Day2: prepare 5‑min pitch video",
-        "Week1: start on image capture pipeline"
-      ],
-      "found": "2026-12-22",
-      "kind": "internship",
-      "place": "Remote",
-      "abroad": false,
-      "pitch": "🏠 remote · ⏳ 10 days left",
       "checked": ""
     },
     {
@@ -942,7 +915,7 @@
       "url": "https://unstop.com/hackathons/mockagent-ai-hackathon-2027-build-test-innovate-ai-agents-mockagent-ai-innovation-challenge-2027-mockagent-1908207",
       "source": "unstop",
       "score": 8,
-      "deadline": "2027-01-14",
+      "deadline": "2027-01-13",
       "tags": [
         "hackathon",
         "focus:off-topic"
@@ -1175,53 +1148,107 @@
       "checked": "2027-01-01"
     },
     {
-      "key": "bce81269a959",
-      "title": "AbbVie — Business Technology Solutions Intern - Data & Software Engineering, Undergraduate",
-      "company": "AbbVie",
-      "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017553036",
-      "source": "internships",
-      "score": 7,
+      "key": "a15e6a3649bb",
+      "title": "PetFinder.my - AI Fur Good",
+      "company": "",
+      "url": "https://www.kaggle.com/competitions/petfinder-ai-fur-good",
+      "source": "kaggle",
+      "score": 8,
+      "deadline": "2027-02-28",
+      "tags": [
+        "competition",
+        "focus:off-topic"
+      ],
+      "ai_summary": "Kaggle AI competition, good portfolio boost, deadline soon",
+      "action_plan": [
+        "Form small team",
+        "Start data exploration"
+      ],
+      "found": "2027-01-02",
+      "kind": "contest",
+      "place": "Remote",
+      "abroad": false,
+      "pitch": "",
+      "checked": ""
+    },
+    {
+      "key": "6c1b6cb697f5",
+      "title": "Software Engineer Intern AI/ML - Warsaw (2027) — Snowflake",
+      "company": "Snowflake",
+      "url": "https://jobs.ashbyhq.com/snowflake/418a8f32-1658-47d9-9450-ed3a6e947215",
+      "source": "ats",
+      "score": 8,
       "deadline": null,
       "tags": [
         "internship",
         "focus:internship",
         "eligibility:verify"
       ],
-      "ai_summary": "Big‑pharma tech internship offers strong resume signal and relevant data/AI work.",
+      "ai_summary": "Top AI company, builds AI products, strong resume signal",
       "action_plan": [
-        "Research AbbVie tech stack (2h)",
-        "Highlight data projects in resume (2h)",
-        "Contact recruiter for timeline (1h)",
-        "Apply (30m)"
+        "Update CV (1h)",
+        "Apply via portal (30m)",
+        "Prepare Snowflake AI project demo (2d)"
       ],
-      "found": "2026-12-21",
+      "found": "2027-01-02",
       "kind": "internship",
-      "place": "North Chicago, IL",
+      "place": "PL-Warsaw-Lixa C",
       "abroad": true,
-      "pitch": "📍 North Chicago, Il",
-      "checked": ""
+      "pitch": "📍 Pl-Warsaw-Lixa C",
+      "checked": "2027-01-02"
     },
     {
-      "key": "f834bea7ac2c",
-      "title": "Autonomous Control through Reinforcement Learning Workshop",
-      "company": "Indian Institute of Space Science and Technology (IIST), Kerala",
-      "url": "https://unstop.com/workshops-webinars/autonomous-control-through-reinforcement-learning-workshop-indian-institute-of-space-science-and-tech-1826278",
-      "source": "unstop",
-      "score": 7,
-      "deadline": "2027-01-09",
+      "key": "fd50381c2392",
+      "title": "Applied AI Intern - Warsaw 2027 — Snowflake",
+      "company": "Snowflake",
+      "url": "https://jobs.ashbyhq.com/snowflake/cffe3bcc-9a6c-41ef-b35c-379be6966fb9",
+      "source": "ats",
+      "score": 8,
+      "deadline": null,
       "tags": [
-        "workshop",
-        "focus:off-topic"
+        "internship",
+        "focus:internship",
+        "eligibility:verify"
       ],
-      "ai_summary": "RL for autonomous control aligns with AI agents, high‑skill, limited slots.",
+      "ai_summary": "Direct work on LLM agents/RAG aligns with his core interests and future AI engineer goal",
       "action_plan": [
-        "Apply by 2027‑01‑09 (1 hr)",
-        "Prepare brief RL project demo (2 days)",
-        "Attend workshop, code PPO demo (2 days)"
+        "Tailor cover letter to RAG work (1h)",
+        "Submit application (15m)",
+        "Build a mini RAG demo (2d)"
       ],
-      "found": "2026-12-21",
-      "kind": "meetup",
-      "place": "Remote",
+      "found": "2027-01-02",
+      "kind": "internship",
+      "place": "PL-Warsaw-Lixa C",
+      "abroad": true,
+      "pitch": "📍 Pl-Warsaw-Lixa C",
+      "checked": "2027-01-02"
+    },
+    {
+      "key": "4ed255256b1d",
+      "title": "UTRIP - University of Tokyo Research Internship Program",
+      "company": "",
+      "url": "https://www.s.u-tokyo.ac.jp/en/utrip/",
+      "source": "programs",
+      "score": 8,
+      "deadline": null,
+      "tags": [
+        "research",
+        "internship",
+        "international",
+        "japan",
+        "round-closed",
+        "focus:internship",
+        "eligibility:verify"
+      ],
+      "ai_summary": "Japan research internship at top university, elite signal, hard to redo · ⚠ verify eligibility: Application window closed; next round unknow",
+      "action_plan": [
+        "Monitor next round dates (1h)",
+        "Prepare recommendation letters (2w)",
+        "Draft research proposal (1w)"
+      ],
+      "found": "2027-01-02",
+      "kind": "internship",
+      "place": "",
       "abroad": false,
       "pitch": "",
       "checked": ""
@@ -2373,7 +2400,7 @@
       "url": "https://unstop.com/competitions/kaggle-clash-meraki-2027-indian-institute-of-information-technology-iiit-una-1907749",
       "source": "unstop",
       "score": 7,
-      "deadline": "2027-01-31",
+      "deadline": "2027-01-30",
       "tags": [
         "competition",
         "focus:off-topic"
@@ -2425,7 +2452,7 @@
       "url": "https://unstop.com/hackathons/grand-hackathon-technovation-2027-technovation-2027-career-point-cp-university-kota-1902873",
       "source": "unstop",
       "score": 7,
-      "deadline": "2027-01-08",
+      "deadline": "2027-01-07",
       "tags": [
         "hackathon",
         "focus:off-topic"
@@ -2574,32 +2601,6 @@
       "abroad": true,
       "pitch": "📍 Shanghai, China",
       "checked": "2027-01-01"
-    },
-    {
-      "key": "123a2477cebd",
-      "title": "Graduate Deep Learning Researcher  - London — IMC Trading",
-      "company": "IMC Trading",
-      "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4914883101",
-      "source": "ats",
-      "score": 7,
-      "deadline": null,
-      "tags": [
-        "job",
-        "focus:job",
-        "eligibility:verify"
-      ],
-      "ai_summary": "Top-tier research internship at IMC Trading, deep learning focus, international exposure",
-      "action_plan": [
-        "Apply immediately",
-        "Prepare research proposal on LLM/agent behavior",
-        "Leverage Nova and TaskFlow for portfolio"
-      ],
-      "found": "2027-01-01",
-      "kind": "job",
-      "place": "London, United Kingdom",
-      "abroad": true,
-      "pitch": "📍 London, United Kingdom",
-      "checked": ""
     }
   ]
 }
