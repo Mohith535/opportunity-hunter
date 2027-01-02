@@ -278126,6 +278126,52 @@
           "key": "4588716fefde"
         }
       ]
+    },
+    {
+      "date": "2027-01-02",
+      "items": [
+        {
+          "title": "Gen AI Developer Internship",
+          "url": "https://unstop.com/internships/gen-ai-developer-internship-opal-code-1911414",
+          "source": "unstop",
+          "description": "internship | online | Pay: Rs 15,000-25,000/month | Remote/WFH | Eligibility: open to: students, fresher | Team size: 1-1 | By Opal Code | Opal Code is hiring for the role of Gen AI Developer Intern! About the Role As a Gen AI Developer Intern at Opal Code, you will build applications that use Large Language Models (LLMs) to generate content and answer questions from real documents. You will work with a mentor, start with small tools, and finish with a deployed project for your portfolio. Internship Details Location: Remote. Company Location: Bangalore. Eligible Applicants: Students, recent graduates and self-taught developers. Prior work experience is not required. Responsibilities of the Intern Build Gen AI features in Python using LLM APIs. Write, test and improve prompts that return reliable, structured output. Build docume",
+          "deadline": "2027-02-01",
+          "tags": [
+            "internship",
+            "focus:internship"
+          ],
+          "native_id": "1911414",
+          "score": 10,
+          "ai_score": 7,
+          "ai_summary": "Direct AI/LLM work, strong skill growth, decent signal for AI roles.",
+          "action_plan": [
+            "Read internship brief (30m)",
+            "Draft project idea using LLM API (2h)",
+            "Update resume with AI keywords (1h)",
+            "Apply (15m)"
+          ],
+          "dimensions": {
+            "career": 6,
+            "interest": 9,
+            "prestige": 5,
+            "deadline": 5,
+            "skill": 7,
+            "time": 5,
+            "regret": true,
+            "eligible": "yes"
+          },
+          "pitch": "💰 ₹25,000/month\n🏠 remote",
+          "facts": {
+            "pay_min": 15000,
+            "pay_max": 25000,
+            "remote": true,
+            "company": "Opal Code",
+            "category": "internships",
+            "region": "online"
+          },
+          "key": "83f099c52091"
+        }
+      ]
     }
   ]
 }
