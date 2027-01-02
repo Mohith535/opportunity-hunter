@@ -278218,6 +278218,51 @@
           "key": "9b334ae7f87d"
         }
       ]
+    },
+    {
+      "date": "2027-01-02",
+      "items": [
+        {
+          "title": "Python Developer Internship",
+          "url": "https://unstop.com/internships/python-developer-internship-zenotalent-1910590",
+          "source": "unstop",
+          "description": "internship | online | Pay: Rs 45,000/month | Remote/WFH | Eligibility: open to: fresher, students; courses: allEngineering, btech, mtech, integrated, engOthers, bca (+5 more) | Team size: 1-1 | By ZenoTalent | ZenoTalent is hiring for Python Developer Intern! About the Company: ZenoTalent is seeking a Python Developer Intern to contribute to practical software development work in the Information Technology domain. This remote internship offers an opportunity to build and strengthen Python development skills while collaborating with a team on meaningful technical tasks. Responsibilities: Assist with developing, testing, and maintaining Python-based applications and components. Write readable code, investigate bugs, and help resolve issues identified during testing. Work with team members to understand requirements and contribute to technical solutions. Document development work and share progress, ",
+          "deadline": "2027-01-14",
+          "tags": [
+            "internship",
+            "focus:internship"
+          ],
+          "native_id": "1910590",
+          "score": 10,
+          "ai_score": 6,
+          "ai_summary": "Builds Python skill but low AI impact and modest resume boost.",
+          "action_plan": [
+            "Week 1: Update resume with Python projects (2 days).",
+            "Week 2: Submit application (1 day).",
+            "Week 3-4: Prepare for interview with coding practice (5 days).",
+            "If accepted, allocate 15 hrs/week for internship tasks."
+          ],
+          "dimensions": {
+            "career": 5,
+            "interest": 7,
+            "prestige": 3,
+            "deadline": 8,
+            "skill": 6,
+            "time": 5,
+            "eligible": "yes"
+          },
+          "pitch": "💰 ₹45,000/month\n🏠 remote",
+          "facts": {
+            "pay_min": 45000,
+            "pay_max": 45000,
+            "remote": true,
+            "company": "ZenoTalent",
+            "category": "internships",
+            "region": "online"
+          },
+          "key": "df92b3c57840"
+        }
+      ]
     }
   ]
 }
